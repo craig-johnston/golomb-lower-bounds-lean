@@ -1,0 +1,21 @@
+import Pure17L181C0
+
+set_option maxRecDepth 120000
+set_option maxHeartbeats 16000000
+namespace Pure17L181
+open SignedFrontier LeapsInBounds.Proofs.GolombShiftedPolymatroid.Core
+open LeapsInBounds.Golomb LeapsInBounds.Proofs.GolombShiftedPolymatroid.Bridge
+
+theorem step3257 : Forces 17 181 10 [1,3,0,9,0,6,0,0,0,0,0,0,8,0,5,2] [] Required := by
+  refine priced 28 [(1,p 0x42839a8616d95d728e622394834618830c2),(1,p 0x42839a85d6d95d524e622394834518828c2),(1,p 0x42839a6d965755320e61e294824418820c2)] ?_
+  decide +kernel
+
+theorem step3258 : Forces 17 181 10 [1,3,0,0,9,6,0,0,0,0,0,0,8,0,5,2] [] Required := by
+  refine priced 10000 [(182,p 0x42839a86185b6572ce61472913c718838c2),(138,p 0x42839a8616d965728e612728f34618830c2),(226,p 0x42839a85d6d95d524e612728f34618830c2),(157,p 0x42839a85d6d95d524e610728d34618830c2),(135,p 0x42839a6d75d54d11ce60e72891c318818c2),(154,p 0x2141cd36baeaa678e73091c318818c2),(50,p 0x39ce2eaa642101c318818c2)] ?_
+  decide +kernel
+
+theorem step3259 : Forces 17 181 10 [1,3,0,0,0,6,9,0,0,0,0,0,8,0,5,2] [] Required := by
+  refine priced 10005 [(168,p 0x42839a86185b64b41c5a0c5513c718838c2),(10,p 0x42839a86175b5cb41c5a0c54f3c718838c2),(218,p 0x42839a86175b5cb41c520c4cf3c718838c2),(69,p 0x42839a85b65754a41c4a0c44d24418820c2),(39,p 0x42839a7db65754941c4a0c3cd24418820c2),(337,p 0x42839a75b65754941c4a0c3cd24418820c2),(39,p 0x42839a75b65754941c4a0c3cb24418820c2),(159,p 0x42839a6d95d54c841c420c3c924418820c2),(148,p 0xa52818c6)] ?_
+  decide +kernel
+
+end Pure17L181

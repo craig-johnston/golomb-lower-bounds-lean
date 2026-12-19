@@ -1,0 +1,4363 @@
+import Pure13L101C0
+import Pure13L101C3
+import Pure13L101C4
+import Pure13L101C5
+import Pure13L101C6
+import Pure13L101C7
+import Pure13L101C8
+import Pure13L101C12
+import Pure13L101C13
+import Pure13L101C14
+import Pure13L101C19
+import Pure13L101C20
+import Pure13L101C21
+import Pure13L101C22
+import Pure13L101C23
+import Pure13L101C27
+import Pure13L101C28
+import Pure13L101C29
+import Pure13L101C30
+import Pure13L101C31
+import Pure13L101C32
+import Pure13L101C33
+import Pure13L101C37
+import Pure13L101C38
+import Pure13L101C39
+import Pure13L101C40
+import Pure13L101C41
+import Pure13L101C42
+import Pure13L101C43
+import Pure13L101C44
+import Pure13L101C45
+import Pure13L101C46
+import Pure13L101C47
+import Pure13L101C48
+import Pure13L101C49
+import Pure13L101C50
+import Pure13L101C51
+import Pure13L101C53
+import Pure13L101C54
+import Pure13L101C55
+import Pure13L101C56
+import Pure13L101C57
+import Pure13L101C58
+import Pure13L101C59
+import Pure13L101C60
+import Pure13L101C61
+import Pure13L101C62
+import Pure13L101C63
+import Pure13L101C64
+import Pure13L101C65
+import Pure13L101C66
+import Pure13L101C67
+import Pure13L101C68
+import Pure13L101C69
+import Pure13L101C70
+import Pure13L101C71
+import Pure13L101C72
+import Pure13L101C73
+import Pure13L101C74
+import Pure13L101C75
+import Pure13L101C76
+import Pure13L101C77
+import Pure13L101C78
+import Pure13L101C79
+import Pure13L101C80
+import Pure13L101C81
+import Pure13L101C82
+import Pure13L101C83
+import Pure13L101C84
+import Pure13L101C85
+import Pure13L101C86
+import Pure13L101C87
+import Pure13L101C88
+import Pure13L101C89
+import Pure13L101C90
+import Pure13L101C91
+import Pure13L101C92
+import Pure13L101C93
+import Pure13L101C94
+import Pure13L101C95
+import Pure13L101C96
+import Pure13L101C97
+import Pure13L101C98
+import Pure13L101C99
+import Pure13L101C100
+import Pure13L101C101
+import Pure13L101C102
+import Pure13L101C103
+import Pure13L101C104
+import Pure13L101C105
+import Pure13L101C106
+import Pure13L101C107
+import Pure13L101C108
+import Pure13L101C109
+import Pure13L101C110
+import Pure13L101C112
+import Pure13L101C113
+import Pure13L101C114
+import Pure13L101C115
+import Pure13L101C116
+import Pure13L101C117
+import Pure13L101C118
+import Pure13L101C119
+import Pure13L101C120
+import Pure13L101C121
+import Pure13L101C122
+import Pure13L101C123
+import Pure13L101C124
+import Pure13L101C125
+import Pure13L101C126
+import Pure13L101C128
+import Pure13L101C129
+import Pure13L101C130
+import Pure13L101C131
+import Pure13L101C132
+import Pure13L101C133
+import Pure13L101C134
+import Pure13L101C135
+import Pure13L101C136
+import Pure13L101C137
+import Pure13L101C138
+import Pure13L101C139
+import Pure13L101C140
+import Pure13L101C141
+import Pure13L101C142
+import Pure13L101C143
+import Pure13L101C144
+import Pure13L101C145
+import Pure13L101C146
+import Pure13L101C147
+import Pure13L101C148
+import Pure13L101C149
+import Pure13L101C150
+import Pure13L101C151
+import Pure13L101C152
+import Pure13L101C155
+import Pure13L101C156
+import Pure13L101C157
+import Pure13L101C158
+import Pure13L101C159
+import Pure13L101C160
+import Pure13L101C161
+import Pure13L101C162
+import Pure13L101C163
+import Pure13L101C164
+import Pure13L101C165
+import Pure13L101C166
+import Pure13L101C167
+import Pure13L101C168
+import Pure13L101C169
+import Pure13L101C170
+import Pure13L101C171
+import Pure13L101C172
+import Pure13L101C173
+import Pure13L101C174
+import Pure13L101C175
+import Pure13L101C176
+import Pure13L101C177
+import Pure13L101C178
+import Pure13L101C179
+import Pure13L101C180
+import Pure13L101C181
+import Pure13L101C182
+import Pure13L101C183
+import Pure13L101C184
+import Pure13L101C185
+import Pure13L101C186
+import Pure13L101C187
+import Pure13L101C188
+import Pure13L101C189
+import Pure13L101C190
+import Pure13L101C191
+import Pure13L101C192
+import Pure13L101C193
+import Pure13L101C194
+import Pure13L101C195
+import Pure13L101C196
+import Pure13L101C197
+import Pure13L101C198
+import Pure13L101C199
+import Pure13L101C200
+import Pure13L101C201
+import Pure13L101C202
+import Pure13L101C203
+import Pure13L101C204
+import Pure13L101C205
+import Pure13L101C206
+import Pure13L101C207
+import Pure13L101C208
+import Pure13L101C209
+import Pure13L101C211
+import Pure13L101C212
+import Pure13L101C213
+import Pure13L101C214
+import Pure13L101C215
+import Pure13L101C216
+import Pure13L101C217
+import Pure13L101C218
+import Pure13L101C219
+import Pure13L101C220
+import Pure13L101C221
+import Pure13L101C222
+import Pure13L101C228
+import Pure13L101C229
+import Pure13L101C230
+import Pure13L101C231
+import Pure13L101C232
+import Pure13L101C233
+import Pure13L101C234
+import Pure13L101C235
+import Pure13L101C236
+import Pure13L101C237
+import Pure13L101C239
+import Pure13L101C240
+import Pure13L101C241
+import Pure13L101C242
+import Pure13L101C243
+import Pure13L101C244
+import Pure13L101C245
+import Pure13L101C246
+import Pure13L101C247
+import Pure13L101C248
+import Pure13L101C249
+import Pure13L101C250
+import Pure13L101C251
+import Pure13L101C252
+import Pure13L101C253
+import Pure13L101C254
+import Pure13L101C255
+import Pure13L101C260
+import Pure13L101C261
+import Pure13L101C264
+import Pure13L101C265
+import Pure13L101C266
+import Pure13L101C267
+import Pure13L101C268
+import Pure13L101C269
+import Pure13L101C272
+import Pure13L101C273
+import Pure13L101C274
+import Pure13L101C275
+import Pure13L101C277
+import Pure13L101C278
+import Pure13L101C279
+import Pure13L101C280
+import Pure13L101C281
+import Pure13L101C282
+import Pure13L101C283
+import Pure13L101C284
+import Pure13L101C285
+import Pure13L101C286
+import Pure13L101C287
+import Pure13L101C288
+import Pure13L101C289
+import Pure13L101C290
+import Pure13L101C291
+import Pure13L101C292
+import Pure13L101C293
+import Pure13L101C294
+import Pure13L101C295
+import Pure13L101C296
+import Pure13L101C297
+import Pure13L101C298
+import Pure13L101C299
+import Pure13L101C300
+import Pure13L101C301
+import Pure13L101C302
+import Pure13L101C305
+import Pure13L101C306
+import Pure13L101C307
+import Pure13L101C308
+import Pure13L101C314
+import Pure13L101C315
+import Pure13L101C316
+import Pure13L101C319
+import Pure13L101C320
+import Pure13L101C321
+import Pure13L101C322
+import Pure13L101C323
+import Pure13L101C324
+import Pure13L101C325
+import Pure13L101C326
+import Pure13L101C328
+import Pure13L101C329
+import Pure13L101C330
+import Pure13L101C331
+import Pure13L101C332
+import Pure13L101C333
+import Pure13L101C334
+import Pure13L101C335
+import Pure13L101C338
+import Pure13L101C339
+import Pure13L101C340
+import Pure13L101C341
+import Pure13L101C342
+import Pure13L101C343
+import Pure13L101C347
+import Pure13L101C348
+import Pure13L101C349
+import Pure13L101C350
+import Pure13L101C352
+import Pure13L101C353
+import Pure13L101C354
+import Pure13L101C355
+import Pure13L101C356
+import Pure13L101C357
+import Pure13L101C358
+import Pure13L101C362
+import Pure13L101C363
+import Pure13L101C364
+import Pure13L101C371
+import Pure13L101C372
+import Pure13L101C373
+import Pure13L101C374
+import Pure13L101C375
+import Pure13L101C376
+import Pure13L101C377
+import Pure13L101C378
+import Pure13L101C379
+import Pure13L101C380
+import Pure13L101C381
+import Pure13L101C383
+import Pure13L101C384
+import Pure13L101C385
+import Pure13L101C386
+import Pure13L101C387
+import Pure13L101C388
+import Pure13L101C389
+import Pure13L101C390
+import Pure13L101C391
+import Pure13L101C392
+import Pure13L101C393
+import Pure13L101C394
+import Pure13L101C395
+import Pure13L101C396
+import Pure13L101C397
+import Pure13L101C406
+import Pure13L101C407
+import Pure13L101C408
+import Pure13L101C409
+import Pure13L101C410
+import Pure13L101C411
+import Pure13L101C416
+import Pure13L101C417
+import Pure13L101C418
+import Pure13L101C422
+import Pure13L101C423
+import Pure13L101C424
+import Pure13L101C425
+import Pure13L101C426
+import Pure13L101C427
+import Pure13L101C428
+import Pure13L101C429
+import Pure13L101C430
+import Pure13L101C431
+import Pure13L101C432
+import Pure13L101C433
+import Pure13L101C434
+import Pure13L101C435
+import Pure13L101C436
+import Pure13L101C437
+import Pure13L101C439
+import Pure13L101C440
+import Pure13L101C441
+import Pure13L101C442
+import Pure13L101C443
+import Pure13L101C444
+import Pure13L101C445
+import Pure13L101C447
+import Pure13L101C448
+import Pure13L101C449
+import Pure13L101C450
+import Pure13L101C451
+import Pure13L101C456
+import Pure13L101C457
+import Pure13L101C458
+import Pure13L101C459
+import Pure13L101C462
+import Pure13L101C463
+import Pure13L101C464
+import Pure13L101C465
+import Pure13L101C466
+import Pure13L101C468
+import Pure13L101C469
+import Pure13L101C470
+import Pure13L101C471
+import Pure13L101C472
+import Pure13L101C473
+import Pure13L101C474
+import Pure13L101C475
+import Pure13L101C476
+import Pure13L101C477
+import Pure13L101C478
+import Pure13L101C479
+import Pure13L101C480
+import Pure13L101C481
+import Pure13L101C482
+import Pure13L101C483
+import Pure13L101C484
+import Pure13L101C485
+import Pure13L101C486
+import Pure13L101C487
+import Pure13L101C488
+import Pure13L101C489
+import Pure13L101C490
+import Pure13L101C494
+import Pure13L101C495
+import Pure13L101C497
+import Pure13L101C498
+import Pure13L101C499
+import Pure13L101C500
+import Pure13L101C501
+import Pure13L101C502
+import Pure13L101C503
+import Pure13L101C504
+import Pure13L101C505
+import Pure13L101C506
+import Pure13L101C507
+import Pure13L101C508
+import Pure13L101C509
+import Pure13L101C510
+import Pure13L101C511
+import Pure13L101C512
+import Pure13L101C513
+import Pure13L101C514
+import Pure13L101C515
+import Pure13L101C517
+import Pure13L101C518
+import Pure13L101C519
+import Pure13L101C520
+import Pure13L101C521
+import Pure13L101C522
+import Pure13L101C523
+import Pure13L101C524
+import Pure13L101C525
+import Pure13L101C526
+import Pure13L101C527
+import Pure13L101C528
+import Pure13L101C529
+import Pure13L101C530
+import Pure13L101C531
+import Pure13L101C532
+import Pure13L101C533
+import Pure13L101C534
+import Pure13L101C535
+import Pure13L101C536
+import Pure13L101C537
+import Pure13L101C538
+import Pure13L101C539
+import Pure13L101C540
+import Pure13L101C541
+import Pure13L101C542
+import Pure13L101C543
+import Pure13L101C544
+import Pure13L101C546
+import Pure13L101C547
+import Pure13L101C548
+import Pure13L101C549
+import Pure13L101C550
+import Pure13L101C553
+import Pure13L101C554
+import Pure13L101C556
+import Pure13L101C557
+import Pure13L101C558
+import Pure13L101C559
+import Pure13L101C560
+import Pure13L101C561
+import Pure13L101C562
+import Pure13L101C564
+import Pure13L101C565
+import Pure13L101C566
+import Pure13L101C568
+import Pure13L101C569
+import Pure13L101C570
+import Pure13L101C571
+import Pure13L101C572
+import Pure13L101C573
+import Pure13L101C574
+import Pure13L101C575
+import Pure13L101C576
+import Pure13L101C582
+import Pure13L101C583
+import Pure13L101C584
+import Pure13L101C585
+import Pure13L101C586
+import Pure13L101C587
+import Pure13L101C589
+import Pure13L101C590
+import Pure13L101C591
+import Pure13L101C592
+import Pure13L101C593
+import Pure13L101C594
+import Pure13L101C595
+import Pure13L101C596
+import Pure13L101C597
+import Pure13L101C598
+import Pure13L101C600
+import Pure13L101C601
+import Pure13L101C602
+import Pure13L101C603
+import Pure13L101C604
+import Pure13L101C605
+import Pure13L101C606
+import Pure13L101C607
+import Pure13L101C608
+import Pure13L101C609
+import Pure13L101C610
+import Pure13L101C611
+import Pure13L101C612
+import Pure13L101C613
+import Pure13L101C614
+import Pure13L101C615
+import Pure13L101C618
+import Pure13L101C619
+import Pure13L101C620
+import Pure13L101C621
+import Pure13L101C623
+import Pure13L101C624
+import Pure13L101C625
+import Pure13L101C626
+import Pure13L101C627
+import Pure13L101C628
+import Pure13L101C629
+import Pure13L101C630
+import Pure13L101C631
+import Pure13L101C632
+import Pure13L101C633
+import Pure13L101C634
+import Pure13L101C635
+import Pure13L101C636
+import Pure13L101C637
+import Pure13L101C638
+import Pure13L101C639
+import Pure13L101C640
+import Pure13L101C641
+import Pure13L101C643
+import Pure13L101C644
+import Pure13L101C645
+import Pure13L101C646
+import Pure13L101C647
+import Pure13L101C648
+import Pure13L101C649
+import Pure13L101C650
+import Pure13L101C651
+import Pure13L101C652
+import Pure13L101C653
+import Pure13L101C654
+import Pure13L101C655
+import Pure13L101C656
+import Pure13L101C657
+import Pure13L101C658
+import Pure13L101C659
+import Pure13L101C660
+import Pure13L101C661
+import Pure13L101C662
+import Pure13L101C663
+import Pure13L101C664
+import Pure13L101C665
+import Pure13L101C666
+import Pure13L101C667
+import Pure13L101C668
+import Pure13L101C669
+import Pure13L101C670
+import Pure13L101C671
+import Pure13L101C672
+import Pure13L101C673
+import Pure13L101C674
+import Pure13L101C675
+import Pure13L101C676
+import Pure13L101C677
+import Pure13L101C678
+import Pure13L101C680
+import Pure13L101C681
+import Pure13L101C682
+import Pure13L101C683
+import Pure13L101C684
+import Pure13L101C689
+import Pure13L101C690
+import Pure13L101C691
+import Pure13L101C692
+import Pure13L101C693
+import Pure13L101C694
+import Pure13L101C695
+import Pure13L101C697
+import Pure13L101C698
+import Pure13L101C699
+import Pure13L101C700
+import Pure13L101C701
+import Pure13L101C702
+import Pure13L101C703
+import Pure13L101C705
+import Pure13L101C706
+import Pure13L101C707
+import Pure13L101C710
+import Pure13L101C711
+import Pure13L101C712
+import Pure13L101C715
+import Pure13L101C716
+import Pure13L101C717
+import Pure13L101C718
+import Pure13L101C719
+import Pure13L101C720
+import Pure13L101C721
+import Pure13L101C722
+import Pure13L101C723
+import Pure13L101C724
+import Pure13L101C725
+import Pure13L101C726
+import Pure13L101C727
+import Pure13L101C728
+import Pure13L101C729
+import Pure13L101C730
+import Pure13L101C731
+import Pure13L101C732
+import Pure13L101C733
+import Pure13L101C734
+import Pure13L101C735
+import Pure13L101C736
+import Pure13L101C737
+import Pure13L101C738
+import Pure13L101C739
+import Pure13L101C740
+import Pure13L101C741
+import Pure13L101C742
+import Pure13L101C743
+import Pure13L101C744
+import Pure13L101C745
+import Pure13L101C747
+import Pure13L101C748
+import Pure13L101C750
+import Pure13L101C751
+import Pure13L101C754
+import Pure13L101C755
+import Pure13L101C756
+import Pure13L101C757
+import Pure13L101C758
+import Pure13L101C759
+import Pure13L101C760
+import Pure13L101C761
+import Pure13L101C762
+import Pure13L101C763
+import Pure13L101C764
+import Pure13L101C765
+import Pure13L101C766
+import Pure13L101C767
+import Pure13L101C768
+import Pure13L101C769
+import Pure13L101C770
+import Pure13L101C771
+import Pure13L101C772
+import Pure13L101C773
+import Pure13L101C774
+import Pure13L101C775
+import Pure13L101C776
+import Pure13L101C777
+import Pure13L101C778
+import Pure13L101C779
+import Pure13L101C780
+import Pure13L101C781
+import Pure13L101C782
+import Pure13L101C783
+import Pure13L101C784
+import Pure13L101C785
+import Pure13L101C786
+import Pure13L101C787
+import Pure13L101C788
+import Pure13L101C789
+import Pure13L101C790
+import Pure13L101C791
+import Pure13L101C792
+import Pure13L101C793
+import Pure13L101C794
+import Pure13L101C795
+import Pure13L101C796
+import Pure13L101C797
+import Pure13L101C798
+import Pure13L101C799
+import Pure13L101C800
+import Pure13L101C801
+import Pure13L101C802
+import Pure13L101C803
+import Pure13L101C808
+import Pure13L101C809
+import Pure13L101C810
+import Pure13L101C811
+import Pure13L101C812
+import Pure13L101C813
+import Pure13L101C814
+import Pure13L101C818
+import Pure13L101C819
+import Pure13L101C820
+import Pure13L101C821
+import Pure13L101C822
+import Pure13L101C823
+import Pure13L101C827
+import Pure13L101C828
+import Pure13L101C829
+import Pure13L101C830
+import Pure13L101C831
+import Pure13L101C832
+import Pure13L101C833
+import Pure13L101C834
+import Pure13L101C835
+import Pure13L101C836
+import Pure13L101C840
+import Pure13L101C841
+import Pure13L101C842
+import Pure13L101C843
+import Pure13L101C844
+import Pure13L101C845
+import Pure13L101C846
+import Pure13L101C847
+import Pure13L101C848
+import Pure13L101C849
+import Pure13L101C850
+import Pure13L101C851
+import Pure13L101C852
+import Pure13L101C853
+import Pure13L101C854
+import Pure13L101C855
+import Pure13L101C856
+import Pure13L101C857
+import Pure13L101C858
+import Pure13L101C859
+import Pure13L101C860
+import Pure13L101C861
+import Pure13L101C862
+import Pure13L101C863
+import Pure13L101C864
+import Pure13L101C865
+import Pure13L101C866
+import Pure13L101C867
+import Pure13L101C868
+import Pure13L101C869
+import Pure13L101C870
+import Pure13L101C871
+import Pure13L101C872
+import Pure13L101C873
+import Pure13L101C874
+import Pure13L101C875
+import Pure13L101C876
+import Pure13L101C880
+import Pure13L101C881
+import Pure13L101C882
+import Pure13L101C883
+import Pure13L101C884
+import Pure13L101C885
+import Pure13L101C886
+import Pure13L101C887
+import Pure13L101C891
+import Pure13L101C892
+import Pure13L101C893
+import Pure13L101C894
+import Pure13L101C895
+import Pure13L101C896
+import Pure13L101C900
+import Pure13L101C901
+import Pure13L101C902
+import Pure13L101C903
+import Pure13L101C904
+import Pure13L101C905
+import Pure13L101C906
+import Pure13L101C907
+import Pure13L101C908
+import Pure13L101C909
+import Pure13L101C910
+import Pure13L101C911
+import Pure13L101C912
+import Pure13L101C913
+import Pure13L101C914
+import Pure13L101C915
+import Pure13L101C918
+import Pure13L101C919
+import Pure13L101C920
+import Pure13L101C921
+import Pure13L101C922
+import Pure13L101C923
+import Pure13L101C924
+import Pure13L101C925
+import Pure13L101C926
+import Pure13L101C927
+import Pure13L101C928
+import Pure13L101C929
+import Pure13L101C930
+import Pure13L101C931
+import Pure13L101C932
+import Pure13L101C933
+import Pure13L101C934
+import Pure13L101C935
+import Pure13L101C936
+import Pure13L101C937
+import Pure13L101C938
+import Pure13L101C939
+import Pure13L101C940
+import Pure13L101C941
+import Pure13L101C942
+import Pure13L101C943
+import Pure13L101C944
+import Pure13L101C945
+import Pure13L101C946
+import Pure13L101C947
+import Pure13L101C948
+import Pure13L101C949
+import Pure13L101C950
+import Pure13L101C951
+import Pure13L101C952
+import Pure13L101C953
+import Pure13L101C954
+import Pure13L101C956
+import Pure13L101C957
+import Pure13L101C958
+import Pure13L101C959
+import Pure13L101C960
+import Pure13L101C961
+import Pure13L101C962
+import Pure13L101C963
+import Pure13L101C964
+import Pure13L101C965
+import Pure13L101C966
+import Pure13L101C967
+import Pure13L101C968
+import Pure13L101C969
+import Pure13L101C970
+import Pure13L101C971
+import Pure13L101C972
+import Pure13L101C973
+import Pure13L101C974
+import Pure13L101C975
+import Pure13L101C976
+import Pure13L101C977
+import Pure13L101C978
+import Pure13L101C979
+import Pure13L101C980
+import Pure13L101C981
+import Pure13L101C982
+import Pure13L101C983
+import Pure13L101C984
+import Pure13L101C985
+import Pure13L101C986
+import Pure13L101C987
+import Pure13L101C988
+import Pure13L101C989
+import Pure13L101C990
+import Pure13L101C991
+import Pure13L101C992
+import Pure13L101C993
+import Pure13L101C995
+import Pure13L101C996
+import Pure13L101C999
+import Pure13L101C1000
+import Pure13L101C1001
+import Pure13L101C1002
+import Pure13L101C1006
+import Pure13L101C1007
+import Pure13L101C1010
+import Pure13L101C1011
+import Pure13L101C1012
+import Pure13L101C1015
+import Pure13L101C1016
+import Pure13L101C1017
+import Pure13L101C1018
+import Pure13L101C1019
+import Pure13L101C1025
+import Pure13L101C1026
+import Pure13L101C1027
+import Pure13L101C1030
+import Pure13L101C1031
+import Pure13L101C1032
+import Pure13L101C1033
+import Pure13L101C1034
+import Pure13L101C1037
+import Pure13L101C1038
+import Pure13L101C1042
+import Pure13L101C1043
+import Pure13L101C1044
+import Pure13L101C1046
+import Pure13L101C1047
+import Pure13L101C1048
+import Pure13L101C1049
+import Pure13L101C1050
+import Pure13L101C1051
+import Pure13L101C1052
+import Pure13L101C1053
+import Pure13L101C1054
+import Pure13L101C1055
+import Pure13L101C1056
+import Pure13L101C1057
+import Pure13L101C1058
+import Pure13L101C1059
+import Pure13L101C1060
+import Pure13L101C1061
+import Pure13L101C1062
+import Pure13L101C1063
+import Pure13L101C1064
+import Pure13L101C1065
+import Pure13L101C1066
+import Pure13L101C1067
+import Pure13L101C1068
+import Pure13L101C1069
+import Pure13L101C1070
+import Pure13L101C1071
+import Pure13L101C1072
+import Pure13L101C1073
+import Pure13L101C1074
+import Pure13L101C1075
+import Pure13L101C1076
+import Pure13L101C1077
+import Pure13L101C1078
+import Pure13L101C1079
+import Pure13L101C1080
+import Pure13L101C1081
+import Pure13L101C1082
+import Pure13L101C1083
+import Pure13L101C1084
+import Pure13L101C1085
+import Pure13L101C1086
+import Pure13L101C1088
+import Pure13L101C1089
+import Pure13L101C1090
+import Pure13L101C1091
+import Pure13L101C1092
+import Pure13L101C1096
+import Pure13L101C1097
+import Pure13L101C1100
+import Pure13L101C1101
+import Pure13L101C1102
+import Pure13L101C1103
+import Pure13L101C1104
+import Pure13L101C1105
+import Pure13L101C1108
+import Pure13L101C1109
+import Pure13L101C1110
+import Pure13L101C1111
+import Pure13L101C1112
+import Pure13L101C1113
+import Pure13L101C1114
+import Pure13L101C1115
+import Pure13L101C1116
+import Pure13L101C1117
+import Pure13L101C1118
+import Pure13L101C1119
+import Pure13L101C1120
+import Pure13L101C1121
+import Pure13L101C1122
+import Pure13L101C1123
+import Pure13L101C1124
+import Pure13L101C1125
+import Pure13L101C1126
+import Pure13L101C1127
+import Pure13L101C1129
+import Pure13L101C1130
+import Pure13L101C1132
+import Pure13L101C1133
+import Pure13L101C1134
+import Pure13L101C1135
+import Pure13L101C1136
+import Pure13L101C1138
+import Pure13L101C1139
+import Pure13L101C1140
+import Pure13L101C1141
+import Pure13L101C1142
+import Pure13L101C1147
+import Pure13L101C1148
+import Pure13L101C1149
+import Pure13L101C1150
+import Pure13L101C1151
+import Pure13L101C1153
+import Pure13L101C1154
+import Pure13L101C1155
+import Pure13L101C1156
+import Pure13L101C1159
+import Pure13L101C1160
+import Pure13L101C1161
+import Pure13L101C1162
+import Pure13L101C1163
+import Pure13L101C1165
+import Pure13L101C1166
+import Pure13L101C1167
+import Pure13L101C1168
+import Pure13L101C1169
+import Pure13L101C1172
+import Pure13L101C1173
+import Pure13L101C1174
+import Pure13L101C1179
+import Pure13L101C1180
+import Pure13L101C1181
+import Pure13L101C1182
+import Pure13L101C1183
+import Pure13L101C1184
+import Pure13L101C1185
+import Pure13L101C1186
+import Pure13L101C1187
+import Pure13L101C1188
+import Pure13L101C1189
+import Pure13L101C1190
+import Pure13L101C1194
+import Pure13L101C1195
+import Pure13L101C1196
+import Pure13L101C1197
+import Pure13L101C1198
+import Pure13L101C1199
+import Pure13L101C1200
+import Pure13L101C1201
+import Pure13L101C1202
+import Pure13L101C1203
+import Pure13L101C1205
+import Pure13L101C1206
+import Pure13L101C1207
+import Pure13L101C1208
+import Pure13L101C1209
+import Pure13L101C1210
+import Pure13L101C1213
+import Pure13L101C1214
+import Pure13L101C1215
+import Pure13L101C1216
+import Pure13L101C1219
+import Pure13L101C1220
+import Pure13L101C1221
+import Pure13L101C1222
+import Pure13L101C1223
+import Pure13L101C1224
+import Pure13L101C1226
+import Pure13L101C1227
+import Pure13L101C1228
+import Pure13L101C1229
+import Pure13L101C1230
+import Pure13L101C1231
+import Pure13L101C1232
+import Pure13L101C1233
+import Pure13L101C1234
+import Pure13L101C1236
+import Pure13L101C1237
+import Pure13L101C1238
+import Pure13L101C1239
+import Pure13L101C1240
+import Pure13L101C1241
+import Pure13L101C1243
+import Pure13L101C1244
+import Pure13L101C1245
+import Pure13L101C1250
+import Pure13L101C1251
+import Pure13L101C1252
+import Pure13L101C1253
+import Pure13L101C1254
+import Pure13L101C1255
+import Pure13L101C1256
+import Pure13L101C1257
+import Pure13L101C1258
+import Pure13L101C1259
+import Pure13L101C1260
+import Pure13L101C1262
+import Pure13L101C1263
+import Pure13L101C1264
+import Pure13L101C1270
+import Pure13L101C1271
+import Pure13L101C1273
+import Pure13L101C1274
+import Pure13L101C1275
+import Pure13L101C1276
+import Pure13L101C1277
+import Pure13L101C1278
+import Pure13L101C1279
+import Pure13L101C1280
+import Pure13L101C1281
+import Pure13L101C1282
+import Pure13L101C1283
+import Pure13L101C1284
+import Pure13L101C1285
+import Pure13L101C1286
+import Pure13L101C1287
+import Pure13L101C1288
+import Pure13L101C1290
+import Pure13L101C1291
+import Pure13L101C1292
+import Pure13L101C1296
+import Pure13L101C1297
+import Pure13L101C1299
+import Pure13L101C1300
+import Pure13L101C1302
+import Pure13L101C1303
+import Pure13L101C1304
+import Pure13L101C1305
+import Pure13L101C1308
+import Pure13L101C1309
+import Pure13L101C1310
+import Pure13L101C1311
+import Pure13L101C1312
+import Pure13L101C1313
+import Pure13L101C1314
+import Pure13L101C1315
+import Pure13L101C1316
+import Pure13L101C1317
+import Pure13L101C1319
+import Pure13L101C1320
+import Pure13L101C1321
+import Pure13L101C1322
+import Pure13L101C1323
+import Pure13L101C1326
+import Pure13L101C1327
+import Pure13L101C1328
+import Pure13L101C1329
+import Pure13L101C1331
+import Pure13L101C1332
+import Pure13L101C1333
+import Pure13L101C1334
+import Pure13L101C1335
+import Pure13L101C1336
+import Pure13L101C1337
+import Pure13L101C1338
+import Pure13L101C1339
+import Pure13L101C1340
+import Pure13L101C1341
+import Pure13L101C1342
+import Pure13L101C1343
+import Pure13L101C1344
+import Pure13L101C1345
+import Pure13L101C1347
+import Pure13L101C1348
+import Pure13L101C1350
+import Pure13L101C1351
+import Pure13L101C1352
+import Pure13L101C1353
+import Pure13L101C1354
+import Pure13L101C1355
+import Pure13L101C1356
+import Pure13L101C1357
+import Pure13L101C1358
+import Pure13L101C1359
+import Pure13L101C1360
+import Pure13L101C1363
+import Pure13L101C1364
+import Pure13L101C1365
+import Pure13L101C1366
+import Pure13L101C1367
+import Pure13L101C1368
+import Pure13L101C1369
+import Pure13L101C1370
+import Pure13L101C1373
+import Pure13L101C1374
+import Pure13L101C1375
+import Pure13L101C1377
+import Pure13L101C1378
+import Pure13L101C1379
+import Pure13L101C1380
+import Pure13L101C1381
+import Pure13L101C1382
+import Pure13L101C1385
+import Pure13L101C1386
+import Pure13L101C1387
+import Pure13L101C1388
+import Pure13L101C1389
+import Pure13L101C1390
+import Pure13L101C1391
+import Pure13L101C1392
+import Pure13L101C1397
+import Pure13L101C1398
+import Pure13L101C1399
+import Pure13L101C1400
+import Pure13L101C1402
+import Pure13L101C1403
+import Pure13L101C1404
+import Pure13L101C1405
+import Pure13L101C1406
+import Pure13L101C1407
+import Pure13L101C1408
+import Pure13L101C1409
+import Pure13L101C1410
+import Pure13L101C1411
+import Pure13L101C1412
+import Pure13L101C1413
+import Pure13L101C1414
+import Pure13L101C1415
+import Pure13L101C1418
+import Pure13L101C1419
+import Pure13L101C1420
+import Pure13L101C1421
+import Pure13L101C1424
+import Pure13L101C1425
+import Pure13L101C1426
+import Pure13L101C1427
+import Pure13L101C1433
+import Pure13L101C1434
+import Pure13L101C1435
+import Pure13L101C1436
+import Pure13L101C1437
+import Pure13L101C1438
+import Pure13L101C1439
+import Pure13L101C1444
+import Pure13L101C1445
+import Pure13L101C1447
+import Pure13L101C1448
+import Pure13L101C1449
+import Pure13L101C1450
+import Pure13L101C1451
+import Pure13L101C1454
+import Pure13L101C1455
+import Pure13L101C1456
+import Pure13L101C1457
+import Pure13L101C1458
+import Pure13L101C1459
+import Pure13L101C1460
+import Pure13L101C1461
+import Pure13L101C1462
+import Pure13L101C1463
+import Pure13L101C1464
+import Pure13L101C1465
+import Pure13L101C1467
+import Pure13L101C1468
+import Pure13L101C1469
+import Pure13L101C1470
+import Pure13L101C1471
+import Pure13L101C1472
+import Pure13L101C1473
+import Pure13L101C1474
+import Pure13L101C1475
+import Pure13L101C1476
+import Pure13L101C1477
+import Pure13L101C1478
+import Pure13L101C1479
+import Pure13L101C1480
+import Pure13L101C1481
+import Pure13L101C1482
+import Pure13L101C1483
+import Pure13L101C1484
+import Pure13L101C1485
+import Pure13L101C1486
+import Pure13L101C1487
+import Pure13L101C1488
+import Pure13L101C1489
+import Pure13L101C1490
+import Pure13L101C1491
+import Pure13L101C1492
+import Pure13L101C1493
+import Pure13L101C1494
+import Pure13L101C1495
+import Pure13L101C1499
+import Pure13L101C1500
+import Pure13L101C1503
+import Pure13L101C1504
+import Pure13L101C1505
+import Pure13L101C1506
+import Pure13L101C1509
+import Pure13L101C1510
+import Pure13L101C1511
+import Pure13L101C1512
+import Pure13L101C1513
+import Pure13L101C1517
+import Pure13L101C1518
+import Pure13L101C1519
+import Pure13L101C1522
+import Pure13L101C1523
+import Pure13L101C1524
+import Pure13L101C1527
+import Pure13L101C1528
+import Pure13L101C1529
+import Pure13L101C1530
+import Pure13L101C1531
+import Pure13L101C1532
+import Pure13L101C1533
+import Pure13L101C1534
+import Pure13L101C1535
+import Pure13L101C1536
+import Pure13L101C1537
+import Pure13L101C1538
+import Pure13L101C1539
+import Pure13L101C1540
+import Pure13L101C1541
+import Pure13L101C1542
+import Pure13L101C1543
+import Pure13L101C1544
+import Pure13L101C1545
+import Pure13L101C1546
+import Pure13L101C1547
+import Pure13L101C1548
+import Pure13L101C1549
+import Pure13L101C1550
+import Pure13L101C1551
+import Pure13L101C1554
+import Pure13L101C1555
+import Pure13L101C1556
+import Pure13L101C1557
+import Pure13L101C1558
+import Pure13L101C1561
+import Pure13L101C1562
+import Pure13L101C1563
+import Pure13L101C1564
+import Pure13L101C1565
+import Pure13L101C1566
+import Pure13L101C1567
+import Pure13L101C1568
+import Pure13L101C1569
+import Pure13L101C1570
+import Pure13L101C1571
+import Pure13L101C1572
+import Pure13L101C1573
+import Pure13L101C1574
+import Pure13L101C1576
+import Pure13L101C1577
+import Pure13L101C1578
+import Pure13L101C1579
+import Pure13L101C1580
+import Pure13L101C1581
+import Pure13L101C1582
+import Pure13L101C1583
+import Pure13L101C1584
+import Pure13L101C1585
+import Pure13L101C1586
+import Pure13L101C1587
+import Pure13L101C1588
+import Pure13L101C1589
+import Pure13L101C1590
+import Pure13L101C1591
+import Pure13L101C1592
+import Pure13L101C1593
+import Pure13L101C1594
+import Pure13L101C1595
+import Pure13L101C1596
+import Pure13L101C1597
+import Pure13L101C1598
+import Pure13L101C1599
+import Pure13L101C1600
+import Pure13L101C1601
+import Pure13L101C1602
+import Pure13L101C1603
+import Pure13L101C1604
+import Pure13L101C1605
+import Pure13L101C1609
+import Pure13L101C1610
+import Pure13L101C1611
+import Pure13L101C1612
+import Pure13L101C1613
+import Pure13L101C1614
+import Pure13L101C1615
+import Pure13L101C1616
+import Pure13L101C1617
+import Pure13L101C1618
+import Pure13L101C1621
+import Pure13L101C1622
+import Pure13L101C1623
+import Pure13L101C1624
+import Pure13L101C1625
+import Pure13L101C1626
+import Pure13L101C1628
+import Pure13L101C1629
+import Pure13L101C1634
+import Pure13L101C1635
+import Pure13L101C1642
+import Pure13L101C1643
+import Pure13L101C1644
+import Pure13L101C1645
+import Pure13L101C1648
+import Pure13L101C1649
+import Pure13L101C1650
+import Pure13L101C1651
+import Pure13L101C1652
+import Pure13L101C1653
+import Pure13L101C1654
+import Pure13L101C1655
+import Pure13L101C1656
+import Pure13L101C1657
+import Pure13L101C1658
+import Pure13L101C1659
+import Pure13L101C1660
+import Pure13L101C1661
+import Pure13L101C1662
+import Pure13L101C1663
+import Pure13L101C1664
+import Pure13L101C1665
+import Pure13L101C1666
+import Pure13L101C1667
+import Pure13L101C1668
+import Pure13L101C1669
+import Pure13L101C1670
+import Pure13L101C1671
+import Pure13L101C1673
+import Pure13L101C1674
+import Pure13L101C1675
+import Pure13L101C1676
+import Pure13L101C1677
+import Pure13L101C1679
+import Pure13L101C1680
+import Pure13L101C1681
+import Pure13L101C1682
+import Pure13L101C1683
+import Pure13L101C1684
+import Pure13L101C1685
+import Pure13L101C1689
+import Pure13L101C1690
+import Pure13L101C1694
+import Pure13L101C1695
+import Pure13L101C1699
+import Pure13L101C1700
+import Pure13L101C1701
+import Pure13L101C1702
+import Pure13L101C1709
+import Pure13L101C1710
+import Pure13L101C1711
+import Pure13L101C1712
+import Pure13L101C1713
+import Pure13L101C1714
+import Pure13L101C1715
+import Pure13L101C1716
+import Pure13L101C1717
+import Pure13L101C1718
+import Pure13L101C1719
+import Pure13L101C1720
+import Pure13L101C1721
+import Pure13L101C1722
+import Pure13L101C1723
+import Pure13L101C1724
+import Pure13L101C1725
+import Pure13L101C1726
+import Pure13L101C1727
+import Pure13L101C1728
+import Pure13L101C1729
+import Pure13L101C1730
+import Pure13L101C1731
+import Pure13L101C1735
+import Pure13L101C1736
+import Pure13L101C1737
+import Pure13L101C1738
+import Pure13L101C1740
+import Pure13L101C1741
+import Pure13L101C1742
+import Pure13L101C1743
+import Pure13L101C1744
+import Pure13L101C1749
+import Pure13L101C1750
+import Pure13L101C1751
+import Pure13L101C1752
+import Pure13L101C1753
+import Pure13L101C1754
+import Pure13L101C1755
+import Pure13L101C1756
+import Pure13L101C1757
+import Pure13L101C1758
+import Pure13L101C1759
+import Pure13L101C1760
+import Pure13L101C1761
+import Pure13L101C1762
+import Pure13L101C1763
+import Pure13L101C1764
+import Pure13L101C1765
+import Pure13L101C1766
+import Pure13L101C1767
+import Pure13L101C1768
+import Pure13L101C1769
+import Pure13L101C1770
+import Pure13L101C1774
+import Pure13L101C1775
+import Pure13L101C1776
+import Pure13L101C1781
+import Pure13L101C1782
+import Pure13L101C1783
+import Pure13L101C1787
+import Pure13L101C1788
+import Pure13L101C1789
+import Pure13L101C1790
+import Pure13L101C1791
+import Pure13L101C1795
+import Pure13L101C1796
+import Pure13L101C1797
+import Pure13L101C1798
+import Pure13L101C1799
+import Pure13L101C1800
+import Pure13L101C1804
+import Pure13L101C1805
+import Pure13L101C1806
+import Pure13L101C1807
+import Pure13L101C1808
+import Pure13L101C1810
+import Pure13L101C1811
+import Pure13L101C1812
+import Pure13L101C1813
+import Pure13L101C1814
+import Pure13L101C1815
+import Pure13L101C1816
+import Pure13L101C1817
+import Pure13L101C1818
+import Pure13L101C1819
+import Pure13L101C1820
+import Pure13L101C1821
+import Pure13L101C1822
+import Pure13L101C1823
+import Pure13L101C1824
+import Pure13L101C1825
+import Pure13L101C1826
+import Pure13L101C1827
+import Pure13L101C1828
+import Pure13L101C1829
+import Pure13L101C1830
+import Pure13L101C1831
+import Pure13L101C1832
+import Pure13L101C1833
+import Pure13L101C1834
+import Pure13L101C1835
+import Pure13L101C1836
+import Pure13L101C1837
+import Pure13L101C1838
+import Pure13L101C1839
+import Pure13L101C1840
+import Pure13L101C1841
+import Pure13L101C1842
+import Pure13L101C1843
+import Pure13L101C1844
+import Pure13L101C1845
+import Pure13L101C1846
+import Pure13L101C1847
+import Pure13L101C1848
+import Pure13L101C1849
+import Pure13L101C1850
+import Pure13L101C1851
+import Pure13L101C1852
+import Pure13L101C1853
+import Pure13L101C1854
+import Pure13L101C1855
+import Pure13L101C1856
+import Pure13L101C1857
+import Pure13L101C1858
+import Pure13L101C1859
+import Pure13L101C1860
+import Pure13L101C1861
+import Pure13L101C1862
+import Pure13L101C1863
+import Pure13L101C1864
+import Pure13L101C1865
+import Pure13L101C1866
+import Pure13L101C1867
+import Pure13L101C1868
+import Pure13L101C1869
+import Pure13L101C1870
+import Pure13L101C1871
+import Pure13L101C1872
+import Pure13L101C1873
+import Pure13L101C1874
+import Pure13L101C1875
+import Pure13L101C1876
+import Pure13L101C1877
+import Pure13L101C1878
+import Pure13L101C1879
+import Pure13L101C1880
+import Pure13L101C1881
+import Pure13L101C1882
+import Pure13L101C1883
+import Pure13L101C1884
+import Pure13L101C1885
+import Pure13L101C1886
+import Pure13L101C1887
+import Pure13L101C1888
+import Pure13L101C1889
+import Pure13L101C1890
+import Pure13L101C1891
+import Pure13L101C1892
+import Pure13L101C1893
+import Pure13L101C1894
+import Pure13L101C1895
+import Pure13L101C1896
+import Pure13L101C1897
+import Pure13L101C1898
+import Pure13L101C1899
+import Pure13L101C1900
+import Pure13L101C1901
+import Pure13L101C1902
+import Pure13L101C1903
+import Pure13L101C1904
+import Pure13L101C1905
+import Pure13L101C1909
+import Pure13L101C1910
+import Pure13L101C1911
+import Pure13L101C1912
+import Pure13L101C1913
+import Pure13L101C1914
+import Pure13L101C1915
+import Pure13L101C1916
+import Pure13L101C1917
+import Pure13L101C1918
+import Pure13L101C1919
+import Pure13L101C1920
+import Pure13L101C1921
+import Pure13L101C1922
+import Pure13L101C1923
+import Pure13L101C1924
+import Pure13L101C1925
+import Pure13L101C1926
+import Pure13L101C1927
+import Pure13L101C1928
+import Pure13L101C1929
+import Pure13L101C1930
+import Pure13L101C1931
+import Pure13L101C1932
+import Pure13L101C1933
+import Pure13L101C1934
+import Pure13L101C1935
+import Pure13L101C1936
+import Pure13L101C1937
+import Pure13L101C1938
+import Pure13L101C1939
+import Pure13L101C1940
+import Pure13L101C1941
+import Pure13L101C1942
+import Pure13L101C1943
+import Pure13L101C1944
+import Pure13L101C1945
+import Pure13L101C1946
+import Pure13L101C1947
+import Pure13L101C1948
+import Pure13L101C1949
+import Pure13L101C1950
+import Pure13L101C1951
+import Pure13L101C1952
+import Pure13L101C1953
+import Pure13L101C1954
+import Pure13L101C1955
+import Pure13L101C1956
+import Pure13L101C1957
+import Pure13L101C1958
+import Pure13L101C1959
+import Pure13L101C1960
+import Pure13L101C1961
+import Pure13L101C1962
+import Pure13L101C1963
+import Pure13L101C1964
+import Pure13L101C1965
+import Pure13L101C1966
+import Pure13L101C1967
+import Pure13L101C1968
+import Pure13L101C1969
+import Pure13L101C1970
+import Pure13L101C1971
+import Pure13L101C1973
+import Pure13L101C1974
+import Pure13L101C1975
+import Pure13L101C1976
+import Pure13L101C1977
+import Pure13L101C1978
+import Pure13L101C1979
+import Pure13L101C1980
+import Pure13L101C1981
+import Pure13L101C1982
+import Pure13L101C1983
+import Pure13L101C1984
+import Pure13L101C1985
+import Pure13L101C1986
+import Pure13L101C1987
+import Pure13L101C1988
+import Pure13L101C1989
+import Pure13L101C1990
+import Pure13L101C1991
+import Pure13L101C1992
+import Pure13L101C1993
+import Pure13L101C1994
+import Pure13L101C1995
+import Pure13L101C1996
+import Pure13L101C1997
+import Pure13L101C1998
+import Pure13L101C1999
+import Pure13L101C2000
+import Pure13L101C2001
+import Pure13L101C2006
+import Pure13L101C2007
+import Pure13L101C2008
+import Pure13L101C2009
+import Pure13L101C2010
+import Pure13L101C2011
+import Pure13L101C2012
+import Pure13L101C2013
+import Pure13L101C2014
+import Pure13L101C2015
+import Pure13L101C2016
+import Pure13L101C2017
+import Pure13L101C2018
+import Pure13L101C2019
+import Pure13L101C2020
+import Pure13L101C2021
+import Pure13L101C2022
+import Pure13L101C2023
+import Pure13L101C2024
+import Pure13L101C2025
+import Pure13L101C2026
+import Pure13L101C2027
+import Pure13L101C2028
+import Pure13L101C2029
+import Pure13L101C2032
+import Pure13L101C2033
+import Pure13L101C2034
+import Pure13L101C2037
+import Pure13L101C2038
+import Pure13L101C2039
+import Pure13L101C2040
+import Pure13L101C2044
+import Pure13L101C2045
+import Pure13L101C2046
+import Pure13L101C2047
+import Pure13L101C2048
+import Pure13L101C2049
+import Pure13L101C2053
+import Pure13L101C2054
+import Pure13L101C2055
+import Pure13L101C2056
+import Pure13L101C2057
+import Pure13L101C2061
+import Pure13L101C2062
+import Pure13L101C2063
+import Pure13L101C2064
+import Pure13L101C2065
+import Pure13L101C2069
+import Pure13L101C2070
+import Pure13L101C2071
+import Pure13L101C2075
+import Pure13L101C2076
+import Pure13L101C2078
+import Pure13L101C2079
+import Pure13L101C2080
+import Pure13L101C2081
+import Pure13L101C2082
+import Pure13L101C2083
+import Pure13L101C2086
+import Pure13L101C2087
+import Pure13L101C2088
+import Pure13L101C2089
+import Pure13L101C2090
+import Pure13L101C2091
+import Pure13L101C2093
+import Pure13L101C2094
+import Pure13L101C2095
+import Pure13L101C2096
+import Pure13L101C2097
+import Pure13L101C2098
+import Pure13L101C2099
+import Pure13L101C2101
+import Pure13L101C2102
+import Pure13L101C2103
+import Pure13L101C2110
+import Pure13L101C2111
+import Pure13L101C2112
+import Pure13L101C2114
+import Pure13L101C2115
+import Pure13L101C2116
+import Pure13L101C2117
+import Pure13L101C2118
+import Pure13L101C2119
+import Pure13L101C2120
+import Pure13L101C2122
+import Pure13L101C2123
+import Pure13L101C2124
+import Pure13L101C2125
+import Pure13L101C2128
+import Pure13L101C2129
+import Pure13L101C2130
+import Pure13L101C2131
+import Pure13L101C2132
+import Pure13L101C2133
+import Pure13L101C2134
+import Pure13L101C2135
+import Pure13L101C2136
+import Pure13L101C2137
+import Pure13L101C2138
+import Pure13L101C2139
+import Pure13L101C2141
+import Pure13L101C2142
+import Pure13L101C2143
+import Pure13L101C2145
+import Pure13L101C2146
+import Pure13L101C2147
+import Pure13L101C2148
+import Pure13L101C2150
+import Pure13L101C2151
+import Pure13L101C2152
+import Pure13L101C2153
+import Pure13L101C2157
+import Pure13L101C2158
+
+set_option maxRecDepth 120000
+set_option maxHeartbeats 16000000
+namespace Pure13L101
+open SignedFrontier LeapsInBounds.Proofs.GolombShiftedPolymatroid.Core
+open LeapsInBounds.Golomb LeapsInBounds.Proofs.GolombShiftedPolymatroid.Bridge
+
+theorem step4067 : Forces 13 101 7 [1,2,0,4,0,0,0,0,0,0,6,5] [] Required := by
+  refine splitGap ?_ step10157 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10158⟩, True.intro⟩, step10159⟩, step10160⟩, step10161⟩, step10162⟩, step10163⟩, step10164⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step1441 : Forces 13 101 6 [1,2,0,0,4,0,0,0,0,0,0,5] [] Required := by
+  refine splitGap ?_ step4077 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step4078⟩, step4079⟩, True.intro⟩, step4080⟩, step4081⟩, step4082⟩, step4083⟩, step4084⟩, step4085⟩, True.intro⟩
+  decide +kernel
+
+theorem step4103 : Forces 13 101 7 [1,2,0,0,0,4,0,0,0,0,6,5] [] Required := by
+  refine splitGap ?_ step10269 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10270⟩, step10271⟩, step10272⟩, True.intro⟩, step10273⟩, step10274⟩, step10275⟩, step10276⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4130 : Forces 13 101 7 [1,2,0,0,0,0,4,0,0,0,6,5] [] Required := by
+  refine splitGap ?_ step10341 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10342⟩, step10343⟩, step10344⟩, step10345⟩, True.intro⟩, step10346⟩, step10347⟩, step10348⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4157 : Forces 13 101 7 [1,2,0,0,0,0,0,4,0,0,5,6] [] Required := by
+  refine splitGap ?_ step10373 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10374⟩, step10375⟩, step10376⟩, step10377⟩, step10378⟩, True.intro⟩, step10379⟩, step10380⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4166 : Forces 13 101 7 [1,2,0,0,0,0,0,4,0,0,6,5] [] Required := by
+  refine splitGap ?_ step10421 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10422⟩, step10423⟩, step10424⟩, step10425⟩, step10426⟩, True.intro⟩, step10427⟩, step10428⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step1481 : Forces 13 101 6 [1,2,0,0,0,0,0,0,4,0,0,5] [] Required := by
+  refine splitGap ?_ step4176 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step4177⟩, step4178⟩, step4179⟩, step4180⟩, step4181⟩, step4182⟩, True.intro⟩, step4183⟩, step4184⟩, True.intro⟩
+  decide +kernel
+
+theorem step4217 : Forces 13 101 7 [1,2,0,0,0,0,6,0,0,4,0,5] [] Required := by
+  refine splitGap ?_ step10517 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10518⟩, step10519⟩, step10520⟩, step10521⟩, True.intro⟩, step10522⟩, step10523⟩, True.intro⟩, step10524⟩, True.intro⟩
+  decide +kernel
+
+theorem step4218 : Forces 13 101 7 [1,2,0,0,0,0,0,6,0,4,0,5] [] Required := by
+  refine splitGap ?_ step10525 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10526⟩, step10527⟩, step10528⟩, step10529⟩, step10530⟩, True.intro⟩, step10531⟩, True.intro⟩, step10532⟩, True.intro⟩
+  decide +kernel
+
+theorem step4220 : Forces 13 101 7 [1,2,0,0,0,0,0,0,0,4,6,5] [] Required := by
+  refine splitGap ?_ step10533 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10534⟩, step10535⟩, step10536⟩, step10537⟩, step10538⟩, step10539⟩, step10540⟩, True.intro⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4229 : Forces 13 101 7 [1,2,0,5,0,0,0,0,0,0,4,6] [] Required := by
+  refine splitGap ?_ step10541 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10542⟩, True.intro⟩, step10543⟩, step10544⟩, step10545⟩, step10546⟩, step10547⟩, step10548⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4238 : Forces 13 101 7 [1,2,0,0,5,0,0,0,0,0,4,6] [] Required := by
+  refine splitGap ?_ step10549 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10550⟩, step10551⟩, True.intro⟩, step10552⟩, step10553⟩, step10554⟩, step10555⟩, step10556⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4247 : Forces 13 101 7 [1,2,0,0,0,5,0,0,0,0,4,6] [] Required := by
+  refine splitGap ?_ step10565 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10566⟩, step10567⟩, step10568⟩, True.intro⟩, step10569⟩, step10570⟩, step10571⟩, step10572⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4256 : Forces 13 101 7 [1,2,0,0,0,0,5,0,0,0,4,6] [] Required := by
+  refine splitGap ?_ step10573 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10574⟩, step10575⟩, step10576⟩, step10577⟩, True.intro⟩, step10578⟩, step10579⟩, step10580⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4265 : Forces 13 101 7 [1,2,0,0,0,0,0,5,0,0,4,6] [] Required := by
+  refine splitGap ?_ step10597 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10598⟩, step10599⟩, step10600⟩, step10601⟩, step10602⟩, True.intro⟩, step10603⟩, step10604⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4286 : Forces 13 101 7 [1,2,0,6,0,0,0,0,0,0,4,5] [] Required := by
+  refine splitGap ?_ step10621 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10622⟩, True.intro⟩, step10623⟩, step10624⟩, step10625⟩, step10626⟩, step10627⟩, step10628⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4287 : Forces 13 101 7 [1,2,0,0,6,0,0,0,0,0,4,5] [] Required := by
+  refine splitGap ?_ step10629 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10630⟩, step10631⟩, True.intro⟩, step10632⟩, step10633⟩, step10634⟩, step10635⟩, step10636⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4288 : Forces 13 101 7 [1,2,0,0,0,6,0,0,0,0,4,5] [] Required := by
+  refine splitGap ?_ step10637 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10638⟩, step10639⟩, step10640⟩, True.intro⟩, step10641⟩, step10642⟩, step10643⟩, step10644⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4289 : Forces 13 101 7 [1,2,0,0,0,0,6,0,0,0,4,5] [] Required := by
+  refine splitGap ?_ step10645 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10646⟩, step10647⟩, step10648⟩, step10649⟩, True.intro⟩, step10650⟩, step10651⟩, step10652⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4290 : Forces 13 101 7 [1,2,0,0,0,0,0,6,0,0,4,5] [] Required := by
+  refine splitGap ?_ step10653 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10654⟩, step10655⟩, step10656⟩, step10657⟩, step10658⟩, True.intro⟩, step10659⟩, step10660⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4291 : Forces 13 101 7 [1,2,0,0,0,0,0,0,6,0,4,5] [] Required := by
+  refine splitGap ?_ step10661 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10662⟩, step10663⟩, step10664⟩, step10665⟩, step10666⟩, step10667⟩, True.intro⟩, step10668⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4292 : Forces 13 101 7 [1,2,0,0,0,0,0,0,0,6,4,5] [] Required := by
+  refine splitGap ?_ step10669 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10670⟩, step10671⟩, step10672⟩, step10673⟩, step10674⟩, step10675⟩, step10676⟩, True.intro⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4296 : Forces 13 101 7 [1,2,0,5,0,6,0,0,0,0,0,4] [] Required := by
+  refine splitGap ?_ step10677 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10678⟩, True.intro⟩, step10679⟩, True.intro⟩, step10680⟩, step10681⟩, step10682⟩, step10683⟩, step10684⟩, True.intro⟩
+  decide +kernel
+
+theorem step4297 : Forces 13 101 7 [1,2,0,5,0,0,6,0,0,0,0,4] [] Required := by
+  refine splitGap ?_ step10685 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10686⟩, True.intro⟩, step10687⟩, step10688⟩, True.intro⟩, step10689⟩, step10690⟩, step10691⟩, step10692⟩, True.intro⟩
+  decide +kernel
+
+theorem step4298 : Forces 13 101 7 [1,2,0,5,0,0,0,6,0,0,0,4] [] Required := by
+  refine splitGap ?_ step10693 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10694⟩, True.intro⟩, step10695⟩, step10696⟩, step10697⟩, True.intro⟩, step10698⟩, step10699⟩, step10700⟩, True.intro⟩
+  decide +kernel
+
+theorem step4300 : Forces 13 101 7 [1,2,0,5,0,0,0,0,0,6,0,4] [] Required := by
+  refine splitGap ?_ step10709 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10710⟩, True.intro⟩, step10711⟩, step10712⟩, step10713⟩, step10714⟩, step10715⟩, True.intro⟩, step10716⟩, True.intro⟩
+  decide +kernel
+
+theorem step4301 : Forces 13 101 7 [1,2,0,5,0,0,0,0,0,0,6,4] [] Required := by
+  refine splitGap ?_ step10717 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10718⟩, True.intro⟩, step10719⟩, step10720⟩, step10721⟩, step10722⟩, step10723⟩, step10724⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4306 : Forces 13 101 7 [1,2,0,0,5,0,6,0,0,0,0,4] [] Required := by
+  refine splitGap ?_ step10733 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10734⟩, step10735⟩, True.intro⟩, step10736⟩, True.intro⟩, step10737⟩, step10738⟩, step10739⟩, step10740⟩, True.intro⟩
+  decide +kernel
+
+theorem step4308 : Forces 13 101 7 [1,2,0,0,5,0,0,0,6,0,0,4] [] Required := by
+  refine splitGap ?_ step10749 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10750⟩, step10751⟩, True.intro⟩, step10752⟩, step10753⟩, step10754⟩, True.intro⟩, step10755⟩, step10756⟩, True.intro⟩
+  decide +kernel
+
+theorem step4310 : Forces 13 101 7 [1,2,0,0,5,0,0,0,0,0,6,4] [] Required := by
+  refine splitGap ?_ step10765 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10766⟩, step10767⟩, True.intro⟩, step10768⟩, step10769⟩, step10770⟩, step10771⟩, step10772⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4313 : Forces 13 101 7 [1,2,0,6,0,5,0,0,0,0,0,4] [] Required := by
+  refine splitGap ?_ step10773 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10774⟩, True.intro⟩, step10775⟩, True.intro⟩, step10776⟩, step10777⟩, step10778⟩, step10779⟩, step10780⟩, True.intro⟩
+  decide +kernel
+
+theorem step4316 : Forces 13 101 7 [1,2,0,0,0,5,0,6,0,0,0,4] [] Required := by
+  refine splitGap ?_ step10797 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10798⟩, step10799⟩, step10800⟩, True.intro⟩, step10801⟩, True.intro⟩, step10802⟩, step10803⟩, step10804⟩, True.intro⟩
+  decide +kernel
+
+theorem step4317 : Forces 13 101 7 [1,2,0,0,0,5,0,0,6,0,0,4] [] Required := by
+  refine splitGap ?_ step10805 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10806⟩, step10807⟩, step10808⟩, True.intro⟩, step10809⟩, step10810⟩, True.intro⟩, step10811⟩, step10812⟩, True.intro⟩
+  decide +kernel
+
+theorem step4318 : Forces 13 101 7 [1,2,0,0,0,5,0,0,0,6,0,4] [] Required := by
+  refine splitGap ?_ step10813 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10814⟩, step10815⟩, step10816⟩, True.intro⟩, step10817⟩, step10818⟩, step10819⟩, True.intro⟩, step10820⟩, True.intro⟩
+  decide +kernel
+
+theorem step4319 : Forces 13 101 7 [1,2,0,0,0,5,0,0,0,0,6,4] [] Required := by
+  refine splitGap ?_ step10821 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10822⟩, step10823⟩, step10824⟩, True.intro⟩, step10825⟩, step10826⟩, step10827⟩, step10828⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4322 : Forces 13 101 7 [1,2,0,6,0,0,5,0,0,0,0,4] [] Required := by
+  refine splitGap ?_ step10829 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10830⟩, True.intro⟩, step10831⟩, step10832⟩, True.intro⟩, step10833⟩, step10834⟩, step10835⟩, step10836⟩, True.intro⟩
+  decide +kernel
+
+theorem step4323 : Forces 13 101 7 [1,2,0,0,6,0,5,0,0,0,0,4] [] Required := by
+  refine splitGap ?_ step10837 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10838⟩, step10839⟩, True.intro⟩, step10840⟩, True.intro⟩, step10841⟩, step10842⟩, step10843⟩, step10844⟩, True.intro⟩
+  decide +kernel
+
+theorem step4326 : Forces 13 101 7 [1,2,0,0,0,0,5,0,6,0,0,4] [] Required := by
+  refine splitGap ?_ step10861 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10862⟩, step10863⟩, step10864⟩, step10865⟩, True.intro⟩, step10866⟩, True.intro⟩, step10867⟩, step10868⟩, True.intro⟩
+  decide +kernel
+
+theorem step4327 : Forces 13 101 7 [1,2,0,0,0,0,5,0,0,6,0,4] [] Required := by
+  refine splitGap ?_ step10869 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10870⟩, step10871⟩, step10872⟩, step10873⟩, True.intro⟩, step10874⟩, step10875⟩, True.intro⟩, step10876⟩, True.intro⟩
+  decide +kernel
+
+theorem step4328 : Forces 13 101 7 [1,2,0,0,0,0,5,0,0,0,6,4] [] Required := by
+  refine splitGap ?_ step10877 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10878⟩, step10879⟩, step10880⟩, step10881⟩, True.intro⟩, step10882⟩, step10883⟩, step10884⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4331 : Forces 13 101 7 [1,2,0,6,0,0,0,5,0,0,0,4] [] Required := by
+  refine splitGap ?_ step10885 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10886⟩, True.intro⟩, step10887⟩, step10888⟩, step10889⟩, True.intro⟩, step10890⟩, step10891⟩, step10892⟩, True.intro⟩
+  decide +kernel
+
+theorem step4333 : Forces 13 101 7 [1,2,0,0,0,6,0,5,0,0,0,4] [] Required := by
+  refine splitGap ?_ step10901 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10902⟩, step10903⟩, step10904⟩, True.intro⟩, step10905⟩, True.intro⟩, step10906⟩, step10907⟩, step10908⟩, True.intro⟩
+  decide +kernel
+
+theorem step4336 : Forces 13 101 7 [1,2,0,0,0,0,0,5,0,6,0,4] [] Required := by
+  refine splitGap ?_ step10925 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10926⟩, step10927⟩, step10928⟩, step10929⟩, step10930⟩, True.intro⟩, step10931⟩, True.intro⟩, step10932⟩, True.intro⟩
+  decide +kernel
+
+theorem step4337 : Forces 13 101 7 [1,2,0,0,0,0,0,5,0,0,6,4] [] Required := by
+  refine splitGap ?_ step10933 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10934⟩, step10935⟩, step10936⟩, step10937⟩, step10938⟩, True.intro⟩, step10939⟩, step10940⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4341 : Forces 13 101 7 [1,2,0,0,6,0,0,0,5,0,0,4] [] Required := by
+  refine splitGap ?_ step10949 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10950⟩, step10951⟩, True.intro⟩, step10952⟩, step10953⟩, step10954⟩, True.intro⟩, step10955⟩, step10956⟩, True.intro⟩
+  decide +kernel
+
+theorem step4346 : Forces 13 101 7 [1,2,0,0,0,0,0,0,5,0,6,4] [] Required := by
+  refine splitGap ?_ step10981 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10982⟩, step10983⟩, step10984⟩, step10985⟩, step10986⟩, step10987⟩, True.intro⟩, step10988⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4349 : Forces 13 101 7 [1,2,0,6,0,0,0,0,0,5,0,4] [] Required := by
+  refine splitGap ?_ step10989 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10990⟩, True.intro⟩, step10991⟩, step10992⟩, step10993⟩, step10994⟩, step10995⟩, True.intro⟩, step10996⟩, True.intro⟩
+  decide +kernel
+
+theorem step4350 : Forces 13 101 7 [1,2,0,0,6,0,0,0,0,5,0,4] [] Required := by
+  refine splitGap ?_ step10997 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step10998⟩, step10999⟩, True.intro⟩, step11000⟩, step11001⟩, step11002⟩, step11003⟩, True.intro⟩, step11004⟩, True.intro⟩
+  decide +kernel
+
+theorem step4351 : Forces 13 101 7 [1,2,0,0,0,6,0,0,0,5,0,4] [] Required := by
+  refine splitGap ?_ step11005 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11006⟩, step11007⟩, step11008⟩, True.intro⟩, step11009⟩, step11010⟩, step11011⟩, True.intro⟩, step11012⟩, True.intro⟩
+  decide +kernel
+
+theorem step4352 : Forces 13 101 7 [1,2,0,0,0,0,6,0,0,5,0,4] [] Required := by
+  refine splitGap ?_ step11013 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11014⟩, step11015⟩, step11016⟩, step11017⟩, True.intro⟩, step11018⟩, step11019⟩, True.intro⟩, step11020⟩, True.intro⟩
+  decide +kernel
+
+theorem step4353 : Forces 13 101 7 [1,2,0,0,0,0,0,6,0,5,0,4] [] Required := by
+  refine splitGap ?_ step11021 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11022⟩, step11023⟩, step11024⟩, step11025⟩, step11026⟩, True.intro⟩, step11027⟩, True.intro⟩, step11028⟩, True.intro⟩
+  decide +kernel
+
+theorem step4355 : Forces 13 101 7 [1,2,0,0,0,0,0,0,0,5,6,4] [] Required := by
+  refine splitGap ?_ step11029 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11030⟩, step11031⟩, step11032⟩, step11033⟩, step11034⟩, step11035⟩, step11036⟩, True.intro⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4358 : Forces 13 101 7 [1,2,0,6,0,0,0,0,0,0,5,4] [] Required := by
+  refine splitGap ?_ step11037 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11038⟩, True.intro⟩, step11039⟩, step11040⟩, step11041⟩, step11042⟩, step11043⟩, step11044⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4359 : Forces 13 101 7 [1,2,0,0,6,0,0,0,0,0,5,4] [] Required := by
+  refine splitGap ?_ step11045 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11046⟩, step11047⟩, True.intro⟩, step11048⟩, step11049⟩, step11050⟩, step11051⟩, step11052⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4360 : Forces 13 101 7 [1,2,0,0,0,6,0,0,0,0,5,4] [] Required := by
+  refine splitGap ?_ step11053 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11054⟩, step11055⟩, step11056⟩, True.intro⟩, step11057⟩, step11058⟩, step11059⟩, step11060⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4361 : Forces 13 101 7 [1,2,0,0,0,0,6,0,0,0,5,4] [] Required := by
+  refine splitGap ?_ step11061 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11062⟩, step11063⟩, step11064⟩, step11065⟩, True.intro⟩, step11066⟩, step11067⟩, step11068⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4362 : Forces 13 101 7 [1,2,0,0,0,0,0,6,0,0,5,4] [] Required := by
+  refine splitGap ?_ step11069 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11070⟩, step11071⟩, step11072⟩, step11073⟩, step11074⟩, True.intro⟩, step11075⟩, step11076⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4363 : Forces 13 101 7 [1,2,0,0,0,0,0,0,6,0,5,4] [] Required := by
+  refine splitGap ?_ step11077 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11078⟩, step11079⟩, step11080⟩, step11081⟩, step11082⟩, step11083⟩, True.intro⟩, step11084⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4364 : Forces 13 101 7 [1,2,0,0,0,0,0,0,0,6,5,4] [] Required := by
+  refine splitGap ?_ step11085 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11086⟩, step11087⟩, step11088⟩, step11089⟩, step11090⟩, step11091⟩, step11092⟩, True.intro⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step429 : Forces 13 101 5 [1,0,2,0,0,0,0,0,0,0,3,4] [] Required := by
+  refine splitGap ?_ step1548 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step1549⟩, True.intro⟩, step1550⟩, step1551⟩, step1552⟩, step1553⟩, step1554⟩, step1555⟩, step1556⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step433 : Forces 13 101 5 [1,0,2,0,4,0,0,0,0,0,0,3] [] Required := by
+  refine splitGap ?_ step1557 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step1558⟩, True.intro⟩, step1559⟩, True.intro⟩, step1560⟩, step1561⟩, step1562⟩, step1563⟩, step1564⟩, step1565⟩, True.intro⟩
+  decide +kernel
+
+theorem step435 : Forces 13 101 5 [1,0,2,0,0,0,4,0,0,0,0,3] [] Required := by
+  refine splitGap ?_ step1575 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step1576⟩, True.intro⟩, step1577⟩, step1578⟩, step1579⟩, True.intro⟩, step1580⟩, step1581⟩, step1582⟩, step1583⟩, True.intro⟩
+  decide +kernel
+
+theorem step437 : Forces 13 101 5 [1,0,2,0,0,0,0,0,4,0,0,3] [] Required := by
+  refine splitGap ?_ step1593 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step1594⟩, True.intro⟩, step1595⟩, step1596⟩, step1597⟩, step1598⟩, step1599⟩, True.intro⟩, step1600⟩, step1601⟩, True.intro⟩
+  decide +kernel
+
+theorem step1605 : Forces 13 101 6 [1,0,2,0,5,0,0,0,0,0,4,3] [] Required := by
+  refine splitGap ?_ step4557 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step4558⟩, True.intro⟩, step4559⟩, True.intro⟩, step4560⟩, step4561⟩, step4562⟩, step4563⟩, step4564⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step11391 : Forces 13 101 8 [1,5,0,2,0,0,0,0,0,0,3,4] [] Required := by
+  refine splitGap ?_ step25164 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step25165⟩, True.intro⟩, step25166⟩, step25167⟩, step25168⟩, step25169⟩, step25170⟩, step25171⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4668 : Forces 13 101 7 [1,4,0,2,0,6,0,0,0,0,0,3] [] Required := by
+  refine splitGap ?_ step11394 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11395⟩, True.intro⟩, step11396⟩, True.intro⟩, step11397⟩, step11398⟩, step11399⟩, step11400⟩, step11401⟩, True.intro⟩
+  decide +kernel
+
+theorem step4669 : Forces 13 101 7 [1,4,0,2,0,0,6,0,0,0,0,3] [] Required := by
+  refine splitGap ?_ step11402 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11403⟩, True.intro⟩, step11404⟩, step11405⟩, True.intro⟩, step11406⟩, step11407⟩, step11408⟩, step11409⟩, True.intro⟩
+  decide +kernel
+
+theorem step4670 : Forces 13 101 7 [1,4,0,2,0,0,0,6,0,0,0,3] [] Required := by
+  refine splitGap ?_ step11410 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11411⟩, True.intro⟩, step11412⟩, step11413⟩, step11414⟩, True.intro⟩, step11415⟩, step11416⟩, step11417⟩, True.intro⟩
+  decide +kernel
+
+theorem step4673 : Forces 13 101 7 [1,4,0,2,0,0,0,0,0,0,6,3] [] Required := by
+  refine splitGap ?_ step11434 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11435⟩, True.intro⟩, step11436⟩, step11437⟩, step11438⟩, step11439⟩, step11440⟩, step11441⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step485 : Forces 13 101 5 [1,0,0,2,0,4,0,0,0,0,0,3] [] Required := by
+  refine splitGap ?_ step1676 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step1677⟩, step1678⟩, True.intro⟩, step1679⟩, True.intro⟩, step1680⟩, step1681⟩, step1682⟩, step1683⟩, step1684⟩, True.intro⟩
+  decide +kernel
+
+theorem step486 : Forces 13 101 5 [1,0,0,2,0,0,4,0,0,0,0,3] [] Required := by
+  refine splitGap ?_ step1685 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step1686⟩, step1687⟩, True.intro⟩, step1688⟩, step1689⟩, True.intro⟩, step1690⟩, step1691⟩, step1692⟩, step1693⟩, True.intro⟩
+  decide +kernel
+
+theorem step487 : Forces 13 101 5 [1,0,0,2,0,0,0,4,0,0,0,3] [] Required := by
+  refine splitGap ?_ step1694 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step1695⟩, step1696⟩, True.intro⟩, step1697⟩, step1698⟩, step1699⟩, True.intro⟩, step1700⟩, step1701⟩, step1702⟩, True.intro⟩
+  decide +kernel
+
+theorem step4741 : Forces 13 101 7 [1,5,0,2,0,0,0,0,0,4,0,3] [] Required := by
+  refine splitGap ?_ step11533 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11534⟩, True.intro⟩, step11535⟩, step11536⟩, step11537⟩, step11538⟩, step11539⟩, True.intro⟩, step11540⟩, True.intro⟩
+  decide +kernel
+
+theorem step11557 : Forces 13 101 8 [1,5,0,2,0,0,0,0,0,0,4,3] [] Required := by
+  refine splitGap ?_ step25481 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step25482⟩, True.intro⟩, step25483⟩, step25484⟩, step25485⟩, step25486⟩, step25487⟩, step25488⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step108 : Forces 13 101 4 [1,0,0,0,2,0,3,0,0,0,0,0] [] Required := by
+  refine splitGap ?_ step502 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step503⟩, step504⟩, step505⟩, True.intro⟩, step506⟩, True.intro⟩, step507⟩, step508⟩, step509⟩, step510⟩, step511⟩
+  decide +kernel
+
+theorem step11655 : Forces 13 101 8 [1,5,0,0,2,0,0,0,0,0,3,4] [] Required := by
+  refine splitGap ?_ step25655 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step25656⟩, step25657⟩, True.intro⟩, step25658⟩, step25659⟩, step25660⟩, step25661⟩, step25662⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4936 : Forces 13 101 7 [1,4,0,0,2,0,6,0,0,0,0,3] [] Required := by
+  refine splitGap ?_ step11673 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11674⟩, step11675⟩, True.intro⟩, step11676⟩, True.intro⟩, step11677⟩, step11678⟩, step11679⟩, step11680⟩, True.intro⟩
+  decide +kernel
+
+theorem step4937 : Forces 13 101 7 [1,4,0,0,2,0,0,6,0,0,0,3] [] Required := by
+  refine splitGap ?_ step11681 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11682⟩, step11683⟩, True.intro⟩, step11684⟩, step11685⟩, True.intro⟩, step11686⟩, step11687⟩, step11688⟩, True.intro⟩
+  decide +kernel
+
+theorem step4939 : Forces 13 101 7 [1,4,0,0,2,0,0,0,0,6,0,3] [] Required := by
+  refine splitGap ?_ step11697 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11698⟩, step11699⟩, True.intro⟩, step11700⟩, step11701⟩, step11702⟩, step11703⟩, True.intro⟩, step11704⟩, True.intro⟩
+  decide +kernel
+
+theorem step4940 : Forces 13 101 7 [1,4,0,0,2,0,0,0,0,0,6,3] [] Required := by
+  refine splitGap ?_ step11705 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11706⟩, step11707⟩, True.intro⟩, step11708⟩, step11709⟩, step11710⟩, step11711⟩, step11712⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step544 : Forces 13 101 5 [1,0,4,0,2,0,0,0,0,0,0,3] [] Required := by
+  refine splitGap ?_ step1814 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step1815⟩, True.intro⟩, step1816⟩, True.intro⟩, step1817⟩, step1818⟩, step1819⟩, step1820⟩, step1821⟩, step1822⟩, True.intro⟩
+  decide +kernel
+
+theorem step4973 : Forces 13 101 7 [1,5,0,0,2,0,4,0,0,0,0,3] [] Required := by
+  refine splitGap ?_ step11755 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step11756⟩, step11757⟩, True.intro⟩, step11758⟩, True.intro⟩, step11759⟩, step11760⟩, step11761⟩, step11762⟩, True.intro⟩
+  decide +kernel
+
+theorem step1831 : Forces 13 101 6 [1,0,0,0,2,0,4,0,0,0,5,3] [] Required := by
+  refine splitGap ?_ step4990 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step4991⟩, step4992⟩, step4993⟩, True.intro⟩, step4994⟩, True.intro⟩, step4995⟩, step4996⟩, step4997⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step548 : Forces 13 101 5 [1,0,0,0,2,0,0,4,0,0,0,3] [] Required := by
+  refine splitGap ?_ step1832 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step1833⟩, step1834⟩, step1835⟩, True.intro⟩, step1836⟩, step1837⟩, True.intro⟩, step1838⟩, step1839⟩, step1840⟩, True.intro⟩
+  decide +kernel
+
+theorem step549 : Forces 13 101 5 [1,0,0,0,2,0,0,0,4,0,0,3] [] Required := by
+  refine splitGap ?_ step1841 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step1842⟩, step1843⟩, step1844⟩, True.intro⟩, step1845⟩, step1846⟩, step1847⟩, True.intro⟩, step1848⟩, step1849⟩, True.intro⟩
+  decide +kernel
+
+theorem step550 : Forces 13 101 5 [1,0,0,0,2,0,0,0,0,4,0,3] [] Required := by
+  refine splitGap ?_ step1850 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step1851⟩, step1852⟩, step1853⟩, True.intro⟩, step1854⟩, step1855⟩, step1856⟩, step1857⟩, True.intro⟩, step1858⟩, True.intro⟩
+  decide +kernel
+
+theorem step26131 : Forces 13 101 9 [1,5,0,0,2,0,8,0,0,0,4,3] [] Required := by
+  refine splitGap ?_ step57355 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step57356⟩, step57357⟩, True.intro⟩, step57358⟩, True.intro⟩, step57359⟩, step57360⟩, step57361⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step26132 : Forces 13 101 9 [1,5,0,0,2,0,0,8,0,0,4,3] [] Required := by
+  refine splitGap ?_ step57362 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step57363⟩, step57364⟩, True.intro⟩, step57365⟩, step57366⟩, True.intro⟩, step57367⟩, step57368⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step26133 : Forces 13 101 9 [1,5,0,0,2,0,0,0,8,0,4,3] [] Required := by
+  refine splitGap ?_ step57369 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step57370⟩, step57371⟩, True.intro⟩, step57372⟩, step57373⟩, step57374⟩, True.intro⟩, step57375⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step1861 : Forces 13 101 6 [1,0,5,0,2,0,0,0,0,0,4,3] [] Required := by
+  refine splitGap ?_ step5066 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step5067⟩, True.intro⟩, step5068⟩, True.intro⟩, step5069⟩, step5070⟩, step5071⟩, step5072⟩, step5073⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step1864 : Forces 13 101 6 [1,0,0,0,2,0,5,0,0,0,4,3] [] Required := by
+  refine splitGap ?_ step5074 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step5075⟩, step5076⟩, step5077⟩, True.intro⟩, step5078⟩, True.intro⟩, step5079⟩, step5080⟩, step5081⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step1877 : Forces 13 101 6 [1,3,0,0,0,2,0,0,0,0,0,5] [] Required := by
+  refine splitGap ?_ step5115 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step5116⟩, step5117⟩, step5118⟩, True.intro⟩, step5119⟩, step5120⟩, step5121⟩, step5122⟩, step5123⟩, True.intro⟩
+  decide +kernel
+
+theorem step120 : Forces 13 101 4 [1,0,0,0,0,2,0,3,0,0,0,0] [] Required := by
+  refine splitGap ?_ step573 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step574⟩, step575⟩, step576⟩, step577⟩, True.intro⟩, step578⟩, True.intro⟩, step579⟩, step580⟩, step581⟩, step582⟩
+  decide +kernel
+
+theorem step26371 : Forces 13 101 9 [1,5,0,0,0,2,0,8,0,0,3,4] [] Required := by
+  refine splitGap ?_ step57704 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step57705⟩, step57706⟩, step57707⟩, True.intro⟩, step57708⟩, True.intro⟩, step57709⟩, step57710⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step26372 : Forces 13 101 9 [1,5,0,0,0,2,0,0,8,0,3,4] [] Required := by
+  refine splitGap ?_ step57711 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step57712⟩, step57713⟩, step57714⟩, True.intro⟩, step57715⟩, step57716⟩, True.intro⟩, step57717⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step5233 : Forces 13 101 7 [1,4,0,6,0,2,0,0,0,0,0,3] [] Required := by
+  refine splitGap ?_ step12010 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12011⟩, True.intro⟩, step12012⟩, True.intro⟩, step12013⟩, step12014⟩, step12015⟩, step12016⟩, step12017⟩, True.intro⟩
+  decide +kernel
+
+theorem step5236 : Forces 13 101 7 [1,4,0,0,0,2,0,6,0,0,0,3] [] Required := by
+  refine splitGap ?_ step12034 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12035⟩, step12036⟩, step12037⟩, True.intro⟩, step12038⟩, True.intro⟩, step12039⟩, step12040⟩, step12041⟩, True.intro⟩
+  decide +kernel
+
+theorem step5237 : Forces 13 101 7 [1,4,0,0,0,2,0,0,6,0,0,3] [] Required := by
+  refine splitGap ?_ step12042 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12043⟩, step12044⟩, step12045⟩, True.intro⟩, step12046⟩, step12047⟩, True.intro⟩, step12048⟩, step12049⟩, True.intro⟩
+  decide +kernel
+
+theorem step5238 : Forces 13 101 7 [1,4,0,0,0,2,0,0,0,6,0,3] [] Required := by
+  refine splitGap ?_ step12050 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12051⟩, step12052⟩, step12053⟩, True.intro⟩, step12054⟩, step12055⟩, step12056⟩, True.intro⟩, step12057⟩, True.intro⟩
+  decide +kernel
+
+theorem step12064 : Forces 13 101 8 [1,4,0,0,0,2,0,0,7,0,6,3] [] Required := by
+  refine splitGap ?_ step26624 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step26625⟩, step26626⟩, step26627⟩, True.intro⟩, step26628⟩, step26629⟩, True.intro⟩, step26630⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step606 : Forces 13 101 5 [1,0,0,4,0,2,0,0,0,0,0,3] [] Required := by
+  refine splitGap ?_ step1970 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step1971⟩, step1972⟩, True.intro⟩, step1973⟩, True.intro⟩, step1974⟩, step1975⟩, step1976⟩, step1977⟩, step1978⟩, True.intro⟩
+  decide +kernel
+
+theorem step5297 : Forces 13 101 7 [1,5,0,0,0,2,0,4,0,0,0,3] [] Required := by
+  refine splitGap ?_ step12138 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12139⟩, step12140⟩, step12141⟩, True.intro⟩, step12142⟩, True.intro⟩, step12143⟩, step12144⟩, step12145⟩, True.intro⟩
+  decide +kernel
+
+theorem step610 : Forces 13 101 5 [1,0,0,0,0,2,0,0,4,0,0,3] [] Required := by
+  refine splitGap ?_ step1988 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step1989⟩, step1990⟩, step1991⟩, step1992⟩, True.intro⟩, step1993⟩, step1994⟩, True.intro⟩, step1995⟩, step1996⟩, True.intro⟩
+  decide +kernel
+
+theorem step611 : Forces 13 101 5 [1,0,0,0,0,2,0,0,0,4,0,3] [] Required := by
+  refine splitGap ?_ step1997 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step1998⟩, step1999⟩, step2000⟩, step2001⟩, True.intro⟩, step2002⟩, step2003⟩, step2004⟩, True.intro⟩, step2005⟩, True.intro⟩
+  decide +kernel
+
+theorem step26831 : Forces 13 101 9 [1,5,0,0,0,2,0,8,0,0,4,3] [] Required := by
+  refine splitGap ?_ step58386 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step58387⟩, step58388⟩, step58389⟩, True.intro⟩, step58390⟩, True.intro⟩, step58391⟩, step58392⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step26832 : Forces 13 101 9 [1,5,0,0,0,2,0,0,8,0,4,3] [] Required := by
+  refine splitGap ?_ step58393 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step58394⟩, step58395⟩, step58396⟩, True.intro⟩, step58397⟩, step58398⟩, True.intro⟩, step58399⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step2012 : Forces 13 101 6 [1,0,0,0,0,2,0,5,0,0,4,3] [] Required := by
+  refine splitGap ?_ step5397 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step5398⟩, step5399⟩, step5400⟩, step5401⟩, True.intro⟩, step5402⟩, True.intro⟩, step5403⟩, step5404⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step2024 : Forces 13 101 6 [1,3,0,0,0,0,2,0,0,0,0,5] [] Required := by
+  refine splitGap ?_ step5430 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step5431⟩, step5432⟩, step5433⟩, step5434⟩, True.intro⟩, step5435⟩, step5436⟩, step5437⟩, step5438⟩, True.intro⟩
+  decide +kernel
+
+theorem step129 : Forces 13 101 4 [1,0,0,0,3,0,2,0,0,0,0,0] [] Required := by
+  refine splitGap ?_ step624 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step625⟩, step626⟩, step627⟩, True.intro⟩, step628⟩, True.intro⟩, step629⟩, step630⟩, step631⟩, step632⟩, step633⟩
+  decide +kernel
+
+theorem step27080 : Forces 13 101 9 [1,5,0,8,0,0,2,0,0,0,3,4] [] Required := by
+  refine splitGap ?_ step58662 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step58663⟩, True.intro⟩, step58664⟩, step58665⟩, True.intro⟩, step58666⟩, step58667⟩, step58668⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step27081 : Forces 13 101 9 [1,5,0,0,8,0,2,0,0,0,3,4] [] Required := by
+  refine splitGap ?_ step58669 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step58670⟩, step58671⟩, True.intro⟩, step58672⟩, True.intro⟩, step58673⟩, step58674⟩, step58675⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step5544 : Forces 13 101 7 [1,4,0,0,6,0,2,0,0,0,0,3] [] Required := by
+  refine splitGap ?_ step12407 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12408⟩, step12409⟩, True.intro⟩, step12410⟩, True.intro⟩, step12411⟩, step12412⟩, step12413⟩, step12414⟩, True.intro⟩
+  decide +kernel
+
+theorem step5546 : Forces 13 101 7 [1,4,0,0,0,0,2,6,0,0,0,3] [] Required := by
+  refine splitGap ?_ step12423 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12424⟩, step12425⟩, step12426⟩, step12427⟩, True.intro⟩, True.intro⟩, step12428⟩, step12429⟩, step12430⟩, True.intro⟩
+  decide +kernel
+
+theorem step5547 : Forces 13 101 7 [1,4,0,0,0,0,2,0,6,0,0,3] [] Required := by
+  refine splitGap ?_ step12431 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12432⟩, step12433⟩, step12434⟩, step12435⟩, True.intro⟩, step12436⟩, True.intro⟩, step12437⟩, step12438⟩, True.intro⟩
+  decide +kernel
+
+theorem step5548 : Forces 13 101 7 [1,4,0,0,0,0,2,0,0,6,0,3] [] Required := by
+  refine splitGap ?_ step12439 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12440⟩, step12441⟩, step12442⟩, step12443⟩, True.intro⟩, step12444⟩, step12445⟩, True.intro⟩, step12446⟩, True.intro⟩
+  decide +kernel
+
+theorem step12449 : Forces 13 101 8 [1,4,0,7,0,0,2,0,0,0,6,3] [] Required := by
+  refine splitGap ?_ step27288 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step27289⟩, True.intro⟩, step27290⟩, step27291⟩, True.intro⟩, step27292⟩, step27293⟩, step27294⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step12450 : Forces 13 101 8 [1,4,0,0,7,0,2,0,0,0,6,3] [] Required := by
+  refine splitGap ?_ step27295 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step27296⟩, step27297⟩, True.intro⟩, step27298⟩, True.intro⟩, step27299⟩, step27300⟩, step27301⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step666 : Forces 13 101 5 [1,0,4,0,0,0,2,0,0,0,0,3] [] Required := by
+  refine splitGap ?_ step2108 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step2109⟩, True.intro⟩, step2110⟩, step2111⟩, step2112⟩, True.intro⟩, step2113⟩, step2114⟩, step2115⟩, step2116⟩, True.intro⟩
+  decide +kernel
+
+theorem step667 : Forces 13 101 5 [1,0,0,4,0,0,2,0,0,0,0,3] [] Required := by
+  refine splitGap ?_ step2117 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step2118⟩, step2119⟩, True.intro⟩, step2120⟩, step2121⟩, True.intro⟩, step2122⟩, step2123⟩, step2124⟩, step2125⟩, True.intro⟩
+  decide +kernel
+
+theorem step5599 : Forces 13 101 7 [1,5,0,0,4,0,2,0,0,0,0,3] [] Required := by
+  refine splitGap ?_ step12508 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12509⟩, step12510⟩, True.intro⟩, step12511⟩, True.intro⟩, step12512⟩, step12513⟩, step12514⟩, step12515⟩, True.intro⟩
+  decide +kernel
+
+theorem step2134 : Forces 13 101 6 [1,0,0,0,4,0,2,0,0,0,5,3] [] Required := by
+  refine splitGap ?_ step5624 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step5625⟩, step5626⟩, step5627⟩, True.intro⟩, step5628⟩, True.intro⟩, step5629⟩, step5630⟩, step5631⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step671 : Forces 13 101 5 [1,0,0,0,0,0,2,0,4,0,0,3] [] Required := by
+  refine splitGap ?_ step2135 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step2136⟩, step2137⟩, step2138⟩, step2139⟩, step2140⟩, True.intro⟩, step2141⟩, True.intro⟩, step2142⟩, step2143⟩, True.intro⟩
+  decide +kernel
+
+theorem step672 : Forces 13 101 5 [1,0,0,0,0,0,2,0,0,4,0,3] [] Required := by
+  refine splitGap ?_ step2144 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step2145⟩, step2146⟩, step2147⟩, step2148⟩, step2149⟩, True.intro⟩, step2150⟩, step2151⟩, True.intro⟩, step2152⟩, True.intro⟩
+  decide +kernel
+
+theorem step27567 : Forces 13 101 9 [1,5,0,8,0,0,2,0,0,0,4,3] [] Required := by
+  refine splitGap ?_ step59408 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step59409⟩, True.intro⟩, step59410⟩, step59411⟩, True.intro⟩, step59412⟩, step59413⟩, step59414⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step27568 : Forces 13 101 9 [1,5,0,0,8,0,2,0,0,0,4,3] [] Required := by
+  refine splitGap ?_ step59415 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step59416⟩, step59417⟩, True.intro⟩, step59418⟩, True.intro⟩, step59419⟩, step59420⟩, step59421⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step2171 : Forces 13 101 6 [1,3,0,0,0,0,0,2,0,0,0,5] [] Required := by
+  refine splitGap ?_ step5740 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step5741⟩, step5742⟩, step5743⟩, step5744⟩, step5745⟩, True.intro⟩, step5746⟩, step5747⟩, step5748⟩, True.intro⟩
+  decide +kernel
+
+theorem step141 : Forces 13 101 4 [1,0,0,0,0,3,0,2,0,0,0,0] [] Required := by
+  refine splitGap ?_ step685 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step686⟩, step687⟩, step688⟩, step689⟩, True.intro⟩, step690⟩, True.intro⟩, step691⟩, step692⟩, step693⟩, step694⟩
+  decide +kernel
+
+theorem step27856 : Forces 13 101 9 [1,5,0,0,0,8,0,2,0,0,3,4] [] Required := by
+  refine splitGap ?_ step59824 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step59825⟩, step59826⟩, step59827⟩, True.intro⟩, step59828⟩, True.intro⟩, step59829⟩, step59830⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step5853 : Forces 13 101 7 [1,4,0,0,6,0,0,2,0,0,0,3] [] Required := by
+  refine splitGap ?_ step12760 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12761⟩, step12762⟩, True.intro⟩, step12763⟩, step12764⟩, True.intro⟩, step12765⟩, step12766⟩, step12767⟩, True.intro⟩
+  decide +kernel
+
+theorem step5854 : Forces 13 101 7 [1,4,0,0,0,6,0,2,0,0,0,3] [] Required := by
+  refine splitGap ?_ step12768 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12769⟩, step12770⟩, step12771⟩, True.intro⟩, step12772⟩, True.intro⟩, step12773⟩, step12774⟩, step12775⟩, True.intro⟩
+  decide +kernel
+
+theorem step5855 : Forces 13 101 7 [1,4,0,0,0,0,6,2,0,0,0,3] [] Required := by
+  refine splitGap ?_ step12776 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12777⟩, step12778⟩, step12779⟩, step12780⟩, True.intro⟩, True.intro⟩, step12781⟩, step12782⟩, step12783⟩, True.intro⟩
+  decide +kernel
+
+theorem step5857 : Forces 13 101 7 [1,4,0,0,0,0,0,2,0,6,0,3] [] Required := by
+  refine splitGap ?_ step12784 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12785⟩, step12786⟩, step12787⟩, step12788⟩, step12789⟩, True.intro⟩, step12790⟩, True.intro⟩, step12791⟩, True.intro⟩
+  decide +kernel
+
+theorem step5858 : Forces 13 101 7 [1,4,0,0,0,0,0,2,0,0,6,3] [] Required := by
+  refine splitGap ?_ step12792 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12793⟩, step12794⟩, step12795⟩, step12796⟩, step12797⟩, True.intro⟩, step12798⟩, step12799⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step718 : Forces 13 101 5 [1,0,0,4,0,0,0,2,0,0,0,3] [] Required := by
+  refine splitGap ?_ step2246 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step2247⟩, step2248⟩, True.intro⟩, step2249⟩, step2250⟩, step2251⟩, True.intro⟩, step2252⟩, step2253⟩, step2254⟩, True.intro⟩
+  decide +kernel
+
+theorem step5900 : Forces 13 101 7 [1,5,0,0,4,0,0,2,0,0,0,3] [] Required := by
+  refine splitGap ?_ step12851 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12852⟩, step12853⟩, True.intro⟩, step12854⟩, step12855⟩, True.intro⟩, step12856⟩, step12857⟩, step12858⟩, True.intro⟩
+  decide +kernel
+
+theorem step5925 : Forces 13 101 7 [1,5,0,0,0,4,0,2,0,0,0,3] [] Required := by
+  refine splitGap ?_ step12896 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12897⟩, step12898⟩, step12899⟩, True.intro⟩, step12900⟩, True.intro⟩, step12901⟩, step12902⟩, step12903⟩, True.intro⟩
+  decide +kernel
+
+theorem step2272 : Forces 13 101 6 [1,0,0,0,0,4,0,2,0,0,5,3] [] Required := by
+  refine splitGap ?_ step5942 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step5943⟩, step5944⟩, step5945⟩, step5946⟩, True.intro⟩, step5947⟩, True.intro⟩, step5948⟩, step5949⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step5950 : Forces 13 101 7 [1,5,0,0,0,0,0,2,0,4,0,3] [] Required := by
+  refine splitGap ?_ step12948 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step12949⟩, step12950⟩, step12951⟩, step12952⟩, step12953⟩, True.intro⟩, step12954⟩, True.intro⟩, step12955⟩, True.intro⟩
+  decide +kernel
+
+theorem step28338 : Forces 13 101 9 [1,5,0,8,0,0,0,2,0,0,4,3] [] Required := by
+  refine splitGap ?_ step60714 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step60715⟩, True.intro⟩, step60716⟩, step60717⟩, step60718⟩, True.intro⟩, step60719⟩, step60720⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step28339 : Forces 13 101 9 [1,5,0,0,8,0,0,2,0,0,4,3] [] Required := by
+  refine splitGap ?_ step60721 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step60722⟩, step60723⟩, True.intro⟩, step60724⟩, step60725⟩, True.intro⟩, step60726⟩, step60727⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step28340 : Forces 13 101 9 [1,5,0,0,0,8,0,2,0,0,4,3] [] Required := by
+  refine splitGap ?_ step60728 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step60729⟩, step60730⟩, step60731⟩, True.intro⟩, step60732⟩, True.intro⟩, step60733⟩, step60734⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step2287 : Forces 13 101 6 [1,0,0,0,0,5,0,2,0,0,4,3] [] Required := by
+  refine splitGap ?_ step6000 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step6001⟩, step6002⟩, step6003⟩, step6004⟩, True.intro⟩, step6005⟩, True.intro⟩, step6006⟩, step6007⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step2300 : Forces 13 101 6 [1,3,0,0,0,0,0,0,2,0,0,5] [] Required := by
+  refine splitGap ?_ step6008 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step6009⟩, step6010⟩, step6011⟩, step6012⟩, step6013⟩, step6014⟩, True.intro⟩, step6015⟩, step6016⟩, True.intro⟩
+  decide +kernel
+
+theorem step13059 : Forces 13 101 8 [1,5,0,0,0,0,0,0,2,0,3,4] [] Required := by
+  refine splitGap ?_ step28507 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step28508⟩, step28509⟩, step28510⟩, step28511⟩, step28512⟩, step28513⟩, True.intro⟩, step28514⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6103 : Forces 13 101 7 [1,4,0,0,6,0,0,0,2,0,0,3] [] Required := by
+  refine splitGap ?_ step13081 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13082⟩, step13083⟩, True.intro⟩, step13084⟩, step13085⟩, step13086⟩, True.intro⟩, step13087⟩, step13088⟩, True.intro⟩
+  decide +kernel
+
+theorem step6105 : Forces 13 101 7 [1,4,0,0,0,0,6,0,2,0,0,3] [] Required := by
+  refine splitGap ?_ step13097 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13098⟩, step13099⟩, step13100⟩, step13101⟩, True.intro⟩, step13102⟩, True.intro⟩, step13103⟩, step13104⟩, True.intro⟩
+  decide +kernel
+
+theorem step6108 : Forces 13 101 7 [1,4,0,0,0,0,0,0,2,0,6,3] [] Required := by
+  refine splitGap ?_ step13105 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13106⟩, step13107⟩, step13108⟩, step13109⟩, step13110⟩, step13111⟩, True.intro⟩, step13112⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step778 : Forces 13 101 5 [1,0,4,0,0,0,0,0,2,0,0,3] [] Required := by
+  refine splitGap ?_ step2357 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step2358⟩, True.intro⟩, step2359⟩, step2360⟩, step2361⟩, step2362⟩, step2363⟩, True.intro⟩, step2364⟩, step2365⟩, True.intro⟩
+  decide +kernel
+
+theorem step780 : Forces 13 101 5 [1,0,0,0,4,0,0,0,2,0,0,3] [] Required := by
+  refine splitGap ?_ step2366 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step2367⟩, step2368⟩, step2369⟩, True.intro⟩, step2370⟩, step2371⟩, step2372⟩, True.intro⟩, step2373⟩, step2374⟩, True.intro⟩
+  decide +kernel
+
+theorem step781 : Forces 13 101 5 [1,0,0,0,0,4,0,0,2,0,0,3] [] Required := by
+  refine splitGap ?_ step2375 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step2376⟩, step2377⟩, step2378⟩, step2379⟩, True.intro⟩, step2380⟩, step2381⟩, True.intro⟩, step2382⟩, step2383⟩, True.intro⟩
+  decide +kernel
+
+theorem step782 : Forces 13 101 5 [1,0,0,0,0,0,4,0,2,0,0,3] [] Required := by
+  refine splitGap ?_ step2384 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step2385⟩, step2386⟩, step2387⟩, step2388⟩, step2389⟩, True.intro⟩, step2390⟩, True.intro⟩, step2391⟩, step2392⟩, True.intro⟩
+  decide +kernel
+
+theorem step13270 : Forces 13 101 8 [1,5,0,0,0,0,0,0,2,0,4,3] [] Required := by
+  refine splitGap ?_ step28853 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step28854⟩, step28855⟩, step28856⟩, step28857⟩, step28858⟩, step28859⟩, True.intro⟩, step28860⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step2411 : Forces 13 101 6 [1,3,0,0,0,0,0,0,0,2,0,5] [] Required := by
+  refine splitGap ?_ step6249 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step6250⟩, step6251⟩, step6252⟩, step6253⟩, step6254⟩, step6255⟩, step6256⟩, True.intro⟩, step6257⟩, True.intro⟩
+  decide +kernel
+
+theorem step6263 : Forces 13 101 7 [1,4,0,6,0,0,0,0,0,2,0,3] [] Required := by
+  refine splitGap ?_ step13337 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13338⟩, True.intro⟩, step13339⟩, step13340⟩, step13341⟩, step13342⟩, step13343⟩, True.intro⟩, step13344⟩, True.intro⟩
+  decide +kernel
+
+theorem step6264 : Forces 13 101 7 [1,4,0,0,6,0,0,0,0,2,0,3] [] Required := by
+  refine splitGap ?_ step13345 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13346⟩, step13347⟩, True.intro⟩, step13348⟩, step13349⟩, step13350⟩, step13351⟩, True.intro⟩, step13352⟩, True.intro⟩
+  decide +kernel
+
+theorem step6265 : Forces 13 101 7 [1,4,0,0,0,6,0,0,0,2,0,3] [] Required := by
+  refine splitGap ?_ step13353 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13354⟩, step13355⟩, step13356⟩, True.intro⟩, step13357⟩, step13358⟩, step13359⟩, True.intro⟩, step13360⟩, True.intro⟩
+  decide +kernel
+
+theorem step6266 : Forces 13 101 7 [1,4,0,0,0,0,6,0,0,2,0,3] [] Required := by
+  refine splitGap ?_ step13361 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13362⟩, step13363⟩, step13364⟩, step13365⟩, True.intro⟩, step13366⟩, step13367⟩, True.intro⟩, step13368⟩, True.intro⟩
+  decide +kernel
+
+theorem step6267 : Forces 13 101 7 [1,4,0,0,0,0,0,6,0,2,0,3] [] Required := by
+  refine splitGap ?_ step13369 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13370⟩, step13371⟩, step13372⟩, step13373⟩, step13374⟩, True.intro⟩, step13375⟩, True.intro⟩, step13376⟩, True.intro⟩
+  decide +kernel
+
+theorem step820 : Forces 13 101 5 [1,0,0,4,0,0,0,0,0,2,0,3] [] Required := by
+  refine splitGap ?_ step2440 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step2441⟩, step2442⟩, True.intro⟩, step2443⟩, step2444⟩, step2445⟩, step2446⟩, step2447⟩, True.intro⟩, step2448⟩, True.intro⟩
+  decide +kernel
+
+theorem step821 : Forces 13 101 5 [1,0,0,0,4,0,0,0,0,2,0,3] [] Required := by
+  refine splitGap ?_ step2449 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step2450⟩, step2451⟩, step2452⟩, True.intro⟩, step2453⟩, step2454⟩, step2455⟩, step2456⟩, True.intro⟩, step2457⟩, True.intro⟩
+  decide +kernel
+
+theorem step822 : Forces 13 101 5 [1,0,0,0,0,4,0,0,0,2,0,3] [] Required := by
+  refine splitGap ?_ step2458 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step2459⟩, step2460⟩, step2461⟩, step2462⟩, True.intro⟩, step2463⟩, step2464⟩, step2465⟩, True.intro⟩, step2466⟩, True.intro⟩
+  decide +kernel
+
+theorem step823 : Forces 13 101 5 [1,0,0,0,0,0,4,0,0,2,0,3] [] Required := by
+  refine splitGap ?_ step2467 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step2468⟩, step2469⟩, step2470⟩, step2471⟩, step2472⟩, True.intro⟩, step2473⟩, step2474⟩, True.intro⟩, step2475⟩, True.intro⟩
+  decide +kernel
+
+theorem step6338 : Forces 13 101 7 [1,5,0,0,0,0,0,4,0,2,0,3] [] Required := by
+  refine splitGap ?_ step13445 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13446⟩, step13447⟩, step13448⟩, step13449⟩, step13450⟩, True.intro⟩, step13451⟩, True.intro⟩, step13452⟩, True.intro⟩
+  decide +kernel
+
+theorem step6371 : Forces 13 101 7 [1,3,0,5,0,0,0,0,0,0,2,6] [] Required := by
+  refine splitGap ?_ step13484 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13485⟩, True.intro⟩, step13486⟩, step13487⟩, step13488⟩, step13489⟩, step13490⟩, step13491⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6380 : Forces 13 101 7 [1,3,0,0,5,0,0,0,0,0,2,6] [] Required := by
+  refine splitGap ?_ step13500 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13501⟩, step13502⟩, True.intro⟩, step13503⟩, step13504⟩, step13505⟩, step13506⟩, step13507⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6389 : Forces 13 101 7 [1,3,0,0,0,5,0,0,0,0,2,6] [] Required := by
+  refine splitGap ?_ step13524 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13525⟩, step13526⟩, step13527⟩, True.intro⟩, step13528⟩, step13529⟩, step13530⟩, step13531⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6398 : Forces 13 101 7 [1,3,0,0,0,0,5,0,0,0,2,6] [] Required := by
+  refine splitGap ?_ step13548 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13549⟩, step13550⟩, step13551⟩, step13552⟩, True.intro⟩, step13553⟩, step13554⟩, step13555⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6407 : Forces 13 101 7 [1,3,0,0,0,0,0,5,0,0,2,6] [] Required := by
+  refine splitGap ?_ step13564 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13565⟩, step13566⟩, step13567⟩, step13568⟩, step13569⟩, True.intro⟩, step13570⟩, step13571⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6416 : Forces 13 101 7 [1,3,0,0,0,0,0,0,5,0,2,6] [] Required := by
+  refine splitGap ?_ step13596 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13597⟩, step13598⟩, step13599⟩, step13600⟩, step13601⟩, step13602⟩, True.intro⟩, step13603⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step13604 : Forces 13 101 8 [1,3,0,6,0,0,0,0,0,0,2,5] [] Required := by
+  refine splitGap ?_ step29492 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step29493⟩, True.intro⟩, step29494⟩, step29495⟩, step29496⟩, step29497⟩, step29498⟩, step29499⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step29504 : Forces 13 101 9 [1,3,0,0,6,0,8,0,0,0,2,5] [] Required := by
+  refine splitGap ?_ step62782 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step62783⟩, step62784⟩, True.intro⟩, step62785⟩, True.intro⟩, step62786⟩, step62787⟩, step62788⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step29505 : Forces 13 101 9 [1,3,0,0,6,0,0,8,0,0,2,5] [] Required := by
+  refine splitGap ?_ step62789 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step62790⟩, step62791⟩, True.intro⟩, step62792⟩, step62793⟩, True.intro⟩, step62794⟩, step62795⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step29506 : Forces 13 101 9 [1,3,0,0,6,0,0,0,8,0,2,5] [] Required := by
+  refine splitGap ?_ step62796 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step62797⟩, step62798⟩, True.intro⟩, step62799⟩, step62800⟩, step62801⟩, True.intro⟩, step62802⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step29513 : Forces 13 101 9 [1,3,0,0,0,6,0,8,0,0,2,5] [] Required := by
+  refine splitGap ?_ step62831 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step62832⟩, step62833⟩, step62834⟩, True.intro⟩, step62835⟩, True.intro⟩, step62836⟩, step62837⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step13607 : Forces 13 101 8 [1,3,0,0,0,0,6,0,0,0,2,5] [] Required := by
+  refine splitGap ?_ step29516 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step29517⟩, step29518⟩, step29519⟩, step29520⟩, True.intro⟩, step29521⟩, step29522⟩, step29523⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step29528 : Forces 13 101 9 [1,3,0,0,0,8,0,6,0,0,2,5] [] Required := by
+  refine splitGap ?_ step62908 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step62909⟩, step62910⟩, step62911⟩, True.intro⟩, step62912⟩, True.intro⟩, step62913⟩, step62914⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step13609 : Forces 13 101 8 [1,3,0,0,0,0,0,0,6,0,2,5] [] Required := by
+  refine splitGap ?_ step29532 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step29533⟩, step29534⟩, step29535⟩, step29536⟩, step29537⟩, step29538⟩, True.intro⟩, step29539⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6450 : Forces 13 101 7 [1,0,3,0,5,0,0,0,0,0,2,4] [] Required := by
+  refine splitGap ?_ step13613 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13614⟩, True.intro⟩, step13615⟩, True.intro⟩, step13616⟩, step13617⟩, step13618⟩, step13619⟩, step13620⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6488 : Forces 13 101 7 [1,0,0,3,0,5,0,0,0,0,2,4] [] Required := by
+  refine splitGap ?_ step13661 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13662⟩, step13663⟩, True.intro⟩, step13664⟩, True.intro⟩, step13665⟩, step13666⟩, step13667⟩, step13668⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6489 : Forces 13 101 7 [1,0,0,3,0,0,5,0,0,0,2,4] [] Required := by
+  refine splitGap ?_ step13669 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13670⟩, step13671⟩, True.intro⟩, step13672⟩, step13673⟩, True.intro⟩, step13674⟩, step13675⟩, step13676⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6490 : Forces 13 101 7 [1,0,0,3,0,0,0,5,0,0,2,4] [] Required := by
+  refine splitGap ?_ step13677 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13678⟩, step13679⟩, True.intro⟩, step13680⟩, step13681⟩, step13682⟩, True.intro⟩, step13683⟩, step13684⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6499 : Forces 13 101 7 [1,4,0,0,3,0,0,0,0,0,2,6] [] Required := by
+  refine splitGap ?_ step13685 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13686⟩, step13687⟩, True.intro⟩, step13688⟩, step13689⟩, step13690⟩, step13691⟩, step13692⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6532 : Forces 13 101 7 [1,0,5,0,3,0,0,0,0,0,2,4] [] Required := by
+  refine splitGap ?_ step13697 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13698⟩, True.intro⟩, step13699⟩, True.intro⟩, step13700⟩, step13701⟩, step13702⟩, step13703⟩, step13704⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6534 : Forces 13 101 7 [1,0,0,0,3,0,5,0,0,0,2,4] [] Required := by
+  refine splitGap ?_ step13713 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13714⟩, step13715⟩, step13716⟩, True.intro⟩, step13717⟩, True.intro⟩, step13718⟩, step13719⟩, step13720⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6535 : Forces 13 101 7 [1,0,0,0,3,0,0,5,0,0,2,4] [] Required := by
+  refine splitGap ?_ step13721 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13722⟩, step13723⟩, step13724⟩, True.intro⟩, step13725⟩, step13726⟩, True.intro⟩, step13727⟩, step13728⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6536 : Forces 13 101 7 [1,0,0,0,3,0,0,0,5,0,2,4] [] Required := by
+  refine splitGap ?_ step13729 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13730⟩, step13731⟩, step13732⟩, True.intro⟩, step13733⟩, step13734⟩, step13735⟩, True.intro⟩, step13736⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6545 : Forces 13 101 7 [1,4,0,0,0,3,0,0,0,0,2,6] [] Required := by
+  refine splitGap ?_ step13745 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13746⟩, step13747⟩, step13748⟩, True.intro⟩, step13749⟩, step13750⟩, step13751⟩, step13752⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6579 : Forces 13 101 7 [1,0,0,5,0,3,0,0,0,0,2,4] [] Required := by
+  refine splitGap ?_ step13762 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13763⟩, step13764⟩, True.intro⟩, step13765⟩, True.intro⟩, step13766⟩, step13767⟩, step13768⟩, step13769⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6582 : Forces 13 101 7 [1,0,0,0,0,3,0,5,0,0,2,4] [] Required := by
+  refine splitGap ?_ step13786 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13787⟩, step13788⟩, step13789⟩, step13790⟩, True.intro⟩, step13791⟩, True.intro⟩, step13792⟩, step13793⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6583 : Forces 13 101 7 [1,0,0,0,0,3,0,0,5,0,2,4] [] Required := by
+  refine splitGap ?_ step13794 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13795⟩, step13796⟩, step13797⟩, step13798⟩, True.intro⟩, step13799⟩, step13800⟩, True.intro⟩, step13801⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6592 : Forces 13 101 7 [1,4,0,0,0,0,3,0,0,0,2,6] [] Required := by
+  refine splitGap ?_ step13802 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13803⟩, step13804⟩, step13805⟩, step13806⟩, True.intro⟩, step13807⟩, step13808⟩, step13809⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6618 : Forces 13 101 7 [1,0,0,5,0,0,3,0,0,0,2,4] [] Required := by
+  refine splitGap ?_ step13819 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13820⟩, step13821⟩, True.intro⟩, step13822⟩, step13823⟩, True.intro⟩, step13824⟩, step13825⟩, step13826⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6619 : Forces 13 101 7 [1,0,0,0,5,0,3,0,0,0,2,4] [] Required := by
+  refine splitGap ?_ step13827 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13828⟩, step13829⟩, step13830⟩, True.intro⟩, step13831⟩, True.intro⟩, step13832⟩, step13833⟩, step13834⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6622 : Forces 13 101 7 [1,0,0,0,0,0,3,0,5,0,2,4] [] Required := by
+  refine splitGap ?_ step13851 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13852⟩, step13853⟩, step13854⟩, step13855⟩, step13856⟩, True.intro⟩, step13857⟩, True.intro⟩, step13858⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6631 : Forces 13 101 7 [1,4,0,0,0,0,0,3,0,0,2,6] [] Required := by
+  refine splitGap ?_ step13859 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step13860⟩, step13861⟩, step13862⟩, step13863⟩, step13864⟩, True.intro⟩, step13865⟩, step13866⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6658 : Forces 13 101 7 [1,0,0,0,5,0,0,3,0,0,2,4] [] Required := by
+  refine splitGap ?_ step13885 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13886⟩, step13887⟩, step13888⟩, True.intro⟩, step13889⟩, step13890⟩, True.intro⟩, step13891⟩, step13892⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6659 : Forces 13 101 7 [1,0,0,0,0,5,0,3,0,0,2,4] [] Required := by
+  refine splitGap ?_ step13893 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13894⟩, step13895⟩, step13896⟩, step13897⟩, True.intro⟩, step13898⟩, True.intro⟩, step13899⟩, step13900⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6701 : Forces 13 101 7 [1,0,5,0,0,0,0,0,3,0,2,4] [] Required := by
+  refine splitGap ?_ step13909 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13910⟩, True.intro⟩, step13911⟩, step13912⟩, step13913⟩, step13914⟩, step13915⟩, True.intro⟩, step13916⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6702 : Forces 13 101 7 [1,0,0,0,5,0,0,0,3,0,2,4] [] Required := by
+  refine splitGap ?_ step13917 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13918⟩, step13919⟩, step13920⟩, True.intro⟩, step13921⟩, step13922⟩, step13923⟩, True.intro⟩, step13924⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6703 : Forces 13 101 7 [1,0,0,0,0,5,0,0,3,0,2,4] [] Required := by
+  refine splitGap ?_ step13925 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13926⟩, step13927⟩, step13928⟩, step13929⟩, True.intro⟩, step13930⟩, step13931⟩, True.intro⟩, step13932⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6704 : Forces 13 101 7 [1,0,0,0,0,0,5,0,3,0,2,4] [] Required := by
+  refine splitGap ?_ step13933 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13934⟩, step13935⟩, step13936⟩, step13937⟩, step13938⟩, True.intro⟩, step13939⟩, True.intro⟩, step13940⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6708 : Forces 13 101 7 [1,0,4,0,6,0,0,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step13949 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13950⟩, True.intro⟩, step13951⟩, True.intro⟩, step13952⟩, step13953⟩, step13954⟩, step13955⟩, step13956⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6709 : Forces 13 101 7 [1,0,4,0,0,6,0,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step13957 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13958⟩, True.intro⟩, step13959⟩, step13960⟩, True.intro⟩, step13961⟩, step13962⟩, step13963⟩, step13964⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6710 : Forces 13 101 7 [1,0,4,0,0,0,6,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step13965 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13966⟩, True.intro⟩, step13967⟩, step13968⟩, step13969⟩, True.intro⟩, step13970⟩, step13971⟩, step13972⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6711 : Forces 13 101 7 [1,0,4,0,0,0,0,6,0,0,2,3] [] Required := by
+  refine splitGap ?_ step13973 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13974⟩, True.intro⟩, step13975⟩, step13976⟩, step13977⟩, step13978⟩, True.intro⟩, step13979⟩, step13980⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6712 : Forces 13 101 7 [1,0,4,0,0,0,0,0,6,0,2,3] [] Required := by
+  refine splitGap ?_ step13981 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step13982⟩, True.intro⟩, step13983⟩, step13984⟩, step13985⟩, step13986⟩, step13987⟩, True.intro⟩, step13988⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step30497 : Forces 13 101 9 [1,6,0,4,0,0,8,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step64631 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step64632⟩, True.intro⟩, step64633⟩, step64634⟩, True.intro⟩, step64635⟩, step64636⟩, step64637⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step30498 : Forces 13 101 9 [1,6,0,4,0,0,0,8,0,0,2,3] [] Required := by
+  refine splitGap ?_ step64638 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step64639⟩, True.intro⟩, step64640⟩, step64641⟩, step64642⟩, True.intro⟩, step64643⟩, step64644⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6718 : Forces 13 101 7 [1,0,0,4,0,6,0,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step14006 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14007⟩, step14008⟩, True.intro⟩, step14009⟩, True.intro⟩, step14010⟩, step14011⟩, step14012⟩, step14013⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6719 : Forces 13 101 7 [1,0,0,4,0,0,6,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step14014 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14015⟩, step14016⟩, True.intro⟩, step14017⟩, step14018⟩, True.intro⟩, step14019⟩, step14020⟩, step14021⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step30595 : Forces 13 101 9 [1,7,0,4,0,0,0,6,0,0,2,3] [] Required := by
+  refine splitGap ?_ step64785 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step64786⟩, True.intro⟩, step64787⟩, step64788⟩, step64789⟩, True.intro⟩, step64790⟩, step64791⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6721 : Forces 13 101 7 [1,0,0,4,0,0,0,0,6,0,2,3] [] Required := by
+  refine splitGap ?_ step14030 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14031⟩, step14032⟩, True.intro⟩, step14033⟩, step14034⟩, step14035⟩, step14036⟩, True.intro⟩, step14037⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step30664 : Forces 13 101 9 [1,6,0,0,4,8,0,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step64930 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step64931⟩, step64932⟩, True.intro⟩, True.intro⟩, step64933⟩, step64934⟩, step64935⟩, step64936⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step30665 : Forces 13 101 9 [1,6,0,0,4,0,8,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step64937 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step64938⟩, step64939⟩, True.intro⟩, step64940⟩, True.intro⟩, step64941⟩, step64942⟩, step64943⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step30666 : Forces 13 101 9 [1,6,0,0,4,0,0,8,0,0,2,3] [] Required := by
+  refine splitGap ?_ step64944 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step64945⟩, step64946⟩, True.intro⟩, step64947⟩, step64948⟩, True.intro⟩, step64949⟩, step64950⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step30667 : Forces 13 101 9 [1,6,0,0,4,0,0,0,8,0,2,3] [] Required := by
+  refine splitGap ?_ step64951 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step64952⟩, step64953⟩, True.intro⟩, step64954⟩, step64955⟩, step64956⟩, True.intro⟩, step64957⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6725 : Forces 13 101 7 [1,0,6,0,4,0,0,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step14047 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14048⟩, True.intro⟩, step14049⟩, True.intro⟩, step14050⟩, step14051⟩, step14052⟩, step14053⟩, step14054⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6727 : Forces 13 101 7 [1,0,0,0,4,6,0,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step14063 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14064⟩, step14065⟩, step14066⟩, True.intro⟩, True.intro⟩, step14067⟩, step14068⟩, step14069⟩, step14070⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6728 : Forces 13 101 7 [1,0,0,0,4,0,6,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step14071 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14072⟩, step14073⟩, step14074⟩, True.intro⟩, step14075⟩, True.intro⟩, step14076⟩, step14077⟩, step14078⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step30792 : Forces 13 101 9 [1,7,0,0,4,0,0,6,0,0,2,3] [] Required := by
+  refine splitGap ?_ step65200 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step65201⟩, step65202⟩, True.intro⟩, step65203⟩, step65204⟩, True.intro⟩, step65205⟩, step65206⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6730 : Forces 13 101 7 [1,0,0,0,4,0,0,0,6,0,2,3] [] Required := by
+  refine splitGap ?_ step14087 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14088⟩, step14089⟩, step14090⟩, True.intro⟩, step14091⟩, step14092⟩, step14093⟩, True.intro⟩, step14094⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step30872 : Forces 13 101 9 [1,6,0,0,0,4,0,8,0,0,2,3] [] Required := by
+  refine splitGap ?_ step65363 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step65364⟩, step65365⟩, step65366⟩, True.intro⟩, step65367⟩, True.intro⟩, step65368⟩, step65369⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step30873 : Forces 13 101 9 [1,6,0,0,0,4,0,0,8,0,2,3] [] Required := by
+  refine splitGap ?_ step65370 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step65371⟩, step65372⟩, step65373⟩, True.intro⟩, step65374⟩, step65375⟩, True.intro⟩, step65376⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6734 : Forces 13 101 7 [1,0,6,0,0,4,0,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step14104 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14105⟩, True.intro⟩, step14106⟩, step14107⟩, True.intro⟩, step14108⟩, step14109⟩, step14110⟩, step14111⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step30918 : Forces 13 101 9 [1,7,0,6,0,4,0,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step65497 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step65498⟩, True.intro⟩, step65499⟩, True.intro⟩, step65500⟩, step65501⟩, step65502⟩, step65503⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6736 : Forces 13 101 7 [1,0,0,0,6,4,0,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step14120 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14121⟩, step14122⟩, step14123⟩, True.intro⟩, True.intro⟩, step14124⟩, step14125⟩, step14126⟩, step14127⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6737 : Forces 13 101 7 [1,0,0,0,0,4,6,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step14128 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14129⟩, step14130⟩, step14131⟩, step14132⟩, True.intro⟩, True.intro⟩, step14133⟩, step14134⟩, step14135⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step31019 : Forces 13 101 9 [1,7,0,0,0,4,0,6,0,0,2,3] [] Required := by
+  refine splitGap ?_ step65673 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step65674⟩, step65675⟩, step65676⟩, True.intro⟩, step65677⟩, True.intro⟩, step65678⟩, step65679⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step31062 : Forces 13 101 9 [1,7,0,0,0,4,0,0,6,0,2,3] [] Required := by
+  refine splitGap ?_ step65753 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step65754⟩, step65755⟩, step65756⟩, True.intro⟩, step65757⟩, step65758⟩, True.intro⟩, step65759⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step31103 : Forces 13 101 9 [1,6,0,8,0,0,4,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step65859 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step65860⟩, True.intro⟩, step65861⟩, step65862⟩, True.intro⟩, step65863⟩, step65864⟩, step65865⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step31104 : Forces 13 101 9 [1,6,0,0,8,0,4,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step65866 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step65867⟩, step65868⟩, True.intro⟩, step65869⟩, True.intro⟩, step65870⟩, step65871⟩, step65872⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6743 : Forces 13 101 7 [1,0,6,0,0,0,4,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step14161 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14162⟩, True.intro⟩, step14163⟩, step14164⟩, step14165⟩, True.intro⟩, step14166⟩, step14167⟩, step14168⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6744 : Forces 13 101 7 [1,0,0,6,0,0,4,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step14169 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14170⟩, step14171⟩, True.intro⟩, step14172⟩, step14173⟩, True.intro⟩, step14174⟩, step14175⟩, step14176⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6745 : Forces 13 101 7 [1,0,0,0,6,0,4,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step14177 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14178⟩, step14179⟩, step14180⟩, True.intro⟩, step14181⟩, True.intro⟩, step14182⟩, step14183⟩, step14184⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6746 : Forces 13 101 7 [1,0,0,0,0,6,4,0,0,0,2,3] [] Required := by
+  refine splitGap ?_ step14185 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14186⟩, step14187⟩, step14188⟩, step14189⟩, True.intro⟩, True.intro⟩, step14190⟩, step14191⟩, step14192⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6747 : Forces 13 101 7 [1,0,0,0,0,0,4,6,0,0,2,3] [] Required := by
+  refine splitGap ?_ step14193 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14194⟩, step14195⟩, step14196⟩, step14197⟩, step14198⟩, True.intro⟩, True.intro⟩, step14199⟩, step14200⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6748 : Forces 13 101 7 [1,0,0,0,0,0,4,0,6,0,2,3] [] Required := by
+  refine splitGap ?_ step14201 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14202⟩, step14203⟩, step14204⟩, step14205⟩, step14206⟩, True.intro⟩, step14207⟩, True.intro⟩, step14208⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step31322 : Forces 13 101 9 [1,6,0,8,0,0,0,4,0,0,2,3] [] Required := by
+  refine splitGap ?_ step66356 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step66357⟩, True.intro⟩, step66358⟩, step66359⟩, step66360⟩, True.intro⟩, step66361⟩, step66362⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step31323 : Forces 13 101 9 [1,6,0,0,8,0,0,4,0,0,2,3] [] Required := by
+  refine splitGap ?_ step66363 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step66364⟩, step66365⟩, True.intro⟩, step66366⟩, step66367⟩, True.intro⟩, step66368⟩, step66369⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step31324 : Forces 13 101 9 [1,6,0,0,0,8,0,4,0,0,2,3] [] Required := by
+  refine splitGap ?_ step66370 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step66371⟩, step66372⟩, step66373⟩, True.intro⟩, step66374⟩, True.intro⟩, step66375⟩, step66376⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step31326 : Forces 13 101 9 [1,6,0,0,0,0,0,4,8,0,2,3] [] Required := by
+  refine splitGap ?_ step66384 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step66385⟩, step66386⟩, step66387⟩, step66388⟩, step66389⟩, True.intro⟩, True.intro⟩, step66390⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6752 : Forces 13 101 7 [1,0,6,0,0,0,0,4,0,0,2,3] [] Required := by
+  refine splitGap ?_ step14218 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14219⟩, True.intro⟩, step14220⟩, step14221⟩, step14222⟩, step14223⟩, True.intro⟩, step14224⟩, step14225⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step31371 : Forces 13 101 9 [1,7,0,6,0,0,0,4,0,0,2,3] [] Required := by
+  refine splitGap ?_ step66481 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step66482⟩, True.intro⟩, step66483⟩, step66484⟩, step66485⟩, True.intro⟩, step66486⟩, step66487⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step31414 : Forces 13 101 9 [1,7,0,0,6,0,0,4,0,0,2,3] [] Required := by
+  refine splitGap ?_ step66547 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step66548⟩, step66549⟩, True.intro⟩, step66550⟩, step66551⟩, True.intro⟩, step66552⟩, step66553⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step31450 : Forces 13 101 9 [1,7,0,0,0,6,0,4,0,0,2,3] [] Required := by
+  refine splitGap ?_ step66595 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step66596⟩, step66597⟩, step66598⟩, True.intro⟩, step66599⟩, True.intro⟩, step66600⟩, step66601⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6756 : Forces 13 101 7 [1,0,0,0,0,0,6,4,0,0,2,3] [] Required := by
+  refine splitGap ?_ step14250 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14251⟩, step14252⟩, step14253⟩, step14254⟩, step14255⟩, True.intro⟩, True.intro⟩, step14256⟩, step14257⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step14258 : Forces 13 101 8 [1,6,0,0,0,0,0,0,4,0,2,3] [] Required := by
+  refine splitGap ?_ step31515 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step31516⟩, step31517⟩, step31518⟩, step31519⟩, step31520⟩, step31521⟩, True.intro⟩, step31522⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6761 : Forces 13 101 7 [1,0,6,0,0,0,0,0,4,0,2,3] [] Required := by
+  refine splitGap ?_ step14259 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14260⟩, True.intro⟩, step14261⟩, step14262⟩, step14263⟩, step14264⟩, step14265⟩, True.intro⟩, step14266⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6762 : Forces 13 101 7 [1,0,0,6,0,0,0,0,4,0,2,3] [] Required := by
+  refine splitGap ?_ step14267 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14268⟩, step14269⟩, True.intro⟩, step14270⟩, step14271⟩, step14272⟩, step14273⟩, True.intro⟩, step14274⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6763 : Forces 13 101 7 [1,0,0,0,6,0,0,0,4,0,2,3] [] Required := by
+  refine splitGap ?_ step14275 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14276⟩, step14277⟩, step14278⟩, True.intro⟩, step14279⟩, step14280⟩, step14281⟩, True.intro⟩, step14282⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6764 : Forces 13 101 7 [1,0,0,0,0,6,0,0,4,0,2,3] [] Required := by
+  refine splitGap ?_ step14283 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14284⟩, step14285⟩, step14286⟩, step14287⟩, True.intro⟩, step14288⟩, step14289⟩, True.intro⟩, step14290⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6765 : Forces 13 101 7 [1,0,0,0,0,0,6,0,4,0,2,3] [] Required := by
+  refine splitGap ?_ step14291 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step14292⟩, step14293⟩, step14294⟩, step14295⟩, step14296⟩, True.intro⟩, step14297⟩, True.intro⟩, step14298⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step2788 : Forces 13 101 6 [1,3,5,0,0,0,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step6768 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, True.intro⟩, step6769⟩, step6770⟩, step6771⟩, step6772⟩, step6773⟩, step6774⟩, step6775⟩, step6776⟩, True.intro⟩
+  decide +kernel
+
+theorem step6779 : Forces 13 101 7 [1,3,0,5,6,0,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14331 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14332⟩, True.intro⟩, True.intro⟩, step14333⟩, step14334⟩, step14335⟩, step14336⟩, step14337⟩, step14338⟩, True.intro⟩
+  decide +kernel
+
+theorem step6780 : Forces 13 101 7 [1,3,0,5,0,6,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14339 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14340⟩, True.intro⟩, step14341⟩, True.intro⟩, step14342⟩, step14343⟩, step14344⟩, step14345⟩, step14346⟩, True.intro⟩
+  decide +kernel
+
+theorem step6781 : Forces 13 101 7 [1,3,0,5,0,0,6,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14347 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14348⟩, True.intro⟩, step14349⟩, step14350⟩, True.intro⟩, step14351⟩, step14352⟩, step14353⟩, step14354⟩, True.intro⟩
+  decide +kernel
+
+theorem step6782 : Forces 13 101 7 [1,3,0,5,0,0,0,6,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14355 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14356⟩, True.intro⟩, step14357⟩, step14358⟩, step14359⟩, True.intro⟩, step14360⟩, step14361⟩, step14362⟩, True.intro⟩
+  decide +kernel
+
+theorem step6783 : Forces 13 101 7 [1,3,0,5,0,0,0,0,6,0,0,2] [] Required := by
+  refine splitGap ?_ step14363 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14364⟩, True.intro⟩, step14365⟩, step14366⟩, step14367⟩, step14368⟩, True.intro⟩, step14369⟩, step14370⟩, True.intro⟩
+  decide +kernel
+
+theorem step6784 : Forces 13 101 7 [1,3,0,5,0,0,0,0,0,6,0,2] [] Required := by
+  refine splitGap ?_ step14371 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14372⟩, True.intro⟩, step14373⟩, step14374⟩, step14375⟩, step14376⟩, step14377⟩, True.intro⟩, step14378⟩, True.intro⟩
+  decide +kernel
+
+theorem step31905 : Forces 13 101 9 [1,3,0,5,7,0,0,0,0,0,6,2] [] Required := by
+  refine splitGap ?_ step67743 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step67744⟩, True.intro⟩, True.intro⟩, step67745⟩, step67746⟩, step67747⟩, step67748⟩, step67749⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6788 : Forces 13 101 7 [1,3,0,6,5,0,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14387 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14388⟩, True.intro⟩, True.intro⟩, step14389⟩, step14390⟩, step14391⟩, step14392⟩, step14393⟩, step14394⟩, True.intro⟩
+  decide +kernel
+
+theorem step6789 : Forces 13 101 7 [1,3,0,0,5,6,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14395 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14396⟩, step14397⟩, True.intro⟩, True.intro⟩, step14398⟩, step14399⟩, step14400⟩, step14401⟩, step14402⟩, True.intro⟩
+  decide +kernel
+
+theorem step14410 : Forces 13 101 8 [1,3,0,0,5,0,6,0,0,0,7,2] [] Required := by
+  refine splitGap ?_ step32023 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step32024⟩, step32025⟩, True.intro⟩, step32026⟩, True.intro⟩, step32027⟩, step32028⟩, step32029⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6791 : Forces 13 101 7 [1,3,0,0,5,0,0,6,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14411 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14412⟩, step14413⟩, True.intro⟩, step14414⟩, step14415⟩, True.intro⟩, step14416⟩, step14417⟩, step14418⟩, True.intro⟩
+  decide +kernel
+
+theorem step14426 : Forces 13 101 8 [1,3,0,0,5,0,0,0,6,0,7,2] [] Required := by
+  refine splitGap ?_ step32121 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step32122⟩, step32123⟩, True.intro⟩, step32124⟩, step32125⟩, step32126⟩, True.intro⟩, step32127⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6793 : Forces 13 101 7 [1,3,0,0,5,0,0,0,0,6,0,2] [] Required := by
+  refine splitGap ?_ step14427 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14428⟩, step14429⟩, True.intro⟩, step14430⟩, step14431⟩, step14432⟩, step14433⟩, True.intro⟩, step14434⟩, True.intro⟩
+  decide +kernel
+
+theorem step32177 : Forces 13 101 9 [1,3,0,7,5,0,0,0,0,0,6,2] [] Required := by
+  refine splitGap ?_ step68515 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step68516⟩, True.intro⟩, True.intro⟩, step68517⟩, step68518⟩, step68519⟩, step68520⟩, step68521⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step32179 : Forces 13 101 9 [1,3,0,0,5,0,7,0,0,0,6,2] [] Required := by
+  refine splitGap ?_ step68529 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step68530⟩, step68531⟩, True.intro⟩, step68532⟩, True.intro⟩, step68533⟩, step68534⟩, step68535⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6797 : Forces 13 101 7 [1,3,0,6,0,5,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14451 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14452⟩, True.intro⟩, step14453⟩, True.intro⟩, step14454⟩, step14455⟩, step14456⟩, step14457⟩, step14458⟩, True.intro⟩
+  decide +kernel
+
+theorem step6798 : Forces 13 101 7 [1,3,0,0,6,5,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14459 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14460⟩, step14461⟩, True.intro⟩, True.intro⟩, step14462⟩, step14463⟩, step14464⟩, step14465⟩, step14466⟩, True.intro⟩
+  decide +kernel
+
+theorem step6799 : Forces 13 101 7 [1,3,0,0,0,5,6,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14467 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14468⟩, step14469⟩, step14470⟩, True.intro⟩, True.intro⟩, step14471⟩, step14472⟩, step14473⟩, step14474⟩, True.intro⟩
+  decide +kernel
+
+theorem step6800 : Forces 13 101 7 [1,3,0,0,0,5,0,6,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14475 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14476⟩, step14477⟩, step14478⟩, True.intro⟩, step14479⟩, True.intro⟩, step14480⟩, step14481⟩, step14482⟩, True.intro⟩
+  decide +kernel
+
+theorem step6801 : Forces 13 101 7 [1,3,0,0,0,5,0,0,6,0,0,2] [] Required := by
+  refine splitGap ?_ step14483 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14484⟩, step14485⟩, step14486⟩, True.intro⟩, step14487⟩, step14488⟩, True.intro⟩, step14489⟩, step14490⟩, True.intro⟩
+  decide +kernel
+
+theorem step6802 : Forces 13 101 7 [1,3,0,0,0,5,0,0,0,6,0,2] [] Required := by
+  refine splitGap ?_ step14491 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14492⟩, step14493⟩, step14494⟩, True.intro⟩, step14495⟩, step14496⟩, step14497⟩, True.intro⟩, step14498⟩, True.intro⟩
+  decide +kernel
+
+theorem step6803 : Forces 13 101 7 [1,3,0,0,0,5,0,0,0,0,6,2] [] Required := by
+  refine splitGap ?_ step14499 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14500⟩, step14501⟩, step14502⟩, True.intro⟩, step14503⟩, step14504⟩, step14505⟩, step14506⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6805 : Forces 13 101 7 [1,3,6,0,0,0,5,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14507 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, True.intro⟩, step14508⟩, step14509⟩, step14510⟩, True.intro⟩, step14511⟩, step14512⟩, step14513⟩, step14514⟩, True.intro⟩
+  decide +kernel
+
+theorem step6806 : Forces 13 101 7 [1,3,0,6,0,0,5,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14515 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14516⟩, True.intro⟩, step14517⟩, step14518⟩, True.intro⟩, step14519⟩, step14520⟩, step14521⟩, step14522⟩, True.intro⟩
+  decide +kernel
+
+theorem step14530 : Forces 13 101 8 [1,3,0,0,6,0,5,0,0,0,7,2] [] Required := by
+  refine splitGap ?_ step32581 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step32582⟩, step32583⟩, True.intro⟩, step32584⟩, True.intro⟩, step32585⟩, step32586⟩, step32587⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6808 : Forces 13 101 7 [1,3,0,0,0,6,5,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14531 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14532⟩, step14533⟩, step14534⟩, True.intro⟩, True.intro⟩, step14535⟩, step14536⟩, step14537⟩, step14538⟩, True.intro⟩
+  decide +kernel
+
+theorem step6809 : Forces 13 101 7 [1,3,0,0,0,0,5,6,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14539 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14540⟩, step14541⟩, step14542⟩, step14543⟩, True.intro⟩, True.intro⟩, step14544⟩, step14545⟩, step14546⟩, True.intro⟩
+  decide +kernel
+
+theorem step14554 : Forces 13 101 8 [1,3,0,0,0,0,5,0,6,0,7,2] [] Required := by
+  refine splitGap ?_ step32714 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step32715⟩, step32716⟩, step32717⟩, step32718⟩, True.intro⟩, step32719⟩, True.intro⟩, step32720⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6811 : Forces 13 101 7 [1,3,0,0,0,0,5,0,0,6,0,2] [] Required := by
+  refine splitGap ?_ step14555 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14556⟩, step14557⟩, step14558⟩, step14559⟩, True.intro⟩, step14560⟩, step14561⟩, True.intro⟩, step14562⟩, True.intro⟩
+  decide +kernel
+
+theorem step32774 : Forces 13 101 9 [1,3,0,0,0,0,5,0,7,0,6,2] [] Required := by
+  refine splitGap ?_ step70267 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step70268⟩, step70269⟩, step70270⟩, step70271⟩, True.intro⟩, step70272⟩, True.intro⟩, step70273⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6815 : Forces 13 101 7 [1,3,0,6,0,0,0,5,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14579 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14580⟩, True.intro⟩, step14581⟩, step14582⟩, step14583⟩, True.intro⟩, step14584⟩, step14585⟩, step14586⟩, True.intro⟩
+  decide +kernel
+
+theorem step6816 : Forces 13 101 7 [1,3,0,0,6,0,0,5,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14587 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14588⟩, step14589⟩, True.intro⟩, step14590⟩, step14591⟩, True.intro⟩, step14592⟩, step14593⟩, step14594⟩, True.intro⟩
+  decide +kernel
+
+theorem step6817 : Forces 13 101 7 [1,3,0,0,0,6,0,5,0,0,0,2] [] Required := by
+  refine splitGap ?_ step14595 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14596⟩, step14597⟩, step14598⟩, True.intro⟩, step14599⟩, True.intro⟩, step14600⟩, step14601⟩, step14602⟩, True.intro⟩
+  decide +kernel
+
+theorem step14610 : Forces 13 101 8 [1,3,0,0,0,0,6,5,0,0,7,2] [] Required := by
+  refine splitGap ?_ step32972 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step32973⟩, step32974⟩, step32975⟩, step32976⟩, True.intro⟩, True.intro⟩, step32977⟩, step32978⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6819 : Forces 13 101 7 [1,3,0,0,0,0,0,5,6,0,0,2] [] Required := by
+  refine splitGap ?_ step14611 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14612⟩, step14613⟩, step14614⟩, step14615⟩, step14616⟩, True.intro⟩, True.intro⟩, step14617⟩, step14618⟩, True.intro⟩
+  decide +kernel
+
+theorem step6820 : Forces 13 101 7 [1,3,0,0,0,0,0,5,0,6,0,2] [] Required := by
+  refine splitGap ?_ step14619 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14620⟩, step14621⟩, step14622⟩, step14623⟩, step14624⟩, True.intro⟩, step14625⟩, True.intro⟩, step14626⟩, True.intro⟩
+  decide +kernel
+
+theorem step6821 : Forces 13 101 7 [1,3,0,0,0,0,0,5,0,0,6,2] [] Required := by
+  refine splitGap ?_ step14627 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14628⟩, step14629⟩, step14630⟩, step14631⟩, step14632⟩, True.intro⟩, step14633⟩, step14634⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6824 : Forces 13 101 7 [1,3,0,6,0,0,0,0,5,0,0,2] [] Required := by
+  refine splitGap ?_ step14643 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14644⟩, True.intro⟩, step14645⟩, step14646⟩, step14647⟩, step14648⟩, True.intro⟩, step14649⟩, step14650⟩, True.intro⟩
+  decide +kernel
+
+theorem step6825 : Forces 13 101 7 [1,3,0,0,6,0,0,0,5,0,0,2] [] Required := by
+  refine splitGap ?_ step14651 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14652⟩, step14653⟩, True.intro⟩, step14654⟩, step14655⟩, step14656⟩, True.intro⟩, step14657⟩, step14658⟩, True.intro⟩
+  decide +kernel
+
+theorem step6826 : Forces 13 101 7 [1,3,0,0,0,6,0,0,5,0,0,2] [] Required := by
+  refine splitGap ?_ step14659 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14660⟩, step14661⟩, step14662⟩, True.intro⟩, step14663⟩, step14664⟩, True.intro⟩, step14665⟩, step14666⟩, True.intro⟩
+  decide +kernel
+
+theorem step6827 : Forces 13 101 7 [1,3,0,0,0,0,6,0,5,0,0,2] [] Required := by
+  refine splitGap ?_ step14667 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14668⟩, step14669⟩, step14670⟩, step14671⟩, True.intro⟩, step14672⟩, True.intro⟩, step14673⟩, step14674⟩, True.intro⟩
+  decide +kernel
+
+theorem step6828 : Forces 13 101 7 [1,3,0,0,0,0,0,6,5,0,0,2] [] Required := by
+  refine splitGap ?_ step14675 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14676⟩, step14677⟩, step14678⟩, step14679⟩, step14680⟩, True.intro⟩, True.intro⟩, step14681⟩, step14682⟩, True.intro⟩
+  decide +kernel
+
+theorem step6829 : Forces 13 101 7 [1,3,0,0,0,0,0,0,5,6,0,2] [] Required := by
+  refine splitGap ?_ step14683 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14684⟩, step14685⟩, step14686⟩, step14687⟩, step14688⟩, step14689⟩, True.intro⟩, True.intro⟩, step14690⟩, True.intro⟩
+  decide +kernel
+
+theorem step33337 : Forces 13 101 9 [1,3,0,0,0,7,0,0,5,0,6,2] [] Required := by
+  refine splitGap ?_ step71621 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step71622⟩, step71623⟩, step71624⟩, True.intro⟩, step71625⟩, step71626⟩, True.intro⟩, step71627⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step33338 : Forces 13 101 9 [1,3,0,0,0,0,7,0,5,0,6,2] [] Required := by
+  refine splitGap ?_ step71628 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step71629⟩, step71630⟩, step71631⟩, step71632⟩, True.intro⟩, step71633⟩, True.intro⟩, step71634⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step6832 : Forces 13 101 7 [1,3,6,0,0,0,0,0,0,5,0,2] [] Required := by
+  refine splitGap ?_ step14699 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, True.intro⟩, step14700⟩, step14701⟩, step14702⟩, step14703⟩, step14704⟩, step14705⟩, True.intro⟩, step14706⟩, True.intro⟩
+  decide +kernel
+
+theorem step6833 : Forces 13 101 7 [1,3,0,6,0,0,0,0,0,5,0,2] [] Required := by
+  refine splitGap ?_ step14707 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14708⟩, True.intro⟩, step14709⟩, step14710⟩, step14711⟩, step14712⟩, step14713⟩, True.intro⟩, step14714⟩, True.intro⟩
+  decide +kernel
+
+theorem step6834 : Forces 13 101 7 [1,3,0,0,6,0,0,0,0,5,0,2] [] Required := by
+  refine splitGap ?_ step14715 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14716⟩, step14717⟩, True.intro⟩, step14718⟩, step14719⟩, step14720⟩, step14721⟩, True.intro⟩, step14722⟩, True.intro⟩
+  decide +kernel
+
+theorem step6835 : Forces 13 101 7 [1,3,0,0,0,6,0,0,0,5,0,2] [] Required := by
+  refine splitGap ?_ step14723 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14724⟩, step14725⟩, step14726⟩, True.intro⟩, step14727⟩, step14728⟩, step14729⟩, True.intro⟩, step14730⟩, True.intro⟩
+  decide +kernel
+
+theorem step6836 : Forces 13 101 7 [1,3,0,0,0,0,6,0,0,5,0,2] [] Required := by
+  refine splitGap ?_ step14731 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14732⟩, step14733⟩, step14734⟩, step14735⟩, True.intro⟩, step14736⟩, step14737⟩, True.intro⟩, step14738⟩, True.intro⟩
+  decide +kernel
+
+theorem step6837 : Forces 13 101 7 [1,3,0,0,0,0,0,6,0,5,0,2] [] Required := by
+  refine splitGap ?_ step14739 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14740⟩, step14741⟩, step14742⟩, step14743⟩, step14744⟩, True.intro⟩, step14745⟩, True.intro⟩, step14746⟩, True.intro⟩
+  decide +kernel
+
+theorem step6838 : Forces 13 101 7 [1,3,0,0,0,0,0,0,6,5,0,2] [] Required := by
+  refine splitGap ?_ step14747 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14748⟩, step14749⟩, step14750⟩, step14751⟩, step14752⟩, step14753⟩, True.intro⟩, True.intro⟩, step14754⟩, True.intro⟩
+  decide +kernel
+
+theorem step6839 : Forces 13 101 7 [1,3,0,0,0,0,0,0,0,5,6,2] [] Required := by
+  refine splitGap ?_ step14755 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step14756⟩, step14757⟩, step14758⟩, step14759⟩, step14760⟩, step14761⟩, step14762⟩, True.intro⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step14763 : Forces 13 101 8 [1,3,0,6,0,0,0,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step33632 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step33633⟩, True.intro⟩, step33634⟩, step33635⟩, step33636⟩, step33637⟩, step33638⟩, step33639⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step33642 : Forces 13 101 9 [1,3,0,8,6,0,0,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step72502 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step72503⟩, True.intro⟩, True.intro⟩, step72504⟩, step72505⟩, step72506⟩, step72507⟩, step72508⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step33644 : Forces 13 101 9 [1,3,0,0,6,0,8,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step72516 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step72517⟩, step72518⟩, True.intro⟩, step72519⟩, True.intro⟩, step72520⟩, step72521⟩, step72522⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step33646 : Forces 13 101 9 [1,3,0,0,6,0,0,0,8,0,5,2] [] Required := by
+  refine splitGap ?_ step72530 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step72531⟩, step72532⟩, True.intro⟩, step72533⟩, step72534⟩, step72535⟩, True.intro⟩, step72536⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step33653 : Forces 13 101 9 [1,3,0,0,0,6,0,8,0,0,5,2] [] Required := by
+  refine splitGap ?_ step72565 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step72566⟩, step72567⟩, step72568⟩, True.intro⟩, step72569⟩, True.intro⟩, step72570⟩, step72571⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step33654 : Forces 13 101 9 [1,3,0,0,0,6,0,0,8,0,5,2] [] Required := by
+  refine splitGap ?_ step72572 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step72573⟩, step72574⟩, step72575⟩, True.intro⟩, step72576⟩, step72577⟩, True.intro⟩, step72578⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step33662 : Forces 13 101 9 [1,3,0,0,0,0,6,0,8,0,5,2] [] Required := by
+  refine splitGap ?_ step72614 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step72615⟩, step72616⟩, step72617⟩, step72618⟩, True.intro⟩, step72619⟩, True.intro⟩, step72620⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step33668 : Forces 13 101 9 [1,3,0,0,0,8,0,6,0,0,5,2] [] Required := by
+  refine splitGap ?_ step72642 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step72643⟩, step72644⟩, step72645⟩, True.intro⟩, step72646⟩, True.intro⟩, step72647⟩, step72648⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step33675 : Forces 13 101 9 [1,3,0,0,8,0,0,0,6,0,5,2] [] Required := by
+  refine splitGap ?_ step72677 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step72678⟩, step72679⟩, True.intro⟩, step72680⟩, step72681⟩, step72682⟩, True.intro⟩, step72683⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step33676 : Forces 13 101 9 [1,3,0,0,0,8,0,0,6,0,5,2] [] Required := by
+  refine splitGap ?_ step72684 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step72685⟩, step72686⟩, step72687⟩, True.intro⟩, step72688⟩, step72689⟩, True.intro⟩, step72690⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step33677 : Forces 13 101 9 [1,3,0,0,0,0,8,0,6,0,5,2] [] Required := by
+  refine splitGap ?_ step72691 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step72692⟩, step72693⟩, step72694⟩, step72695⟩, True.intro⟩, step72696⟩, True.intro⟩, step72697⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step2805 : Forces 13 101 6 [1,0,3,0,4,0,0,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step6889 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step6890⟩, True.intro⟩, step6891⟩, True.intro⟩, step6892⟩, step6893⟩, step6894⟩, step6895⟩, step6896⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step2814 : Forces 13 101 6 [1,0,3,0,0,4,0,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step6938 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step6939⟩, True.intro⟩, step6940⟩, step6941⟩, True.intro⟩, step6942⟩, step6943⟩, step6944⟩, step6945⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step2818 : Forces 13 101 6 [1,0,3,0,5,0,4,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step6947 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step6948⟩, True.intro⟩, step6949⟩, True.intro⟩, step6950⟩, True.intro⟩, step6951⟩, step6952⟩, step6953⟩, step6954⟩, True.intro⟩
+  decide +kernel
+
+theorem step2823 : Forces 13 101 6 [1,0,3,0,0,0,4,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step6987 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step6988⟩, True.intro⟩, step6989⟩, step6990⟩, step6991⟩, True.intro⟩, step6992⟩, step6993⟩, step6994⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step2832 : Forces 13 101 6 [1,0,3,0,0,0,0,4,0,0,5,2] [] Required := by
+  refine splitGap ?_ step7028 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step7029⟩, True.intro⟩, step7030⟩, step7031⟩, step7032⟩, step7033⟩, True.intro⟩, step7034⟩, step7035⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step2841 : Forces 13 101 6 [1,0,3,0,0,0,0,0,4,0,5,2] [] Required := by
+  refine splitGap ?_ step7060 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step7061⟩, True.intro⟩, step7062⟩, step7063⟩, step7064⟩, step7065⟩, step7066⟩, True.intro⟩, step7067⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step917 : Forces 13 101 5 [1,0,3,0,0,0,0,0,0,4,0,2] [] Required := by
+  refine splitGap ?_ step2842 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step2843⟩, True.intro⟩, step2844⟩, step2845⟩, step2846⟩, step2847⟩, step2848⟩, step2849⟩, True.intro⟩, step2850⟩, True.intro⟩
+  decide +kernel
+
+theorem step7108 : Forces 13 101 7 [1,0,3,0,5,0,0,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step15420 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step15421⟩, True.intro⟩, step15422⟩, True.intro⟩, step15423⟩, step15424⟩, step15425⟩, step15426⟩, step15427⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7109 : Forces 13 101 7 [1,0,3,0,0,5,0,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step15428 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step15429⟩, True.intro⟩, step15430⟩, step15431⟩, True.intro⟩, step15432⟩, step15433⟩, step15434⟩, step15435⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7110 : Forces 13 101 7 [1,0,3,0,0,0,5,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step15436 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step15437⟩, True.intro⟩, step15438⟩, step15439⟩, step15440⟩, True.intro⟩, step15441⟩, step15442⟩, step15443⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7111 : Forces 13 101 7 [1,0,3,0,0,0,0,5,0,0,4,2] [] Required := by
+  refine splitGap ?_ step15444 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step15445⟩, True.intro⟩, step15446⟩, step15447⟩, step15448⟩, step15449⟩, True.intro⟩, step15450⟩, step15451⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7112 : Forces 13 101 7 [1,0,3,0,0,0,0,0,5,0,4,2] [] Required := by
+  refine splitGap ?_ step15452 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step15453⟩, True.intro⟩, step15454⟩, step15455⟩, step15456⟩, step15457⟩, step15458⟩, True.intro⟩, step15459⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7117 : Forces 13 101 7 [1,4,0,3,0,6,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step15468 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step15469⟩, True.intro⟩, step15470⟩, True.intro⟩, step15471⟩, step15472⟩, step15473⟩, step15474⟩, step15475⟩, True.intro⟩
+  decide +kernel
+
+theorem step7118 : Forces 13 101 7 [1,4,0,3,0,0,6,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step15476 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step15477⟩, True.intro⟩, step15478⟩, step15479⟩, True.intro⟩, step15480⟩, step15481⟩, step15482⟩, step15483⟩, True.intro⟩
+  decide +kernel
+
+theorem step7119 : Forces 13 101 7 [1,4,0,3,0,0,0,6,0,0,0,2] [] Required := by
+  refine splitGap ?_ step15484 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step15485⟩, True.intro⟩, step15486⟩, step15487⟩, step15488⟩, True.intro⟩, step15489⟩, step15490⟩, step15491⟩, True.intro⟩
+  decide +kernel
+
+theorem step7120 : Forces 13 101 7 [1,4,0,3,0,0,0,0,6,0,0,2] [] Required := by
+  refine splitGap ?_ step15492 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step15493⟩, True.intro⟩, step15494⟩, step15495⟩, step15496⟩, step15497⟩, True.intro⟩, step15498⟩, step15499⟩, True.intro⟩
+  decide +kernel
+
+theorem step7121 : Forces 13 101 7 [1,4,0,3,0,0,0,0,0,6,0,2] [] Required := by
+  refine splitGap ?_ step15500 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step15501⟩, True.intro⟩, step15502⟩, step15503⟩, step15504⟩, step15505⟩, step15506⟩, True.intro⟩, step15507⟩, True.intro⟩
+  decide +kernel
+
+theorem step7122 : Forces 13 101 7 [1,4,0,3,0,0,0,0,0,0,6,2] [] Required := by
+  refine splitGap ?_ step15508 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step15509⟩, True.intro⟩, step15510⟩, step15511⟩, step15512⟩, step15513⟩, step15514⟩, step15515⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7123 : Forces 13 101 7 [1,5,0,3,0,4,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step15516 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step15517⟩, True.intro⟩, step15518⟩, True.intro⟩, step15519⟩, step15520⟩, step15521⟩, step15522⟩, step15523⟩, True.intro⟩
+  decide +kernel
+
+theorem step2869 : Forces 13 101 6 [1,0,0,3,0,4,0,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step7156 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step7157⟩, step7158⟩, True.intro⟩, step7159⟩, True.intro⟩, step7160⟩, step7161⟩, step7162⟩, step7163⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7164 : Forces 13 101 7 [1,5,0,3,0,0,4,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step15580 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step15581⟩, True.intro⟩, step15582⟩, step15583⟩, True.intro⟩, step15584⟩, step15585⟩, step15586⟩, step15587⟩, True.intro⟩
+  decide +kernel
+
+theorem step7205 : Forces 13 101 7 [1,5,0,3,0,0,0,4,0,0,0,2] [] Required := by
+  refine splitGap ?_ step15650 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step15651⟩, True.intro⟩, step15652⟩, step15653⟩, step15654⟩, True.intro⟩, step15655⟩, step15656⟩, step15657⟩, True.intro⟩
+  decide +kernel
+
+theorem step7238 : Forces 13 101 7 [1,5,0,3,0,0,0,0,4,0,0,2] [] Required := by
+  refine splitGap ?_ step15713 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step15714⟩, True.intro⟩, step15715⟩, step15716⟩, step15717⟩, step15718⟩, True.intro⟩, step15719⟩, step15720⟩, True.intro⟩
+  decide +kernel
+
+theorem step7247 : Forces 13 101 7 [1,5,0,3,0,0,0,0,0,4,0,2] [] Required := by
+  refine splitGap ?_ step15723 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step15724⟩, True.intro⟩, step15725⟩, step15726⟩, step15727⟩, step15728⟩, step15729⟩, True.intro⟩, step15730⟩, True.intro⟩
+  decide +kernel
+
+theorem step7280 : Forces 13 101 7 [1,0,0,3,0,5,0,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step15792 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step15793⟩, step15794⟩, True.intro⟩, step15795⟩, True.intro⟩, step15796⟩, step15797⟩, step15798⟩, step15799⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7281 : Forces 13 101 7 [1,0,0,3,0,0,5,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step15800 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step15801⟩, step15802⟩, True.intro⟩, step15803⟩, step15804⟩, True.intro⟩, step15805⟩, step15806⟩, step15807⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7282 : Forces 13 101 7 [1,0,0,3,0,0,0,5,0,0,4,2] [] Required := by
+  refine splitGap ?_ step15808 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step15809⟩, step15810⟩, True.intro⟩, step15811⟩, step15812⟩, step15813⟩, True.intro⟩, step15814⟩, step15815⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7283 : Forces 13 101 7 [1,0,0,3,0,0,0,0,5,0,4,2] [] Required := by
+  refine splitGap ?_ step15816 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step15817⟩, step15818⟩, True.intro⟩, step15819⟩, step15820⟩, step15821⟩, step15822⟩, True.intro⟩, step15823⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7288 : Forces 13 101 7 [1,4,0,0,3,6,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step15840 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step15841⟩, step15842⟩, True.intro⟩, True.intro⟩, step15843⟩, step15844⟩, step15845⟩, step15846⟩, step15847⟩, True.intro⟩
+  decide +kernel
+
+theorem step7289 : Forces 13 101 7 [1,4,0,0,3,0,6,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step15848 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step15849⟩, step15850⟩, True.intro⟩, step15851⟩, True.intro⟩, step15852⟩, step15853⟩, step15854⟩, step15855⟩, True.intro⟩
+  decide +kernel
+
+theorem step15863 : Forces 13 101 8 [1,4,0,0,3,0,0,6,0,0,7,2] [] Required := by
+  refine splitGap ?_ step35566 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step35567⟩, step35568⟩, True.intro⟩, step35569⟩, step35570⟩, True.intro⟩, step35571⟩, step35572⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step15871 : Forces 13 101 8 [1,4,0,0,3,0,0,0,6,0,7,2] [] Required := by
+  refine splitGap ?_ step35615 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step35616⟩, step35617⟩, True.intro⟩, step35618⟩, step35619⟩, step35620⟩, True.intro⟩, step35621⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7292 : Forces 13 101 7 [1,4,0,0,3,0,0,0,0,6,0,2] [] Required := by
+  refine splitGap ?_ step15872 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step15873⟩, step15874⟩, True.intro⟩, step15875⟩, step15876⟩, step15877⟩, step15878⟩, True.intro⟩, step15879⟩, True.intro⟩
+  decide +kernel
+
+theorem step35674 : Forces 13 101 9 [1,4,0,0,3,0,7,0,0,0,6,2] [] Required := by
+  refine splitGap ?_ step75850 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step75851⟩, step75852⟩, True.intro⟩, step75853⟩, True.intro⟩, step75854⟩, step75855⟩, step75856⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step35675 : Forces 13 101 9 [1,4,0,0,3,0,0,7,0,0,6,2] [] Required := by
+  refine splitGap ?_ step75857 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step75858⟩, step75859⟩, True.intro⟩, step75860⟩, step75861⟩, True.intro⟩, step75862⟩, step75863⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step35676 : Forces 13 101 9 [1,4,0,0,3,0,0,0,7,0,6,2] [] Required := by
+  refine splitGap ?_ step75864 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step75865⟩, step75866⟩, True.intro⟩, step75867⟩, step75868⟩, step75869⟩, True.intro⟩, step75870⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step2924 : Forces 13 101 6 [1,0,4,0,3,0,0,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step7334 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step7335⟩, True.intro⟩, step7336⟩, True.intro⟩, step7337⟩, step7338⟩, step7339⟩, step7340⟩, step7341⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step16016 : Forces 13 101 8 [1,5,0,0,3,4,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step35866 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step35867⟩, step35868⟩, True.intro⟩, True.intro⟩, step35869⟩, step35870⟩, step35871⟩, step35872⟩, step35873⟩, True.intro⟩
+  decide +kernel
+
+theorem step16025 : Forces 13 101 8 [1,5,0,0,3,0,4,0,0,0,7,2] [] Required := by
+  refine splitGap ?_ step35903 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step35904⟩, step35905⟩, True.intro⟩, step35906⟩, True.intro⟩, step35907⟩, step35908⟩, step35909⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step2936 : Forces 13 101 6 [1,0,5,0,3,0,4,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step7368 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step7369⟩, True.intro⟩, step7370⟩, True.intro⟩, step7371⟩, True.intro⟩, step7372⟩, step7373⟩, step7374⟩, step7375⟩, True.intro⟩
+  decide +kernel
+
+theorem step2942 : Forces 13 101 6 [1,0,0,0,3,0,4,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step7400 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step7401⟩, step7402⟩, step7403⟩, True.intro⟩, step7404⟩, True.intro⟩, step7405⟩, step7406⟩, step7407⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7408 : Forces 13 101 7 [1,5,0,0,3,0,0,4,0,0,0,2] [] Required := by
+  refine splitGap ?_ step16118 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step16119⟩, step16120⟩, True.intro⟩, step16121⟩, step16122⟩, True.intro⟩, step16123⟩, step16124⟩, step16125⟩, True.intro⟩
+  decide +kernel
+
+theorem step2950 : Forces 13 101 6 [1,0,0,0,3,0,0,4,0,5,0,2] [] Required := by
+  refine splitGap ?_ step7433 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step7434⟩, step7435⟩, step7436⟩, True.intro⟩, step7437⟩, step7438⟩, True.intro⟩, step7439⟩, True.intro⟩, step7440⟩, True.intro⟩
+  decide +kernel
+
+theorem step2951 : Forces 13 101 6 [1,0,0,0,3,0,0,4,0,0,5,2] [] Required := by
+  refine splitGap ?_ step7441 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step7442⟩, step7443⟩, step7444⟩, True.intro⟩, step7445⟩, step7446⟩, True.intro⟩, step7447⟩, step7448⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7449 : Forces 13 101 7 [1,5,0,0,3,0,0,0,4,0,0,2] [] Required := by
+  refine splitGap ?_ step16210 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step16211⟩, step16212⟩, True.intro⟩, step16213⟩, step16214⟩, step16215⟩, True.intro⟩, step16216⟩, step16217⟩, True.intro⟩
+  decide +kernel
+
+theorem step7482 : Forces 13 101 7 [1,5,0,0,3,0,0,0,0,4,0,2] [] Required := by
+  refine splitGap ?_ step16258 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step16259⟩, step16260⟩, True.intro⟩, step16261⟩, step16262⟩, step16263⟩, step16264⟩, True.intro⟩, step16265⟩, True.intro⟩
+  decide +kernel
+
+theorem step7523 : Forces 13 101 7 [1,0,5,0,3,0,0,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step16364 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step16365⟩, True.intro⟩, step16366⟩, True.intro⟩, step16367⟩, step16368⟩, step16369⟩, step16370⟩, step16371⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7524 : Forces 13 101 7 [1,0,0,0,3,5,0,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step16372 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step16373⟩, step16374⟩, step16375⟩, True.intro⟩, True.intro⟩, step16376⟩, step16377⟩, step16378⟩, step16379⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7525 : Forces 13 101 7 [1,0,0,0,3,0,5,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step16380 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step16381⟩, step16382⟩, step16383⟩, True.intro⟩, step16384⟩, True.intro⟩, step16385⟩, step16386⟩, step16387⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7526 : Forces 13 101 7 [1,0,0,0,3,0,0,5,0,0,4,2] [] Required := by
+  refine splitGap ?_ step16388 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step16389⟩, step16390⟩, step16391⟩, True.intro⟩, step16392⟩, step16393⟩, True.intro⟩, step16394⟩, step16395⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step36563 : Forces 13 101 9 [1,7,0,0,3,0,0,0,5,0,4,2] [] Required := by
+  refine splitGap ?_ step77298 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step77299⟩, step77300⟩, True.intro⟩, step77301⟩, step77302⟩, step77303⟩, True.intro⟩, step77304⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7531 : Forces 13 101 7 [1,4,0,6,0,3,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step16420 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step16421⟩, True.intro⟩, step16422⟩, True.intro⟩, step16423⟩, step16424⟩, step16425⟩, step16426⟩, step16427⟩, True.intro⟩
+  decide +kernel
+
+theorem step7532 : Forces 13 101 7 [1,4,0,0,6,3,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step16428 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step16429⟩, step16430⟩, True.intro⟩, True.intro⟩, step16431⟩, step16432⟩, step16433⟩, step16434⟩, step16435⟩, True.intro⟩
+  decide +kernel
+
+theorem step7533 : Forces 13 101 7 [1,4,0,0,0,3,6,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step16436 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step16437⟩, step16438⟩, step16439⟩, True.intro⟩, True.intro⟩, step16440⟩, step16441⟩, step16442⟩, step16443⟩, True.intro⟩
+  decide +kernel
+
+theorem step7534 : Forces 13 101 7 [1,4,0,0,0,3,0,6,0,0,0,2] [] Required := by
+  refine splitGap ?_ step16444 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step16445⟩, step16446⟩, step16447⟩, True.intro⟩, step16448⟩, True.intro⟩, step16449⟩, step16450⟩, step16451⟩, True.intro⟩
+  decide +kernel
+
+theorem step16459 : Forces 13 101 8 [1,4,0,0,0,3,0,0,6,0,7,2] [] Required := by
+  refine splitGap ?_ step36809 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step36810⟩, step36811⟩, step36812⟩, True.intro⟩, step36813⟩, step36814⟩, True.intro⟩, step36815⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7536 : Forces 13 101 7 [1,4,0,0,0,3,0,0,0,6,0,2] [] Required := by
+  refine splitGap ?_ step16460 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step16461⟩, step16462⟩, step16463⟩, True.intro⟩, step16464⟩, step16465⟩, step16466⟩, True.intro⟩, step16467⟩, True.intro⟩
+  decide +kernel
+
+theorem step36869 : Forces 13 101 9 [1,4,0,0,0,3,0,7,0,0,6,2] [] Required := by
+  refine splitGap ?_ step77873 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step77874⟩, step77875⟩, step77876⟩, True.intro⟩, step77877⟩, True.intro⟩, step77878⟩, step77879⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step36870 : Forces 13 101 9 [1,4,0,0,0,3,0,0,7,0,6,2] [] Required := by
+  refine splitGap ?_ step77880 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step77881⟩, step77882⟩, step77883⟩, True.intro⟩, step77884⟩, step77885⟩, True.intro⟩, step77886⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step2988 : Forces 13 101 6 [1,0,4,0,0,3,0,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step7579 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step7580⟩, True.intro⟩, step7581⟩, step7582⟩, True.intro⟩, step7583⟩, step7584⟩, step7585⟩, step7586⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7587 : Forces 13 101 7 [1,5,0,4,0,3,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step16575 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step16576⟩, True.intro⟩, step16577⟩, True.intro⟩, step16578⟩, step16579⟩, step16580⟩, step16581⟩, step16582⟩, True.intro⟩
+  decide +kernel
+
+theorem step2997 : Forces 13 101 6 [1,0,0,4,0,3,0,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step7620 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step7621⟩, step7622⟩, True.intro⟩, step7623⟩, True.intro⟩, step7624⟩, step7625⟩, step7626⟩, step7627⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step943 : Forces 13 101 5 [1,0,0,0,4,3,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step2998 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step2999⟩, step3000⟩, step3001⟩, True.intro⟩, True.intro⟩, step3002⟩, step3003⟩, step3004⟩, step3005⟩, step3006⟩, True.intro⟩
+  decide +kernel
+
+theorem step16628 : Forces 13 101 8 [1,5,0,0,0,3,4,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step37090 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step37091⟩, step37092⟩, step37093⟩, True.intro⟩, True.intro⟩, step37094⟩, step37095⟩, step37096⟩, step37097⟩, True.intro⟩
+  decide +kernel
+
+theorem step7670 : Forces 13 101 7 [1,5,0,0,0,3,0,4,0,0,0,2] [] Required := by
+  refine splitGap ?_ step16630 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step16631⟩, step16632⟩, step16633⟩, True.intro⟩, step16634⟩, True.intro⟩, step16635⟩, step16636⟩, step16637⟩, True.intro⟩
+  decide +kernel
+
+theorem step3023 : Forces 13 101 6 [1,0,0,0,0,3,0,4,0,5,0,2] [] Required := by
+  refine splitGap ?_ step7695 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step7696⟩, step7697⟩, step7698⟩, step7699⟩, True.intro⟩, step7700⟩, True.intro⟩, step7701⟩, True.intro⟩, step7702⟩, True.intro⟩
+  decide +kernel
+
+theorem step3024 : Forces 13 101 6 [1,0,0,0,0,3,0,4,0,0,5,2] [] Required := by
+  refine splitGap ?_ step7703 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step7704⟩, step7705⟩, step7706⟩, step7707⟩, True.intro⟩, step7708⟩, True.intro⟩, step7709⟩, step7710⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7711 : Forces 13 101 7 [1,5,0,0,0,3,0,0,4,0,0,2] [] Required := by
+  refine splitGap ?_ step16708 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step16709⟩, step16710⟩, step16711⟩, True.intro⟩, step16712⟩, step16713⟩, True.intro⟩, step16714⟩, step16715⟩, True.intro⟩
+  decide +kernel
+
+theorem step7752 : Forces 13 101 7 [1,5,0,0,0,3,0,0,0,4,0,2] [] Required := by
+  refine splitGap ?_ step16743 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step16744⟩, step16745⟩, step16746⟩, True.intro⟩, step16747⟩, step16748⟩, step16749⟩, True.intro⟩, step16750⟩, True.intro⟩
+  decide +kernel
+
+theorem step7801 : Forces 13 101 7 [1,0,5,0,0,3,0,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step16850 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step16851⟩, True.intro⟩, step16852⟩, step16853⟩, True.intro⟩, step16854⟩, step16855⟩, step16856⟩, step16857⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7802 : Forces 13 101 7 [1,0,0,5,0,3,0,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step16858 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step16859⟩, step16860⟩, True.intro⟩, step16861⟩, True.intro⟩, step16862⟩, step16863⟩, step16864⟩, step16865⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7803 : Forces 13 101 7 [1,0,0,0,5,3,0,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step16866 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step16867⟩, step16868⟩, step16869⟩, True.intro⟩, True.intro⟩, step16870⟩, step16871⟩, step16872⟩, step16873⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7804 : Forces 13 101 7 [1,0,0,0,0,3,5,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step16874 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step16875⟩, step16876⟩, step16877⟩, step16878⟩, True.intro⟩, True.intro⟩, step16879⟩, step16880⟩, step16881⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step37570 : Forces 13 101 9 [1,7,0,0,0,3,0,5,0,0,4,2] [] Required := by
+  refine splitGap ?_ step79078 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step79079⟩, step79080⟩, step79081⟩, True.intro⟩, step79082⟩, True.intro⟩, step79083⟩, step79084⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step37606 : Forces 13 101 9 [1,7,0,0,0,3,0,0,5,0,4,2] [] Required := by
+  refine splitGap ?_ step79168 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step79169⟩, step79170⟩, step79171⟩, True.intro⟩, step79172⟩, step79173⟩, True.intro⟩, step79174⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step16921 : Forces 13 101 8 [1,4,0,6,0,0,3,0,0,0,7,2] [] Required := by
+  refine splitGap ?_ step37719 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step37720⟩, True.intro⟩, step37721⟩, step37722⟩, True.intro⟩, step37723⟩, step37724⟩, step37725⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step16929 : Forces 13 101 8 [1,4,0,0,6,0,3,0,0,0,7,2] [] Required := by
+  refine splitGap ?_ step37768 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step37769⟩, step37770⟩, True.intro⟩, step37771⟩, True.intro⟩, step37772⟩, step37773⟩, step37774⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7812 : Forces 13 101 7 [1,4,0,0,0,6,3,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step16930 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step16931⟩, step16932⟩, step16933⟩, True.intro⟩, True.intro⟩, step16934⟩, step16935⟩, step16936⟩, step16937⟩, True.intro⟩
+  decide +kernel
+
+theorem step7813 : Forces 13 101 7 [1,4,0,0,0,0,3,6,0,0,0,2] [] Required := by
+  refine splitGap ?_ step16938 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step16939⟩, step16940⟩, step16941⟩, step16942⟩, True.intro⟩, True.intro⟩, step16943⟩, step16944⟩, step16945⟩, True.intro⟩
+  decide +kernel
+
+theorem step7814 : Forces 13 101 7 [1,4,0,0,0,0,3,0,6,0,0,2] [] Required := by
+  refine splitGap ?_ step16946 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step16947⟩, step16948⟩, step16949⟩, step16950⟩, True.intro⟩, step16951⟩, True.intro⟩, step16952⟩, step16953⟩, True.intro⟩
+  decide +kernel
+
+theorem step7815 : Forces 13 101 7 [1,4,0,0,0,0,3,0,0,6,0,2] [] Required := by
+  refine splitGap ?_ step16954 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step16955⟩, step16956⟩, step16957⟩, step16958⟩, True.intro⟩, step16959⟩, step16960⟩, True.intro⟩, step16961⟩, True.intro⟩
+  decide +kernel
+
+theorem step37916 : Forces 13 101 9 [1,4,0,7,0,0,3,0,0,0,6,2] [] Required := by
+  refine splitGap ?_ step79740 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step79741⟩, True.intro⟩, step79742⟩, step79743⟩, True.intro⟩, step79744⟩, step79745⟩, step79746⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step37917 : Forces 13 101 9 [1,4,0,0,7,0,3,0,0,0,6,2] [] Required := by
+  refine splitGap ?_ step79747 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step79748⟩, step79749⟩, True.intro⟩, step79750⟩, True.intro⟩, step79751⟩, step79752⟩, step79753⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step37920 : Forces 13 101 9 [1,4,0,0,0,0,3,0,7,0,6,2] [] Required := by
+  refine splitGap ?_ step79768 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step79769⟩, step79770⟩, step79771⟩, step79772⟩, True.intro⟩, step79773⟩, True.intro⟩, step79774⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step3061 : Forces 13 101 6 [1,0,4,0,0,0,3,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step7858 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step7859⟩, True.intro⟩, step7860⟩, step7861⟩, step7862⟩, True.intro⟩, step7863⟩, step7864⟩, step7865⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step17077 : Forces 13 101 8 [1,5,0,4,0,0,3,0,0,0,7,2] [] Required := by
+  refine splitGap ?_ step38093 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step38094⟩, True.intro⟩, step38095⟩, step38096⟩, True.intro⟩, step38097⟩, step38098⟩, step38099⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7907 : Forces 13 101 7 [1,5,0,0,4,0,3,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step17113 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step17114⟩, step17115⟩, True.intro⟩, step17116⟩, True.intro⟩, step17117⟩, step17118⟩, step17119⟩, step17120⟩, True.intro⟩
+  decide +kernel
+
+theorem step3079 : Forces 13 101 6 [1,0,0,0,4,0,3,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step7940 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step7941⟩, step7942⟩, step7943⟩, True.intro⟩, step7944⟩, True.intro⟩, step7945⟩, step7946⟩, step7947⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step17193 : Forces 13 101 8 [1,5,0,0,0,4,3,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step38302 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step38303⟩, step38304⟩, step38305⟩, True.intro⟩, True.intro⟩, step38306⟩, step38307⟩, step38308⟩, step38309⟩, True.intro⟩
+  decide +kernel
+
+theorem step17195 : Forces 13 101 8 [1,5,0,0,0,0,3,4,0,0,0,2] [] Required := by
+  refine splitGap ?_ step38311 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step38312⟩, step38313⟩, step38314⟩, step38315⟩, True.intro⟩, True.intro⟩, step38316⟩, step38317⟩, step38318⟩, True.intro⟩
+  decide +kernel
+
+theorem step7990 : Forces 13 101 7 [1,5,0,0,0,0,3,0,4,0,0,2] [] Required := by
+  refine splitGap ?_ step17197 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step17198⟩, step17199⟩, step17200⟩, step17201⟩, True.intro⟩, step17202⟩, True.intro⟩, step17203⟩, step17204⟩, True.intro⟩
+  decide +kernel
+
+theorem step3106 : Forces 13 101 6 [1,0,0,0,0,0,3,0,4,0,5,2] [] Required := by
+  refine splitGap ?_ step8023 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step8024⟩, step8025⟩, step8026⟩, step8027⟩, step8028⟩, True.intro⟩, step8029⟩, True.intro⟩, step8030⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8031 : Forces 13 101 7 [1,5,0,0,0,0,3,0,0,4,0,2] [] Required := by
+  refine splitGap ?_ step17261 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step17262⟩, step17263⟩, step17264⟩, step17265⟩, True.intro⟩, step17266⟩, step17267⟩, True.intro⟩, step17268⟩, True.intro⟩
+  decide +kernel
+
+theorem step8080 : Forces 13 101 7 [1,0,5,0,0,0,3,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step17346 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step17347⟩, True.intro⟩, step17348⟩, step17349⟩, step17350⟩, True.intro⟩, step17351⟩, step17352⟩, step17353⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step38580 : Forces 13 101 9 [1,7,0,5,0,0,3,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step80848 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step80849⟩, True.intro⟩, step80850⟩, step80851⟩, True.intro⟩, step80852⟩, step80853⟩, step80854⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8082 : Forces 13 101 7 [1,0,0,0,5,0,3,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step17362 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step17363⟩, step17364⟩, step17365⟩, True.intro⟩, step17366⟩, True.intro⟩, step17367⟩, step17368⟩, step17369⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8083 : Forces 13 101 7 [1,0,0,0,0,5,3,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step17370 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step17371⟩, step17372⟩, step17373⟩, step17374⟩, True.intro⟩, True.intro⟩, step17375⟩, step17376⟩, step17377⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8084 : Forces 13 101 7 [1,0,0,0,0,0,3,5,0,0,4,2] [] Required := by
+  refine splitGap ?_ step17378 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step17379⟩, step17380⟩, step17381⟩, step17382⟩, step17383⟩, True.intro⟩, True.intro⟩, step17384⟩, step17385⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8085 : Forces 13 101 7 [1,0,0,0,0,0,3,0,5,0,4,2] [] Required := by
+  refine splitGap ?_ step17386 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step17387⟩, step17388⟩, step17389⟩, step17390⟩, step17391⟩, True.intro⟩, step17392⟩, True.intro⟩, step17393⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8089 : Forces 13 101 7 [1,4,0,6,0,0,0,3,0,0,0,2] [] Required := by
+  refine splitGap ?_ step17410 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step17411⟩, True.intro⟩, step17412⟩, step17413⟩, step17414⟩, True.intro⟩, step17415⟩, step17416⟩, step17417⟩, True.intro⟩
+  decide +kernel
+
+theorem step17425 : Forces 13 101 8 [1,4,0,0,6,0,0,3,0,0,7,2] [] Required := by
+  refine splitGap ?_ step38806 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step38807⟩, step38808⟩, True.intro⟩, step38809⟩, step38810⟩, True.intro⟩, step38811⟩, step38812⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step17433 : Forces 13 101 8 [1,4,0,0,0,6,0,3,0,0,7,2] [] Required := by
+  refine splitGap ?_ step38855 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step38856⟩, step38857⟩, step38858⟩, True.intro⟩, step38859⟩, True.intro⟩, step38860⟩, step38861⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8092 : Forces 13 101 7 [1,4,0,0,0,0,6,3,0,0,0,2] [] Required := by
+  refine splitGap ?_ step17434 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step17435⟩, step17436⟩, step17437⟩, step17438⟩, True.intro⟩, True.intro⟩, step17439⟩, step17440⟩, step17441⟩, True.intro⟩
+  decide +kernel
+
+theorem step8094 : Forces 13 101 7 [1,4,0,0,0,0,0,3,0,6,0,2] [] Required := by
+  refine splitGap ?_ step17450 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step17451⟩, step17452⟩, step17453⟩, step17454⟩, step17455⟩, True.intro⟩, step17456⟩, True.intro⟩, step17457⟩, True.intro⟩
+  decide +kernel
+
+theorem step38947 : Forces 13 101 9 [1,4,0,7,0,0,0,3,0,0,6,2] [] Required := by
+  refine splitGap ?_ step81562 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step81563⟩, True.intro⟩, step81564⟩, step81565⟩, step81566⟩, True.intro⟩, step81567⟩, step81568⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step38948 : Forces 13 101 9 [1,4,0,0,7,0,0,3,0,0,6,2] [] Required := by
+  refine splitGap ?_ step81569 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step81570⟩, step81571⟩, True.intro⟩, step81572⟩, step81573⟩, True.intro⟩, step81574⟩, step81575⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step38949 : Forces 13 101 9 [1,4,0,0,0,7,0,3,0,0,6,2] [] Required := by
+  refine splitGap ?_ step81576 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step81577⟩, step81578⟩, step81579⟩, True.intro⟩, step81580⟩, True.intro⟩, step81581⟩, step81582⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step961 : Forces 13 101 5 [1,0,4,0,0,0,0,3,0,0,0,2] [] Required := by
+  refine splitGap ?_ step3126 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step3127⟩, True.intro⟩, step3128⟩, step3129⟩, step3130⟩, step3131⟩, True.intro⟩, step3132⟩, step3133⟩, step3134⟩, True.intro⟩
+  decide +kernel
+
+theorem step8137 : Forces 13 101 7 [1,5,0,4,0,0,0,3,0,0,0,2] [] Required := by
+  refine splitGap ?_ step17572 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step17573⟩, True.intro⟩, step17574⟩, step17575⟩, step17576⟩, True.intro⟩, step17577⟩, step17578⟩, step17579⟩, True.intro⟩
+  decide +kernel
+
+theorem step8170 : Forces 13 101 7 [1,5,0,0,4,0,0,3,0,0,0,2] [] Required := by
+  refine splitGap ?_ step17621 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step17622⟩, step17623⟩, True.intro⟩, step17624⟩, step17625⟩, True.intro⟩, step17626⟩, step17627⟩, step17628⟩, True.intro⟩
+  decide +kernel
+
+theorem step3151 : Forces 13 101 6 [1,0,0,0,4,0,0,3,0,5,0,2] [] Required := by
+  refine splitGap ?_ step8195 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step8196⟩, step8197⟩, step8198⟩, True.intro⟩, step8199⟩, step8200⟩, True.intro⟩, step8201⟩, True.intro⟩, step8202⟩, True.intro⟩
+  decide +kernel
+
+theorem step3152 : Forces 13 101 6 [1,0,0,0,4,0,0,3,0,0,5,2] [] Required := by
+  refine splitGap ?_ step8203 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step8204⟩, step8205⟩, step8206⟩, True.intro⟩, step8207⟩, step8208⟩, True.intro⟩, step8209⟩, step8210⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8211 : Forces 13 101 7 [1,5,0,0,0,4,0,3,0,0,0,2] [] Required := by
+  refine splitGap ?_ step17714 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step17715⟩, step17716⟩, step17717⟩, True.intro⟩, step17718⟩, True.intro⟩, step17719⟩, step17720⟩, step17721⟩, True.intro⟩
+  decide +kernel
+
+theorem step3160 : Forces 13 101 6 [1,0,0,0,0,4,0,3,0,5,0,2] [] Required := by
+  refine splitGap ?_ step8236 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step8237⟩, step8238⟩, step8239⟩, step8240⟩, True.intro⟩, step8241⟩, True.intro⟩, step8242⟩, True.intro⟩, step8243⟩, True.intro⟩
+  decide +kernel
+
+theorem step3161 : Forces 13 101 6 [1,0,0,0,0,4,0,3,0,0,5,2] [] Required := by
+  refine splitGap ?_ step8244 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step8245⟩, step8246⟩, step8247⟩, step8248⟩, True.intro⟩, step8249⟩, True.intro⟩, step8250⟩, step8251⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step17814 : Forces 13 101 8 [1,5,0,0,0,0,4,3,0,0,0,2] [] Required := by
+  refine splitGap ?_ step39548 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step39549⟩, step39550⟩, step39551⟩, step39552⟩, True.intro⟩, True.intro⟩, step39553⟩, step39554⟩, step39555⟩, True.intro⟩
+  decide +kernel
+
+theorem step8269 : Forces 13 101 7 [1,5,0,0,0,0,0,3,0,4,0,2] [] Required := by
+  refine splitGap ?_ step17816 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step17817⟩, step17818⟩, step17819⟩, step17820⟩, step17821⟩, True.intro⟩, step17822⟩, True.intro⟩, step17823⟩, True.intro⟩
+  decide +kernel
+
+theorem step8310 : Forces 13 101 7 [1,0,5,0,0,0,0,3,0,0,4,2] [] Required := by
+  refine splitGap ?_ step17948 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step17949⟩, True.intro⟩, step17950⟩, step17951⟩, step17952⟩, step17953⟩, True.intro⟩, step17954⟩, step17955⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step39776 : Forces 13 101 9 [1,7,0,5,0,0,0,3,0,0,4,2] [] Required := by
+  refine splitGap ?_ step82884 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step82885⟩, True.intro⟩, step82886⟩, step82887⟩, step82888⟩, True.intro⟩, step82889⟩, step82890⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8312 : Forces 13 101 7 [1,0,0,0,5,0,0,3,0,0,4,2] [] Required := by
+  refine splitGap ?_ step17964 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step17965⟩, step17966⟩, step17967⟩, True.intro⟩, step17968⟩, step17969⟩, True.intro⟩, step17970⟩, step17971⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8313 : Forces 13 101 7 [1,0,0,0,0,5,0,3,0,0,4,2] [] Required := by
+  refine splitGap ?_ step17972 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step17973⟩, step17974⟩, step17975⟩, step17976⟩, True.intro⟩, step17977⟩, True.intro⟩, step17978⟩, step17979⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8314 : Forces 13 101 7 [1,0,0,0,0,0,5,3,0,0,4,2] [] Required := by
+  refine splitGap ?_ step17980 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step17981⟩, step17982⟩, step17983⟩, step17984⟩, step17985⟩, True.intro⟩, True.intro⟩, step17986⟩, step17987⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8317 : Forces 13 101 7 [1,4,0,6,0,0,0,0,3,0,0,2] [] Required := by
+  refine splitGap ?_ step17996 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step17997⟩, True.intro⟩, step17998⟩, step17999⟩, step18000⟩, step18001⟩, True.intro⟩, step18002⟩, step18003⟩, True.intro⟩
+  decide +kernel
+
+theorem step8318 : Forces 13 101 7 [1,4,0,0,6,0,0,0,3,0,0,2] [] Required := by
+  refine splitGap ?_ step18004 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18005⟩, step18006⟩, True.intro⟩, step18007⟩, step18008⟩, step18009⟩, True.intro⟩, step18010⟩, step18011⟩, True.intro⟩
+  decide +kernel
+
+theorem step18019 : Forces 13 101 8 [1,4,0,0,0,6,0,0,3,0,7,2] [] Required := by
+  refine splitGap ?_ step40013 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step40014⟩, step40015⟩, step40016⟩, True.intro⟩, step40017⟩, step40018⟩, True.intro⟩, step40019⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8320 : Forces 13 101 7 [1,4,0,0,0,0,6,0,3,0,0,2] [] Required := by
+  refine splitGap ?_ step18020 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18021⟩, step18022⟩, step18023⟩, step18024⟩, True.intro⟩, step18025⟩, True.intro⟩, step18026⟩, step18027⟩, True.intro⟩
+  decide +kernel
+
+theorem step40092 : Forces 13 101 9 [1,4,0,0,7,0,0,0,3,0,6,2] [] Required := by
+  refine splitGap ?_ step83489 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step83490⟩, step83491⟩, True.intro⟩, step83492⟩, step83493⟩, step83494⟩, True.intro⟩, step83495⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step40093 : Forces 13 101 9 [1,4,0,0,0,7,0,0,3,0,6,2] [] Required := by
+  refine splitGap ?_ step83496 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step83497⟩, step83498⟩, step83499⟩, True.intro⟩, step83500⟩, step83501⟩, True.intro⟩, step83502⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step3198 : Forces 13 101 6 [1,0,4,0,0,0,0,0,3,0,5,2] [] Required := by
+  refine splitGap ?_ step8349 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step8350⟩, True.intro⟩, step8351⟩, step8352⟩, step8353⟩, step8354⟩, step8355⟩, True.intro⟩, step8356⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8357 : Forces 13 101 7 [1,5,0,4,0,0,0,0,3,0,0,2] [] Required := by
+  refine splitGap ?_ step18128 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18129⟩, True.intro⟩, step18130⟩, step18131⟩, step18132⟩, step18133⟩, True.intro⟩, step18134⟩, step18135⟩, True.intro⟩
+  decide +kernel
+
+theorem step8366 : Forces 13 101 7 [1,5,0,0,4,0,0,0,3,0,0,2] [] Required := by
+  refine splitGap ?_ step18138 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18139⟩, step18140⟩, True.intro⟩, step18141⟩, step18142⟩, step18143⟩, True.intro⟩, step18144⟩, step18145⟩, True.intro⟩
+  decide +kernel
+
+theorem step8399 : Forces 13 101 7 [1,5,0,0,0,4,0,0,3,0,0,2] [] Required := by
+  refine splitGap ?_ step18201 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18202⟩, step18203⟩, step18204⟩, True.intro⟩, step18205⟩, step18206⟩, True.intro⟩, step18207⟩, step18208⟩, True.intro⟩
+  decide +kernel
+
+theorem step3225 : Forces 13 101 6 [1,0,0,0,0,4,0,0,3,0,5,2] [] Required := by
+  refine splitGap ?_ step8432 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step8433⟩, step8434⟩, step8435⟩, step8436⟩, True.intro⟩, step8437⟩, step8438⟩, True.intro⟩, step8439⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8440 : Forces 13 101 7 [1,5,0,0,0,0,4,0,3,0,0,2] [] Required := by
+  refine splitGap ?_ step18258 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18259⟩, step18260⟩, step18261⟩, step18262⟩, True.intro⟩, step18263⟩, True.intro⟩, step18264⟩, step18265⟩, True.intro⟩
+  decide +kernel
+
+theorem step3234 : Forces 13 101 6 [1,0,0,0,0,0,4,0,3,0,5,2] [] Required := by
+  refine splitGap ?_ step8473 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step8474⟩, step8475⟩, step8476⟩, step8477⟩, step8478⟩, True.intro⟩, step8479⟩, True.intro⟩, step8480⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8481 : Forces 13 101 7 [1,0,5,0,0,0,0,0,3,0,4,2] [] Required := by
+  refine splitGap ?_ step18322 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step18323⟩, True.intro⟩, step18324⟩, step18325⟩, step18326⟩, step18327⟩, step18328⟩, True.intro⟩, step18329⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8482 : Forces 13 101 7 [1,0,0,5,0,0,0,0,3,0,4,2] [] Required := by
+  refine splitGap ?_ step18330 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step18331⟩, step18332⟩, True.intro⟩, step18333⟩, step18334⟩, step18335⟩, step18336⟩, True.intro⟩, step18337⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8483 : Forces 13 101 7 [1,0,0,0,5,0,0,0,3,0,4,2] [] Required := by
+  refine splitGap ?_ step18338 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step18339⟩, step18340⟩, step18341⟩, True.intro⟩, step18342⟩, step18343⟩, step18344⟩, True.intro⟩, step18345⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step40619 : Forces 13 101 9 [1,7,0,0,0,5,0,0,3,0,4,2] [] Required := by
+  refine splitGap ?_ step84280 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step84281⟩, step84282⟩, step84283⟩, True.intro⟩, step84284⟩, step84285⟩, True.intro⟩, step84286⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8485 : Forces 13 101 7 [1,0,0,0,0,0,5,0,3,0,4,2] [] Required := by
+  refine splitGap ?_ step18354 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step18355⟩, step18356⟩, step18357⟩, step18358⟩, step18359⟩, True.intro⟩, step18360⟩, True.intro⟩, step18361⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8487 : Forces 13 101 7 [1,4,6,0,0,0,0,0,0,3,0,2] [] Required := by
+  refine splitGap ?_ step18362 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, True.intro⟩, step18363⟩, step18364⟩, step18365⟩, step18366⟩, step18367⟩, step18368⟩, True.intro⟩, step18369⟩, True.intro⟩
+  decide +kernel
+
+theorem step8488 : Forces 13 101 7 [1,4,0,6,0,0,0,0,0,3,0,2] [] Required := by
+  refine splitGap ?_ step18370 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18371⟩, True.intro⟩, step18372⟩, step18373⟩, step18374⟩, step18375⟩, step18376⟩, True.intro⟩, step18377⟩, True.intro⟩
+  decide +kernel
+
+theorem step8489 : Forces 13 101 7 [1,4,0,0,6,0,0,0,0,3,0,2] [] Required := by
+  refine splitGap ?_ step18378 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18379⟩, step18380⟩, True.intro⟩, step18381⟩, step18382⟩, step18383⟩, step18384⟩, True.intro⟩, step18385⟩, True.intro⟩
+  decide +kernel
+
+theorem step8490 : Forces 13 101 7 [1,4,0,0,0,6,0,0,0,3,0,2] [] Required := by
+  refine splitGap ?_ step18386 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18387⟩, step18388⟩, step18389⟩, True.intro⟩, step18390⟩, step18391⟩, step18392⟩, True.intro⟩, step18393⟩, True.intro⟩
+  decide +kernel
+
+theorem step8491 : Forces 13 101 7 [1,4,0,0,0,0,6,0,0,3,0,2] [] Required := by
+  refine splitGap ?_ step18394 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18395⟩, step18396⟩, step18397⟩, step18398⟩, True.intro⟩, step18399⟩, step18400⟩, True.intro⟩, step18401⟩, True.intro⟩
+  decide +kernel
+
+theorem step8492 : Forces 13 101 7 [1,4,0,0,0,0,0,6,0,3,0,2] [] Required := by
+  refine splitGap ?_ step18402 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18403⟩, step18404⟩, step18405⟩, step18406⟩, step18407⟩, True.intro⟩, step18408⟩, True.intro⟩, step18409⟩, True.intro⟩
+  decide +kernel
+
+theorem step981 : Forces 13 101 5 [1,0,4,0,0,0,0,0,0,3,0,2] [] Required := by
+  refine splitGap ?_ step3245 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step3246⟩, True.intro⟩, step3247⟩, step3248⟩, step3249⟩, step3250⟩, step3251⟩, step3252⟩, True.intro⟩, step3253⟩, True.intro⟩
+  decide +kernel
+
+theorem step8536 : Forces 13 101 7 [1,5,0,4,0,0,0,0,0,3,0,2] [] Required := by
+  refine splitGap ?_ step18513 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18514⟩, True.intro⟩, step18515⟩, step18516⟩, step18517⟩, step18518⟩, step18519⟩, True.intro⟩, step18520⟩, True.intro⟩
+  decide +kernel
+
+theorem step8569 : Forces 13 101 7 [1,5,0,0,4,0,0,0,0,3,0,2] [] Required := by
+  refine splitGap ?_ step18581 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18582⟩, step18583⟩, True.intro⟩, step18584⟩, step18585⟩, step18586⟩, step18587⟩, True.intro⟩, step18588⟩, True.intro⟩
+  decide +kernel
+
+theorem step3269 : Forces 13 101 6 [1,0,0,0,4,0,0,5,0,3,0,2] [] Required := by
+  refine splitGap ?_ step8594 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step8595⟩, step8596⟩, step8597⟩, True.intro⟩, step8598⟩, step8599⟩, True.intro⟩, step8600⟩, True.intro⟩, step8601⟩, True.intro⟩
+  decide +kernel
+
+theorem step8610 : Forces 13 101 7 [1,5,0,0,0,4,0,0,0,3,0,2] [] Required := by
+  refine splitGap ?_ step18685 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18686⟩, step18687⟩, step18688⟩, True.intro⟩, step18689⟩, step18690⟩, step18691⟩, True.intro⟩, step18692⟩, True.intro⟩
+  decide +kernel
+
+theorem step3278 : Forces 13 101 6 [1,0,0,0,0,4,0,5,0,3,0,2] [] Required := by
+  refine splitGap ?_ step8643 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step8644⟩, step8645⟩, step8646⟩, step8647⟩, True.intro⟩, step8648⟩, True.intro⟩, step8649⟩, True.intro⟩, step8650⟩, True.intro⟩
+  decide +kernel
+
+theorem step8659 : Forces 13 101 7 [1,5,0,0,0,0,4,0,0,3,0,2] [] Required := by
+  refine splitGap ?_ step18785 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18786⟩, step18787⟩, step18788⟩, step18789⟩, True.intro⟩, step18790⟩, step18791⟩, True.intro⟩, step18792⟩, True.intro⟩
+  decide +kernel
+
+theorem step8708 : Forces 13 101 7 [1,5,0,0,0,0,0,4,0,3,0,2] [] Required := by
+  refine splitGap ?_ step18877 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18878⟩, step18879⟩, step18880⟩, step18881⟩, step18882⟩, True.intro⟩, step18883⟩, True.intro⟩, step18884⟩, True.intro⟩
+  decide +kernel
+
+theorem step3295 : Forces 13 101 6 [1,0,0,0,0,5,0,4,0,3,0,2] [] Required := by
+  refine splitGap ?_ step8733 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step8734⟩, step8735⟩, step8736⟩, step8737⟩, True.intro⟩, step8738⟩, True.intro⟩, step8739⟩, True.intro⟩, step8740⟩, True.intro⟩
+  decide +kernel
+
+theorem step8753 : Forces 13 101 7 [1,0,4,0,6,0,0,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19025 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19026⟩, True.intro⟩, step19027⟩, True.intro⟩, step19028⟩, step19029⟩, step19030⟩, step19031⟩, step19032⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8754 : Forces 13 101 7 [1,0,4,0,0,6,0,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19033 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19034⟩, True.intro⟩, step19035⟩, step19036⟩, True.intro⟩, step19037⟩, step19038⟩, step19039⟩, step19040⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8755 : Forces 13 101 7 [1,0,4,0,0,0,6,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19041 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19042⟩, True.intro⟩, step19043⟩, step19044⟩, step19045⟩, True.intro⟩, step19046⟩, step19047⟩, step19048⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8756 : Forces 13 101 7 [1,0,4,0,0,0,0,6,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19049 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19050⟩, True.intro⟩, step19051⟩, step19052⟩, step19053⟩, step19054⟩, True.intro⟩, step19055⟩, step19056⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8757 : Forces 13 101 7 [1,0,4,0,0,0,0,0,6,0,3,2] [] Required := by
+  refine splitGap ?_ step19057 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19058⟩, True.intro⟩, step19059⟩, step19060⟩, step19061⟩, step19062⟩, step19063⟩, True.intro⟩, step19064⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8758 : Forces 13 101 7 [1,0,4,0,0,0,0,0,0,6,3,2] [] Required := by
+  refine splitGap ?_ step19065 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19066⟩, True.intro⟩, step19067⟩, step19068⟩, step19069⟩, step19070⟩, step19071⟩, step19072⟩, True.intro⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42068 : Forces 13 101 9 [1,6,0,4,0,8,0,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step86972 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step86973⟩, True.intro⟩, step86974⟩, True.intro⟩, step86975⟩, step86976⟩, step86977⟩, step86978⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42069 : Forces 13 101 9 [1,6,0,4,0,0,8,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step86979 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step86980⟩, True.intro⟩, step86981⟩, step86982⟩, True.intro⟩, step86983⟩, step86984⟩, step86985⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42070 : Forces 13 101 9 [1,6,0,4,0,0,0,8,0,0,3,2] [] Required := by
+  refine splitGap ?_ step86986 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step86987⟩, True.intro⟩, step86988⟩, step86989⟩, step86990⟩, True.intro⟩, step86991⟩, step86992⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8762 : Forces 13 101 7 [1,0,0,4,6,0,0,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19082 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19083⟩, step19084⟩, True.intro⟩, True.intro⟩, step19085⟩, step19086⟩, step19087⟩, step19088⟩, step19089⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42116 : Forces 13 101 9 [1,7,0,4,0,6,0,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step87065 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step87066⟩, True.intro⟩, step87067⟩, True.intro⟩, step87068⟩, step87069⟩, step87070⟩, step87071⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8764 : Forces 13 101 7 [1,0,0,4,0,0,6,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19098 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19099⟩, step19100⟩, True.intro⟩, step19101⟩, step19102⟩, True.intro⟩, step19103⟩, step19104⟩, step19105⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8765 : Forces 13 101 7 [1,0,0,4,0,0,0,6,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19106 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19107⟩, step19108⟩, True.intro⟩, step19109⟩, step19110⟩, step19111⟩, True.intro⟩, step19112⟩, step19113⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8766 : Forces 13 101 7 [1,0,0,4,0,0,0,0,6,0,3,2] [] Required := by
+  refine splitGap ?_ step19114 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19115⟩, step19116⟩, True.intro⟩, step19117⟩, step19118⟩, step19119⟩, step19120⟩, True.intro⟩, step19121⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42298 : Forces 13 101 9 [1,6,0,0,4,8,0,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step87494 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step87495⟩, step87496⟩, True.intro⟩, True.intro⟩, step87497⟩, step87498⟩, step87499⟩, step87500⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42299 : Forces 13 101 9 [1,6,0,0,4,0,8,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step87501 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step87502⟩, step87503⟩, True.intro⟩, step87504⟩, True.intro⟩, step87505⟩, step87506⟩, step87507⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42300 : Forces 13 101 9 [1,6,0,0,4,0,0,8,0,0,3,2] [] Required := by
+  refine splitGap ?_ step87508 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step87509⟩, step87510⟩, True.intro⟩, step87511⟩, step87512⟩, True.intro⟩, step87513⟩, step87514⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42301 : Forces 13 101 9 [1,6,0,0,4,0,0,0,8,0,3,2] [] Required := by
+  refine splitGap ?_ step87515 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step87516⟩, step87517⟩, True.intro⟩, step87518⟩, step87519⟩, step87520⟩, True.intro⟩, step87521⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8770 : Forces 13 101 7 [1,0,6,0,4,0,0,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19131 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19132⟩, True.intro⟩, step19133⟩, True.intro⟩, step19134⟩, step19135⟩, step19136⟩, step19137⟩, step19138⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8771 : Forces 13 101 7 [1,0,0,6,4,0,0,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19139 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19140⟩, step19141⟩, True.intro⟩, True.intro⟩, step19142⟩, step19143⟩, step19144⟩, step19145⟩, step19146⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8772 : Forces 13 101 7 [1,0,0,0,4,6,0,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19147 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19148⟩, step19149⟩, step19150⟩, True.intro⟩, True.intro⟩, step19151⟩, step19152⟩, step19153⟩, step19154⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8773 : Forces 13 101 7 [1,0,0,0,4,0,6,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19155 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19156⟩, step19157⟩, step19158⟩, True.intro⟩, step19159⟩, True.intro⟩, step19160⟩, step19161⟩, step19162⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8774 : Forces 13 101 7 [1,0,0,0,4,0,0,6,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19163 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19164⟩, step19165⟩, step19166⟩, True.intro⟩, step19167⟩, step19168⟩, True.intro⟩, step19169⟩, step19170⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8775 : Forces 13 101 7 [1,0,0,0,4,0,0,0,6,0,3,2] [] Required := by
+  refine splitGap ?_ step19171 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19172⟩, step19173⟩, step19174⟩, True.intro⟩, step19175⟩, step19176⟩, step19177⟩, True.intro⟩, step19178⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42537 : Forces 13 101 9 [1,6,0,0,0,4,8,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step88040 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step88041⟩, step88042⟩, step88043⟩, True.intro⟩, True.intro⟩, step88044⟩, step88045⟩, step88046⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42538 : Forces 13 101 9 [1,6,0,0,0,4,0,8,0,0,3,2] [] Required := by
+  refine splitGap ?_ step88047 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step88048⟩, step88049⟩, step88050⟩, True.intro⟩, step88051⟩, True.intro⟩, step88052⟩, step88053⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42539 : Forces 13 101 9 [1,6,0,0,0,4,0,0,8,0,3,2] [] Required := by
+  refine splitGap ?_ step88054 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step88055⟩, step88056⟩, step88057⟩, True.intro⟩, step88058⟩, step88059⟩, True.intro⟩, step88060⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8779 : Forces 13 101 7 [1,0,6,0,0,4,0,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19188 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19189⟩, True.intro⟩, step19190⟩, step19191⟩, True.intro⟩, step19192⟩, step19193⟩, step19194⟩, step19195⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42584 : Forces 13 101 9 [1,7,0,6,0,4,0,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step88205 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step88206⟩, True.intro⟩, step88207⟩, True.intro⟩, step88208⟩, step88209⟩, step88210⟩, step88211⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8781 : Forces 13 101 7 [1,0,0,0,6,4,0,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19204 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19205⟩, step19206⟩, step19207⟩, True.intro⟩, True.intro⟩, step19208⟩, step19209⟩, step19210⟩, step19211⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42649 : Forces 13 101 9 [1,7,0,0,0,4,6,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step88388 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step88389⟩, step88390⟩, step88391⟩, True.intro⟩, True.intro⟩, step88392⟩, step88393⟩, step88394⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42685 : Forces 13 101 9 [1,7,0,0,0,4,0,6,0,0,3,2] [] Required := by
+  refine splitGap ?_ step88471 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step88472⟩, step88473⟩, step88474⟩, True.intro⟩, step88475⟩, True.intro⟩, step88476⟩, step88477⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42728 : Forces 13 101 9 [1,7,0,0,0,4,0,0,6,0,3,2] [] Required := by
+  refine splitGap ?_ step88592 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step88593⟩, step88594⟩, step88595⟩, True.intro⟩, step88596⟩, step88597⟩, True.intro⟩, step88598⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42787 : Forces 13 101 9 [1,6,0,8,0,0,4,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step88723 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step88724⟩, True.intro⟩, step88725⟩, step88726⟩, True.intro⟩, step88727⟩, step88728⟩, step88729⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42788 : Forces 13 101 9 [1,6,0,0,8,0,4,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step88730 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step88731⟩, step88732⟩, True.intro⟩, step88733⟩, True.intro⟩, step88734⟩, step88735⟩, step88736⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step42789 : Forces 13 101 9 [1,6,0,0,0,8,4,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step88737 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step88738⟩, step88739⟩, step88740⟩, True.intro⟩, True.intro⟩, step88741⟩, step88742⟩, step88743⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8788 : Forces 13 101 7 [1,0,6,0,0,0,4,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19245 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19246⟩, True.intro⟩, step19247⟩, step19248⟩, step19249⟩, True.intro⟩, step19250⟩, step19251⟩, step19252⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8789 : Forces 13 101 7 [1,0,0,6,0,0,4,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19253 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19254⟩, step19255⟩, True.intro⟩, step19256⟩, step19257⟩, True.intro⟩, step19258⟩, step19259⟩, step19260⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8790 : Forces 13 101 7 [1,0,0,0,6,0,4,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19261 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19262⟩, step19263⟩, step19264⟩, True.intro⟩, step19265⟩, True.intro⟩, step19266⟩, step19267⟩, step19268⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8791 : Forces 13 101 7 [1,0,0,0,0,6,4,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19269 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19270⟩, step19271⟩, step19272⟩, step19273⟩, True.intro⟩, True.intro⟩, step19274⟩, step19275⟩, step19276⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8792 : Forces 13 101 7 [1,0,0,0,0,0,4,6,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19277 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19278⟩, step19279⟩, step19280⟩, step19281⟩, step19282⟩, True.intro⟩, True.intro⟩, step19283⟩, step19284⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8793 : Forces 13 101 7 [1,0,0,0,0,0,4,0,6,0,3,2] [] Required := by
+  refine splitGap ?_ step19285 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19286⟩, step19287⟩, step19288⟩, step19289⟩, step19290⟩, True.intro⟩, step19291⟩, True.intro⟩, step19292⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step43039 : Forces 13 101 9 [1,6,0,8,0,0,0,4,0,0,3,2] [] Required := by
+  refine splitGap ?_ step89392 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step89393⟩, True.intro⟩, step89394⟩, step89395⟩, step89396⟩, True.intro⟩, step89397⟩, step89398⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step43040 : Forces 13 101 9 [1,6,0,0,8,0,0,4,0,0,3,2] [] Required := by
+  refine splitGap ?_ step89399 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step89400⟩, step89401⟩, True.intro⟩, step89402⟩, step89403⟩, True.intro⟩, step89404⟩, step89405⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step43041 : Forces 13 101 9 [1,6,0,0,0,8,0,4,0,0,3,2] [] Required := by
+  refine splitGap ?_ step89406 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step89407⟩, step89408⟩, step89409⟩, True.intro⟩, step89410⟩, True.intro⟩, step89411⟩, step89412⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step43043 : Forces 13 101 9 [1,6,0,0,0,0,0,4,8,0,3,2] [] Required := by
+  refine splitGap ?_ step89420 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step89421⟩, step89422⟩, step89423⟩, step89424⟩, step89425⟩, True.intro⟩, True.intro⟩, step89426⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8797 : Forces 13 101 7 [1,0,6,0,0,0,0,4,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19302 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19303⟩, True.intro⟩, step19304⟩, step19305⟩, step19306⟩, step19307⟩, True.intro⟩, step19308⟩, step19309⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step43088 : Forces 13 101 9 [1,7,0,6,0,0,0,4,0,0,3,2] [] Required := by
+  refine splitGap ?_ step89571 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step89572⟩, True.intro⟩, step89573⟩, step89574⟩, step89575⟩, True.intro⟩, step89576⟩, step89577⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step43131 : Forces 13 101 9 [1,7,0,0,6,0,0,4,0,0,3,2] [] Required := by
+  refine splitGap ?_ step89673 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step89674⟩, step89675⟩, True.intro⟩, step89676⟩, step89677⟩, True.intro⟩, step89678⟩, step89679⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step43174 : Forces 13 101 9 [1,7,0,0,0,6,0,4,0,0,3,2] [] Required := by
+  refine splitGap ?_ step89752 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step89753⟩, step89754⟩, step89755⟩, True.intro⟩, step89756⟩, True.intro⟩, step89757⟩, step89758⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8801 : Forces 13 101 7 [1,0,0,0,0,0,6,4,0,0,3,2] [] Required := by
+  refine splitGap ?_ step19334 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19335⟩, step19336⟩, step19337⟩, step19338⟩, step19339⟩, True.intro⟩, True.intro⟩, step19340⟩, step19341⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step43302 : Forces 13 101 9 [1,6,0,0,0,0,0,8,4,0,3,2] [] Required := by
+  refine splitGap ?_ step89989 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step89990⟩, step89991⟩, step89992⟩, step89993⟩, step89994⟩, True.intro⟩, True.intro⟩, step89995⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8806 : Forces 13 101 7 [1,0,6,0,0,0,0,0,4,0,3,2] [] Required := by
+  refine splitGap ?_ step19359 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19360⟩, True.intro⟩, step19361⟩, step19362⟩, step19363⟩, step19364⟩, step19365⟩, True.intro⟩, step19366⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8807 : Forces 13 101 7 [1,0,0,6,0,0,0,0,4,0,3,2] [] Required := by
+  refine splitGap ?_ step19367 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19368⟩, step19369⟩, True.intro⟩, step19370⟩, step19371⟩, step19372⟩, step19373⟩, True.intro⟩, step19374⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8808 : Forces 13 101 7 [1,0,0,0,6,0,0,0,4,0,3,2] [] Required := by
+  refine splitGap ?_ step19375 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19376⟩, step19377⟩, step19378⟩, True.intro⟩, step19379⟩, step19380⟩, step19381⟩, True.intro⟩, step19382⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8809 : Forces 13 101 7 [1,0,0,0,0,6,0,0,4,0,3,2] [] Required := by
+  refine splitGap ?_ step19383 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19384⟩, step19385⟩, step19386⟩, step19387⟩, True.intro⟩, step19388⟩, step19389⟩, True.intro⟩, step19390⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8810 : Forces 13 101 7 [1,0,0,0,0,0,6,0,4,0,3,2] [] Required := by
+  refine splitGap ?_ step19391 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step19392⟩, step19393⟩, step19394⟩, step19395⟩, step19396⟩, True.intro⟩, step19397⟩, True.intro⟩, step19398⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step3345 : Forces 13 101 6 [2,1,0,0,0,4,0,0,0,0,0,5] [] Required := by
+  refine splitGap ?_ step8849 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step8850⟩, step8851⟩, step8852⟩, True.intro⟩, step8853⟩, step8854⟩, step8855⟩, step8856⟩, step8857⟩, True.intro⟩
+  decide +kernel
+
+theorem step3355 : Forces 13 101 6 [2,1,0,0,0,0,4,0,0,0,0,5] [] Required := by
+  refine splitGap ?_ step8867 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step8868⟩, step8869⟩, step8870⟩, step8871⟩, True.intro⟩, step8872⟩, step8873⟩, step8874⟩, step8875⟩, True.intro⟩
+  decide +kernel
+
+theorem step8893 : Forces 13 101 7 [2,1,0,0,0,0,0,4,0,0,6,5] [] Required := by
+  refine splitGap ?_ step19536 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step19537⟩, step19538⟩, step19539⟩, step19540⟩, step19541⟩, True.intro⟩, step19542⟩, step19543⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step3375 : Forces 13 101 6 [2,1,0,0,0,0,0,0,4,0,0,5] [] Required := by
+  refine splitGap ?_ step8894 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step8895⟩, step8896⟩, step8897⟩, step8898⟩, step8899⟩, step8900⟩, True.intro⟩, step8901⟩, step8902⟩, True.intro⟩
+  decide +kernel
+
+theorem step3385 : Forces 13 101 6 [2,1,0,0,0,0,0,0,0,4,0,5] [] Required := by
+  refine splitGap ?_ step8903 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step8904⟩, step8905⟩, step8906⟩, step8907⟩, step8908⟩, step8909⟩, step8910⟩, True.intro⟩, step8911⟩, True.intro⟩
+  decide +kernel
+
+theorem step8968 : Forces 13 101 7 [2,1,0,6,0,0,0,0,0,0,4,5] [] Required := by
+  refine splitGap ?_ step19648 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step19649⟩, True.intro⟩, step19650⟩, step19651⟩, step19652⟩, step19653⟩, step19654⟩, step19655⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8969 : Forces 13 101 7 [2,1,0,0,6,0,0,0,0,0,4,5] [] Required := by
+  refine splitGap ?_ step19656 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step19657⟩, step19658⟩, True.intro⟩, step19659⟩, step19660⟩, step19661⟩, step19662⟩, step19663⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8970 : Forces 13 101 7 [2,1,0,0,0,6,0,0,0,0,4,5] [] Required := by
+  refine splitGap ?_ step19664 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step19665⟩, step19666⟩, step19667⟩, True.intro⟩, step19668⟩, step19669⟩, step19670⟩, step19671⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8971 : Forces 13 101 7 [2,1,0,0,0,0,6,0,0,0,4,5] [] Required := by
+  refine splitGap ?_ step19672 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step19673⟩, step19674⟩, step19675⟩, step19676⟩, True.intro⟩, step19677⟩, step19678⟩, step19679⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8972 : Forces 13 101 7 [2,1,0,0,0,0,0,6,0,0,4,5] [] Required := by
+  refine splitGap ?_ step19680 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step19681⟩, step19682⟩, step19683⟩, step19684⟩, step19685⟩, True.intro⟩, step19686⟩, step19687⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8973 : Forces 13 101 7 [2,1,0,0,0,0,0,0,6,0,4,5] [] Required := by
+  refine splitGap ?_ step19688 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step19689⟩, step19690⟩, step19691⟩, step19692⟩, step19693⟩, step19694⟩, True.intro⟩, step19695⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8983 : Forces 13 101 7 [2,1,0,5,0,0,0,0,0,0,6,4] [] Required := by
+  refine splitGap ?_ step19736 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step19737⟩, True.intro⟩, step19738⟩, step19739⟩, step19740⟩, step19741⟩, step19742⟩, step19743⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step8992 : Forces 13 101 7 [2,1,0,0,5,0,0,0,0,0,6,4] [] Required := by
+  refine splitGap ?_ step19784 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step19785⟩, step19786⟩, True.intro⟩, step19787⟩, step19788⟩, step19789⟩, step19790⟩, step19791⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9000 : Forces 13 101 7 [2,1,0,0,0,5,0,0,0,6,0,4] [] Required := by
+  refine splitGap ?_ step19832 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step19833⟩, step19834⟩, step19835⟩, True.intro⟩, step19836⟩, step19837⟩, step19838⟩, True.intro⟩, step19839⟩, True.intro⟩
+  decide +kernel
+
+theorem step9001 : Forces 13 101 7 [2,1,0,0,0,5,0,0,0,0,6,4] [] Required := by
+  refine splitGap ?_ step19840 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step19841⟩, step19842⟩, step19843⟩, True.intro⟩, step19844⟩, step19845⟩, step19846⟩, step19847⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9009 : Forces 13 101 7 [2,1,0,0,0,0,5,0,0,6,0,4] [] Required := by
+  refine splitGap ?_ step19888 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step19889⟩, step19890⟩, step19891⟩, step19892⟩, True.intro⟩, step19893⟩, step19894⟩, True.intro⟩, step19895⟩, True.intro⟩
+  decide +kernel
+
+theorem step9010 : Forces 13 101 7 [2,1,0,0,0,0,5,0,0,0,6,4] [] Required := by
+  refine splitGap ?_ step19896 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step19897⟩, step19898⟩, step19899⟩, step19900⟩, True.intro⟩, step19901⟩, step19902⟩, step19903⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9018 : Forces 13 101 7 [2,1,0,0,0,0,0,5,0,6,0,4] [] Required := by
+  refine splitGap ?_ step19936 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step19937⟩, step19938⟩, step19939⟩, step19940⟩, step19941⟩, True.intro⟩, step19942⟩, True.intro⟩, step19943⟩, True.intro⟩
+  decide +kernel
+
+theorem step9019 : Forces 13 101 7 [2,1,0,0,0,0,0,5,0,0,6,4] [] Required := by
+  refine splitGap ?_ step19944 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step19945⟩, step19946⟩, step19947⟩, step19948⟩, step19949⟩, True.intro⟩, step19950⟩, step19951⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9028 : Forces 13 101 7 [2,1,0,0,0,0,0,0,5,0,6,4] [] Required := by
+  refine splitGap ?_ step19976 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step19977⟩, step19978⟩, step19979⟩, step19980⟩, step19981⟩, step19982⟩, True.intro⟩, step19983⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9031 : Forces 13 101 7 [2,1,0,6,0,0,0,0,0,5,0,4] [] Required := by
+  refine splitGap ?_ step19984 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step19985⟩, True.intro⟩, step19986⟩, step19987⟩, step19988⟩, step19989⟩, step19990⟩, True.intro⟩, step19991⟩, True.intro⟩
+  decide +kernel
+
+theorem step9033 : Forces 13 101 7 [2,1,0,0,0,6,0,0,0,5,0,4] [] Required := by
+  refine splitGap ?_ step20000 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20001⟩, step20002⟩, step20003⟩, True.intro⟩, step20004⟩, step20005⟩, step20006⟩, True.intro⟩, step20007⟩, True.intro⟩
+  decide +kernel
+
+theorem step9034 : Forces 13 101 7 [2,1,0,0,0,0,6,0,0,5,0,4] [] Required := by
+  refine splitGap ?_ step20008 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20009⟩, step20010⟩, step20011⟩, step20012⟩, True.intro⟩, step20013⟩, step20014⟩, True.intro⟩, step20015⟩, True.intro⟩
+  decide +kernel
+
+theorem step9035 : Forces 13 101 7 [2,1,0,0,0,0,0,6,0,5,0,4] [] Required := by
+  refine splitGap ?_ step20016 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20017⟩, step20018⟩, step20019⟩, step20020⟩, step20021⟩, True.intro⟩, step20022⟩, True.intro⟩, step20023⟩, True.intro⟩
+  decide +kernel
+
+theorem step9037 : Forces 13 101 7 [2,1,0,0,0,0,0,0,0,5,6,4] [] Required := by
+  refine splitGap ?_ step20024 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20025⟩, step20026⟩, step20027⟩, step20028⟩, step20029⟩, step20030⟩, step20031⟩, True.intro⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9040 : Forces 13 101 7 [2,1,0,6,0,0,0,0,0,0,5,4] [] Required := by
+  refine splitGap ?_ step20032 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20033⟩, True.intro⟩, step20034⟩, step20035⟩, step20036⟩, step20037⟩, step20038⟩, step20039⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9041 : Forces 13 101 7 [2,1,0,0,6,0,0,0,0,0,5,4] [] Required := by
+  refine splitGap ?_ step20040 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20041⟩, step20042⟩, True.intro⟩, step20043⟩, step20044⟩, step20045⟩, step20046⟩, step20047⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9042 : Forces 13 101 7 [2,1,0,0,0,6,0,0,0,0,5,4] [] Required := by
+  refine splitGap ?_ step20048 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20049⟩, step20050⟩, step20051⟩, True.intro⟩, step20052⟩, step20053⟩, step20054⟩, step20055⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9043 : Forces 13 101 7 [2,1,0,0,0,0,6,0,0,0,5,4] [] Required := by
+  refine splitGap ?_ step20056 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20057⟩, step20058⟩, step20059⟩, step20060⟩, True.intro⟩, step20061⟩, step20062⟩, step20063⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9044 : Forces 13 101 7 [2,1,0,0,0,0,0,6,0,0,5,4] [] Required := by
+  refine splitGap ?_ step20064 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20065⟩, step20066⟩, step20067⟩, step20068⟩, step20069⟩, True.intro⟩, step20070⟩, step20071⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9045 : Forces 13 101 7 [2,1,0,0,0,0,0,0,6,0,5,4] [] Required := by
+  refine splitGap ?_ step20072 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20073⟩, step20074⟩, step20075⟩, step20076⟩, step20077⟩, step20078⟩, True.intro⟩, step20079⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9046 : Forces 13 101 7 [2,1,0,0,0,0,0,0,0,6,5,4] [] Required := by
+  refine splitGap ?_ step20080 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20081⟩, step20082⟩, step20083⟩, step20084⟩, step20085⟩, step20086⟩, step20087⟩, True.intro⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step25 : Forces 13 101 3 [0,1,0,0,0,2,0,0,0,0,0,0] [] Required := by
+  refine splitGap ?_ step203 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, step204⟩, True.intro⟩, step205⟩, step206⟩, step207⟩, True.intro⟩, step208⟩, step209⟩, step210⟩, step211⟩, step212⟩, step213⟩
+  decide +kernel
+
+theorem step224 : Forces 13 101 4 [0,1,0,0,0,0,2,0,0,0,0,3] [] Required := by
+  refine splitGap ?_ step1030 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, step1031⟩, True.intro⟩, step1032⟩, step1033⟩, step1034⟩, step1035⟩, True.intro⟩, step1036⟩, step1037⟩, step1038⟩, step1039⟩, True.intro⟩
+  decide +kernel
+
+theorem step3427 : Forces 13 101 6 [4,1,0,0,0,0,0,2,0,0,0,3] [] Required := by
+  refine splitGap ?_ step9076 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step9077⟩, step9078⟩, step9079⟩, step9080⟩, step9081⟩, True.intro⟩, step9082⟩, step9083⟩, step9084⟩, True.intro⟩
+  decide +kernel
+
+theorem step20186 : Forces 13 101 8 [3,1,0,6,0,0,0,0,0,0,2,5] [] Required := by
+  refine splitGap ?_ step45765 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step45766⟩, True.intro⟩, step45767⟩, step45768⟩, step45769⟩, step45770⟩, step45771⟩, step45772⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step20187 : Forces 13 101 8 [3,1,0,0,6,0,0,0,0,0,2,5] [] Required := by
+  refine splitGap ?_ step45773 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step45774⟩, step45775⟩, True.intro⟩, step45776⟩, step45777⟩, step45778⟩, step45779⟩, step45780⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step20188 : Forces 13 101 8 [3,1,0,0,0,6,0,0,0,0,2,5] [] Required := by
+  refine splitGap ?_ step45781 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step45782⟩, step45783⟩, step45784⟩, True.intro⟩, step45785⟩, step45786⟩, step45787⟩, step45788⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step20189 : Forces 13 101 8 [3,1,0,0,0,0,6,0,0,0,2,5] [] Required := by
+  refine splitGap ?_ step45789 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step45790⟩, step45791⟩, step45792⟩, step45793⟩, True.intro⟩, step45794⟩, step45795⟩, step45796⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step20190 : Forces 13 101 8 [3,1,0,0,0,0,0,6,0,0,2,5] [] Required := by
+  refine splitGap ?_ step45797 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step45798⟩, step45799⟩, step45800⟩, step45801⟩, step45802⟩, True.intro⟩, step45803⟩, step45804⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step20191 : Forces 13 101 8 [3,1,0,0,0,0,0,0,6,0,2,5] [] Required := by
+  refine splitGap ?_ step45805 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step45806⟩, step45807⟩, step45808⟩, step45809⟩, step45810⟩, step45811⟩, True.intro⟩, step45812⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9151 : Forces 13 101 7 [3,1,0,5,0,6,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20195 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20196⟩, True.intro⟩, step20197⟩, True.intro⟩, step20198⟩, step20199⟩, step20200⟩, step20201⟩, step20202⟩, True.intro⟩
+  decide +kernel
+
+theorem step9152 : Forces 13 101 7 [3,1,0,5,0,0,6,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20203 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20204⟩, True.intro⟩, step20205⟩, step20206⟩, True.intro⟩, step20207⟩, step20208⟩, step20209⟩, step20210⟩, True.intro⟩
+  decide +kernel
+
+theorem step9153 : Forces 13 101 7 [3,1,0,5,0,0,0,6,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20211 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20212⟩, True.intro⟩, step20213⟩, step20214⟩, step20215⟩, True.intro⟩, step20216⟩, step20217⟩, step20218⟩, True.intro⟩
+  decide +kernel
+
+theorem step9154 : Forces 13 101 7 [3,1,0,5,0,0,0,0,6,0,0,2] [] Required := by
+  refine splitGap ?_ step20219 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20220⟩, True.intro⟩, step20221⟩, step20222⟩, step20223⟩, step20224⟩, True.intro⟩, step20225⟩, step20226⟩, True.intro⟩
+  decide +kernel
+
+theorem step9155 : Forces 13 101 7 [3,1,0,5,0,0,0,0,0,6,0,2] [] Required := by
+  refine splitGap ?_ step20227 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20228⟩, True.intro⟩, step20229⟩, step20230⟩, step20231⟩, step20232⟩, step20233⟩, True.intro⟩, step20234⟩, True.intro⟩
+  decide +kernel
+
+theorem step9156 : Forces 13 101 7 [3,1,0,5,0,0,0,0,0,0,6,2] [] Required := by
+  refine splitGap ?_ step20235 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20236⟩, True.intro⟩, step20237⟩, step20238⟩, step20239⟩, step20240⟩, step20241⟩, step20242⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9160 : Forces 13 101 7 [3,1,0,0,5,6,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20243 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20244⟩, step20245⟩, True.intro⟩, True.intro⟩, step20246⟩, step20247⟩, step20248⟩, step20249⟩, step20250⟩, True.intro⟩
+  decide +kernel
+
+theorem step9161 : Forces 13 101 7 [3,1,0,0,5,0,6,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20251 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20252⟩, step20253⟩, True.intro⟩, step20254⟩, True.intro⟩, step20255⟩, step20256⟩, step20257⟩, step20258⟩, True.intro⟩
+  decide +kernel
+
+theorem step9162 : Forces 13 101 7 [3,1,0,0,5,0,0,6,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20259 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20260⟩, step20261⟩, True.intro⟩, step20262⟩, step20263⟩, True.intro⟩, step20264⟩, step20265⟩, step20266⟩, True.intro⟩
+  decide +kernel
+
+theorem step9163 : Forces 13 101 7 [3,1,0,0,5,0,0,0,6,0,0,2] [] Required := by
+  refine splitGap ?_ step20267 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20268⟩, step20269⟩, True.intro⟩, step20270⟩, step20271⟩, step20272⟩, True.intro⟩, step20273⟩, step20274⟩, True.intro⟩
+  decide +kernel
+
+theorem step9164 : Forces 13 101 7 [3,1,0,0,5,0,0,0,0,6,0,2] [] Required := by
+  refine splitGap ?_ step20275 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20276⟩, step20277⟩, True.intro⟩, step20278⟩, step20279⟩, step20280⟩, step20281⟩, True.intro⟩, step20282⟩, True.intro⟩
+  decide +kernel
+
+theorem step46176 : Forces 13 101 9 [3,1,0,0,5,0,0,0,7,0,6,2] [] Required := by
+  refine splitGap ?_ step94717 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step94718⟩, step94719⟩, True.intro⟩, step94720⟩, step94721⟩, step94722⟩, True.intro⟩, step94723⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9168 : Forces 13 101 7 [3,1,0,6,0,5,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20291 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20292⟩, True.intro⟩, step20293⟩, True.intro⟩, step20294⟩, step20295⟩, step20296⟩, step20297⟩, step20298⟩, True.intro⟩
+  decide +kernel
+
+theorem step9169 : Forces 13 101 7 [3,1,0,0,6,5,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20299 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20300⟩, step20301⟩, True.intro⟩, True.intro⟩, step20302⟩, step20303⟩, step20304⟩, step20305⟩, step20306⟩, True.intro⟩
+  decide +kernel
+
+theorem step9170 : Forces 13 101 7 [3,1,0,0,0,5,6,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20307 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20308⟩, step20309⟩, step20310⟩, True.intro⟩, True.intro⟩, step20311⟩, step20312⟩, step20313⟩, step20314⟩, True.intro⟩
+  decide +kernel
+
+theorem step9171 : Forces 13 101 7 [3,1,0,0,0,5,0,6,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20315 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20316⟩, step20317⟩, step20318⟩, True.intro⟩, step20319⟩, True.intro⟩, step20320⟩, step20321⟩, step20322⟩, True.intro⟩
+  decide +kernel
+
+theorem step9172 : Forces 13 101 7 [3,1,0,0,0,5,0,0,6,0,0,2] [] Required := by
+  refine splitGap ?_ step20323 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20324⟩, step20325⟩, step20326⟩, True.intro⟩, step20327⟩, step20328⟩, True.intro⟩, step20329⟩, step20330⟩, True.intro⟩
+  decide +kernel
+
+theorem step9173 : Forces 13 101 7 [3,1,0,0,0,5,0,0,0,6,0,2] [] Required := by
+  refine splitGap ?_ step20331 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20332⟩, step20333⟩, step20334⟩, True.intro⟩, step20335⟩, step20336⟩, step20337⟩, True.intro⟩, step20338⟩, True.intro⟩
+  decide +kernel
+
+theorem step9174 : Forces 13 101 7 [3,1,0,0,0,5,0,0,0,0,6,2] [] Required := by
+  refine splitGap ?_ step20339 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20340⟩, step20341⟩, step20342⟩, True.intro⟩, step20343⟩, step20344⟩, step20345⟩, step20346⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9177 : Forces 13 101 7 [3,1,0,6,0,0,5,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20347 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20348⟩, True.intro⟩, step20349⟩, step20350⟩, True.intro⟩, step20351⟩, step20352⟩, step20353⟩, step20354⟩, True.intro⟩
+  decide +kernel
+
+theorem step9178 : Forces 13 101 7 [3,1,0,0,6,0,5,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20355 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20356⟩, step20357⟩, True.intro⟩, step20358⟩, True.intro⟩, step20359⟩, step20360⟩, step20361⟩, step20362⟩, True.intro⟩
+  decide +kernel
+
+theorem step9179 : Forces 13 101 7 [3,1,0,0,0,6,5,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20363 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20364⟩, step20365⟩, step20366⟩, True.intro⟩, True.intro⟩, step20367⟩, step20368⟩, step20369⟩, step20370⟩, True.intro⟩
+  decide +kernel
+
+theorem step9180 : Forces 13 101 7 [3,1,0,0,0,0,5,6,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20371 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20372⟩, step20373⟩, step20374⟩, step20375⟩, True.intro⟩, True.intro⟩, step20376⟩, step20377⟩, step20378⟩, True.intro⟩
+  decide +kernel
+
+theorem step9181 : Forces 13 101 7 [3,1,0,0,0,0,5,0,6,0,0,2] [] Required := by
+  refine splitGap ?_ step20379 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20380⟩, step20381⟩, step20382⟩, step20383⟩, True.intro⟩, step20384⟩, True.intro⟩, step20385⟩, step20386⟩, True.intro⟩
+  decide +kernel
+
+theorem step9182 : Forces 13 101 7 [3,1,0,0,0,0,5,0,0,6,0,2] [] Required := by
+  refine splitGap ?_ step20387 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20388⟩, step20389⟩, step20390⟩, step20391⟩, True.intro⟩, step20392⟩, step20393⟩, True.intro⟩, step20394⟩, True.intro⟩
+  decide +kernel
+
+theorem step9183 : Forces 13 101 7 [3,1,0,0,0,0,5,0,0,0,6,2] [] Required := by
+  refine splitGap ?_ step20395 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20396⟩, step20397⟩, step20398⟩, step20399⟩, True.intro⟩, step20400⟩, step20401⟩, step20402⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9186 : Forces 13 101 7 [3,1,0,6,0,0,0,5,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20403 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20404⟩, True.intro⟩, step20405⟩, step20406⟩, step20407⟩, True.intro⟩, step20408⟩, step20409⟩, step20410⟩, True.intro⟩
+  decide +kernel
+
+theorem step9187 : Forces 13 101 7 [3,1,0,0,6,0,0,5,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20411 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20412⟩, step20413⟩, True.intro⟩, step20414⟩, step20415⟩, True.intro⟩, step20416⟩, step20417⟩, step20418⟩, True.intro⟩
+  decide +kernel
+
+theorem step9188 : Forces 13 101 7 [3,1,0,0,0,6,0,5,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20419 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20420⟩, step20421⟩, step20422⟩, True.intro⟩, step20423⟩, True.intro⟩, step20424⟩, step20425⟩, step20426⟩, True.intro⟩
+  decide +kernel
+
+theorem step9189 : Forces 13 101 7 [3,1,0,0,0,0,6,5,0,0,0,2] [] Required := by
+  refine splitGap ?_ step20427 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20428⟩, step20429⟩, step20430⟩, step20431⟩, True.intro⟩, True.intro⟩, step20432⟩, step20433⟩, step20434⟩, True.intro⟩
+  decide +kernel
+
+theorem step9191 : Forces 13 101 7 [3,1,0,0,0,0,0,5,0,6,0,2] [] Required := by
+  refine splitGap ?_ step20443 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20444⟩, step20445⟩, step20446⟩, step20447⟩, step20448⟩, True.intro⟩, step20449⟩, True.intro⟩, step20450⟩, True.intro⟩
+  decide +kernel
+
+theorem step9192 : Forces 13 101 7 [3,1,0,0,0,0,0,5,0,0,6,2] [] Required := by
+  refine splitGap ?_ step20451 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20452⟩, step20453⟩, step20454⟩, step20455⟩, step20456⟩, True.intro⟩, step20457⟩, step20458⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9196 : Forces 13 101 7 [3,1,0,0,6,0,0,0,5,0,0,2] [] Required := by
+  refine splitGap ?_ step20467 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20468⟩, step20469⟩, True.intro⟩, step20470⟩, step20471⟩, step20472⟩, True.intro⟩, step20473⟩, step20474⟩, True.intro⟩
+  decide +kernel
+
+theorem step9197 : Forces 13 101 7 [3,1,0,0,0,6,0,0,5,0,0,2] [] Required := by
+  refine splitGap ?_ step20475 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20476⟩, step20477⟩, step20478⟩, True.intro⟩, step20479⟩, step20480⟩, True.intro⟩, step20481⟩, step20482⟩, True.intro⟩
+  decide +kernel
+
+theorem step9198 : Forces 13 101 7 [3,1,0,0,0,0,6,0,5,0,0,2] [] Required := by
+  refine splitGap ?_ step20483 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20484⟩, step20485⟩, step20486⟩, step20487⟩, True.intro⟩, step20488⟩, True.intro⟩, step20489⟩, step20490⟩, True.intro⟩
+  decide +kernel
+
+theorem step9201 : Forces 13 101 7 [3,1,0,0,0,0,0,0,5,0,6,2] [] Required := by
+  refine splitGap ?_ step20499 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20500⟩, step20501⟩, step20502⟩, step20503⟩, step20504⟩, step20505⟩, True.intro⟩, step20506⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9204 : Forces 13 101 7 [3,1,0,6,0,0,0,0,0,5,0,2] [] Required := by
+  refine splitGap ?_ step20507 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20508⟩, True.intro⟩, step20509⟩, step20510⟩, step20511⟩, step20512⟩, step20513⟩, True.intro⟩, step20514⟩, True.intro⟩
+  decide +kernel
+
+theorem step9205 : Forces 13 101 7 [3,1,0,0,6,0,0,0,0,5,0,2] [] Required := by
+  refine splitGap ?_ step20515 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20516⟩, step20517⟩, True.intro⟩, step20518⟩, step20519⟩, step20520⟩, step20521⟩, True.intro⟩, step20522⟩, True.intro⟩
+  decide +kernel
+
+theorem step9206 : Forces 13 101 7 [3,1,0,0,0,6,0,0,0,5,0,2] [] Required := by
+  refine splitGap ?_ step20523 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20524⟩, step20525⟩, step20526⟩, True.intro⟩, step20527⟩, step20528⟩, step20529⟩, True.intro⟩, step20530⟩, True.intro⟩
+  decide +kernel
+
+theorem step9207 : Forces 13 101 7 [3,1,0,0,0,0,6,0,0,5,0,2] [] Required := by
+  refine splitGap ?_ step20531 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20532⟩, step20533⟩, step20534⟩, step20535⟩, True.intro⟩, step20536⟩, step20537⟩, True.intro⟩, step20538⟩, True.intro⟩
+  decide +kernel
+
+theorem step9208 : Forces 13 101 7 [3,1,0,0,0,0,0,6,0,5,0,2] [] Required := by
+  refine splitGap ?_ step20539 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20540⟩, step20541⟩, step20542⟩, step20543⟩, step20544⟩, True.intro⟩, step20545⟩, True.intro⟩, step20546⟩, True.intro⟩
+  decide +kernel
+
+theorem step20555 : Forces 13 101 8 [3,1,0,6,0,0,0,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step47191 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step47192⟩, True.intro⟩, step47193⟩, step47194⟩, step47195⟩, step47196⟩, step47197⟩, step47198⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step47201 : Forces 13 101 9 [3,1,0,8,6,0,0,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step96899 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step96900⟩, True.intro⟩, True.intro⟩, step96901⟩, step96902⟩, step96903⟩, step96904⟩, step96905⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step20557 : Forces 13 101 8 [3,1,0,0,0,6,0,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step47207 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step47208⟩, step47209⟩, step47210⟩, True.intro⟩, step47211⟩, step47212⟩, step47213⟩, step47214⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step20558 : Forces 13 101 8 [3,1,0,0,0,0,6,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step47215 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step47216⟩, step47217⟩, step47218⟩, step47219⟩, True.intro⟩, step47220⟩, step47221⟩, step47222⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step20559 : Forces 13 101 8 [3,1,0,0,0,0,0,6,0,0,5,2] [] Required := by
+  refine splitGap ?_ step47223 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step47224⟩, step47225⟩, step47226⟩, step47227⟩, step47228⟩, True.intro⟩, step47229⟩, step47230⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step20560 : Forces 13 101 8 [3,1,0,0,0,0,0,0,6,0,5,2] [] Required := by
+  refine splitGap ?_ step47231 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step47232⟩, step47233⟩, step47234⟩, step47235⟩, step47236⟩, step47237⟩, True.intro⟩, step47238⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9228 : Forces 13 101 7 [4,1,0,3,0,0,0,0,0,0,6,2] [] Required := by
+  refine splitGap ?_ step20593 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20594⟩, True.intro⟩, step20595⟩, step20596⟩, step20597⟩, step20598⟩, step20599⟩, step20600⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9237 : Forces 13 101 7 [4,1,0,0,3,0,0,0,0,0,6,2] [] Required := by
+  refine splitGap ?_ step20633 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20634⟩, step20635⟩, True.intro⟩, step20636⟩, step20637⟩, step20638⟩, step20639⟩, step20640⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9246 : Forces 13 101 7 [4,1,0,0,0,3,0,0,0,0,6,2] [] Required := by
+  refine splitGap ?_ step20689 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20690⟩, step20691⟩, step20692⟩, True.intro⟩, step20693⟩, step20694⟩, step20695⟩, step20696⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9256 : Forces 13 101 7 [4,1,0,0,0,0,3,0,0,0,6,2] [] Required := by
+  refine splitGap ?_ step20753 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20754⟩, step20755⟩, step20756⟩, step20757⟩, True.intro⟩, step20758⟩, step20759⟩, step20760⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9264 : Forces 13 101 7 [4,1,0,0,0,0,0,3,0,6,0,2] [] Required := by
+  refine splitGap ?_ step20793 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20794⟩, step20795⟩, step20796⟩, step20797⟩, step20798⟩, True.intro⟩, step20799⟩, True.intro⟩, step20800⟩, True.intro⟩
+  decide +kernel
+
+theorem step9265 : Forces 13 101 7 [4,1,0,0,0,0,0,3,0,0,6,2] [] Required := by
+  refine splitGap ?_ step20801 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20802⟩, step20803⟩, step20804⟩, step20805⟩, step20806⟩, True.intro⟩, step20807⟩, step20808⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9276 : Forces 13 101 7 [4,1,0,0,0,0,0,0,3,0,6,2] [] Required := by
+  refine splitGap ?_ step20849 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20850⟩, step20851⟩, step20852⟩, step20853⟩, step20854⟩, step20855⟩, True.intro⟩, step20856⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9283 : Forces 13 101 7 [4,1,0,0,0,0,0,6,0,3,0,2] [] Required := by
+  refine splitGap ?_ step20889 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step20890⟩, step20891⟩, step20892⟩, step20893⟩, step20894⟩, True.intro⟩, step20895⟩, True.intro⟩, step20896⟩, True.intro⟩
+  decide +kernel
+
+theorem step3549 : Forces 13 101 6 [0,1,0,0,4,0,0,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step9296 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, step9297⟩, True.intro⟩, step9298⟩, step9299⟩, True.intro⟩, step9300⟩, step9301⟩, step9302⟩, step9303⟩, step9304⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step20907 : Forces 13 101 8 [6,1,0,0,0,4,0,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step47900 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step47901⟩, step47902⟩, step47903⟩, True.intro⟩, step47904⟩, step47905⟩, step47906⟩, step47907⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step20908 : Forces 13 101 8 [6,1,0,0,0,0,4,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step47908 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step47909⟩, step47910⟩, step47911⟩, step47912⟩, True.intro⟩, step47913⟩, step47914⟩, step47915⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step1161 : Forces 13 101 5 [2,0,1,0,0,0,0,0,0,0,4,3] [] Required := by
+  refine splitGap ?_ step3590 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step3591⟩, True.intro⟩, step3592⟩, step3593⟩, step3594⟩, step3595⟩, step3596⟩, step3597⟩, step3598⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step1171 : Forces 13 101 5 [3,0,1,0,0,0,0,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step3626 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step3627⟩, True.intro⟩, step3628⟩, step3629⟩, step3630⟩, step3631⟩, step3632⟩, step3633⟩, step3634⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9463 : Forces 13 101 7 [2,4,0,1,0,0,0,0,0,0,5,3] [] Required := by
+  refine splitGap ?_ step21023 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step21024⟩, True.intro⟩, step21025⟩, step21026⟩, step21027⟩, step21028⟩, step21029⟩, step21030⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step1211 : Forces 13 101 5 [2,0,0,1,0,0,0,0,0,0,4,3] [] Required := by
+  refine splitGap ?_ step3673 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step3674⟩, step3675⟩, True.intro⟩, step3676⟩, step3677⟩, step3678⟩, step3679⟩, step3680⟩, step3681⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step1213 : Forces 13 101 5 [3,4,0,1,0,0,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step3682 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step3683⟩, True.intro⟩, step3684⟩, step3685⟩, step3686⟩, step3687⟩, step3688⟩, step3689⟩, step3690⟩, True.intro⟩
+  decide +kernel
+
+theorem step9600 : Forces 13 101 7 [3,5,0,1,0,0,0,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step21042 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step21043⟩, True.intro⟩, step21044⟩, step21045⟩, step21046⟩, step21047⟩, step21048⟩, step21049⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step9650 : Forces 13 101 7 [2,4,0,0,1,0,0,0,0,0,5,3] [] Required := by
+  refine splitGap ?_ step21124 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step21125⟩, step21126⟩, True.intro⟩, step21127⟩, step21128⟩, step21129⟩, step21130⟩, step21131⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step1271 : Forces 13 101 5 [2,0,0,0,1,0,0,0,0,0,4,3] [] Required := by
+  refine splitGap ?_ step3801 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step3802⟩, step3803⟩, step3804⟩, True.intro⟩, step3805⟩, step3806⟩, step3807⟩, step3808⟩, step3809⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step1293 : Forces 13 101 5 [3,4,0,0,1,0,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step3820 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step3821⟩, step3822⟩, True.intro⟩, step3823⟩, step3824⟩, step3825⟩, step3826⟩, step3827⟩, step3828⟩, True.intro⟩
+  decide +kernel
+
+theorem step9821 : Forces 13 101 7 [3,5,0,0,1,0,0,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step21221 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step21222⟩, step21223⟩, True.intro⟩, step21224⟩, step21225⟩, step21226⟩, step21227⟩, step21228⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step326 : Forces 13 101 4 [0,3,0,0,1,0,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step1302 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, step1303⟩, True.intro⟩, step1304⟩, step1305⟩, True.intro⟩, step1306⟩, step1307⟩, step1308⟩, step1309⟩, step1310⟩, step1311⟩, True.intro⟩
+  decide +kernel
+
+theorem step3883 : Forces 13 101 6 [4,0,0,0,1,0,0,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step9842 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step9843⟩, step9844⟩, step9845⟩, True.intro⟩, step9846⟩, step9847⟩, step9848⟩, step9849⟩, step9850⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step344 : Forces 13 101 4 [2,0,0,0,0,1,0,0,0,0,3,0] [] Required := by
+  refine splitGap ?_ step1332 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step1333⟩, step1334⟩, step1335⟩, step1336⟩, True.intro⟩, step1337⟩, step1338⟩, step1339⟩, step1340⟩, True.intro⟩, step1341⟩
+  decide +kernel
+
+theorem step9889 : Forces 13 101 7 [2,4,0,0,0,1,0,0,0,0,5,3] [] Required := by
+  refine splitGap ?_ step21353 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step21354⟩, step21355⟩, step21356⟩, True.intro⟩, step21357⟩, step21358⟩, step21359⟩, step21360⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step1351 : Forces 13 101 5 [2,0,0,0,0,1,0,0,0,0,4,3] [] Required := by
+  refine splitGap ?_ step3948 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step3949⟩, step3950⟩, step3951⟩, step3952⟩, True.intro⟩, step3953⟩, step3954⟩, step3955⟩, step3956⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step1393 : Forces 13 101 5 [3,4,0,0,0,1,0,0,0,0,0,2] [] Required := by
+  refine splitGap ?_ step3977 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step3978⟩, step3979⟩, step3980⟩, True.intro⟩, step3981⟩, step3982⟩, step3983⟩, step3984⟩, step3985⟩, True.intro⟩
+  decide +kernel
+
+theorem step10086 : Forces 13 101 7 [3,5,0,0,0,1,0,0,0,0,4,2] [] Required := by
+  refine splitGap ?_ step21425 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step21426⟩, step21427⟩, step21428⟩, True.intro⟩, step21429⟩, step21430⟩, step21431⟩, step21432⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step4049 : Forces 13 101 6 [4,0,0,0,0,1,0,0,0,0,3,2] [] Required := by
+  refine splitGap ?_ step10108 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, step10109⟩, step10110⟩, step10111⟩, step10112⟩, True.intro⟩, step10113⟩, step10114⟩, step10115⟩, step10116⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+end Pure13L101

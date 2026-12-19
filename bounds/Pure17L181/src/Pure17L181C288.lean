@@ -1,0 +1,353 @@
+import Pure17L181C0
+
+set_option maxRecDepth 120000
+set_option maxHeartbeats 16000000
+namespace Pure17L181
+open SignedFrontier LeapsInBounds.Proofs.GolombShiftedPolymatroid.Core
+open LeapsInBounds.Golomb LeapsInBounds.Proofs.GolombShiftedPolymatroid.Bridge
+
+theorem step3189 : Forces 17 181 10 [1,3,0,0,0,6,8,0,0,0,0,0,0,0,5,2] [9] Required := by
+  refine priced 282 [(4,p 0x8618616d964b41c520c4cf34618830c2),(4,p 0x8618616d95cb41c520c44f34618830c2),(12,p 0x86185d6d95ca41c4a0c44f34518828c2),(8,p 0x8616d965754941c420c3cb24418820c2),(4,p 0x42db2caeaa2420e3491c318818c2),(2,p 0x10b6caeaa642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step3190 : Forces 17 181 10 [1,3,9,0,0,6,8,0,0,0,0,0,0,0,5,2] [] Required := by
+  refine priced 10003 [(176,p 0x430c30badb25a0e2d062688e41872083902),(151,p 0x430c30badae5a0e29062678e41872083902),(252,p 0x430c2eb6cae520e29062278c41862083102),(75,p 0x430b6cb2baa4a0e21061e58841842082102),(50,p 0x430b6caeaa6420e21061e48841842082102),(101,p 0x42eb6caeaa6420e21061a48841842082102),(340,p 0x85b6575532108162108),(1056,p 0xeb6caeaa64210)] ?_
+  decide +kernel
+
+theorem step3191 : Forces 17 181 10 [1,3,0,9,0,6,8,0,0,0,0,0,0,0,5,2] [] Required := by
+  refine priced 10004 [(107,p 0x430c30c2db25a0e2d062641483c718838c2),(241,p 0x430c30badb25a0e2d062641483c718838c2),(133,p 0x430c2db2caa4a0e25061e39482c418820c2),(80,p 0x430badb2baa4a0e25061e314824418820c2),(348,p 0x430bacb2baa4a0e21061e314824418820c2),(54,p 0x430bacb2ba64a0e21061e314824418820c2),(133,p 0x42eb6caeaa6420e21061a294824418820c2),(54,p 0x10738caeaa642101c318818c2)] ?_
+  decide +kernel
+
+theorem step3192 : Forces 17 181 10 [1,3,0,0,9,6,8,0,0,0,0,0,0,0,5,2] [] Required := by
+  refine priced 10005 [(117,p 0x430c30badb25a0e2d061482933c718838c2),(116,p 0x430c30b6cb25a0e290612828f34618830c2),(117,p 0x430c30b6cae5a0e290612828f34618830c2),(388,p 0x430c2eb6cae520e250610828f34518828c2),(78,p 0x10c2cb2baa990838b1c318818c2),(116,p 0x10b6cb2baa89083891c318818c2),(78,p 0x10b6caebaa89083891c318818c2),(252,p 0x42db2baa99084091c318818c2)] ?_
+  decide +kernel
+
+theorem step3193 : Forces 17 181 10 [1,3,0,0,0,6,8,9,0,0,0,0,0,0,5,2] [] Required := by
+  refine priced 9998 [(22,p 0x430c30c2d9a940c49c624c55344818840c2),(87,p 0x430c30c2d98940c49c5a4c55144818840c2),(130,p 0x430c30c2d98940b49c5a4c5513c718838c2),(87,p 0x430c30bad98940b49c5a4c4d13c718838c2),(11,p 0x430c30bac96940b49c524c4d134618830c2),(65,p 0x430c30b6c96940b49c524c44f34618830c2),(164,p 0x430c2db2b94940a49c4a4c44d24418820c2),(293,p 0x430b6db2a94940949c4a4c3cb24418820c2),(375,p 0x42db2baa4a522c91c318818c2)] ?_
+  decide +kernel
+
+theorem step3194 : Forces 17 181 10 [1,3,0,0,0,6,8,0,9,0,0,0,0,0,5,2] [] Required := by
+  refine priced 10003 [(417,p 0x430c30ba6a9264b41c5a0c4d13c718838c2),(208,p 0x430c2db25a9254941c4a0c3cd24418820c2),(208,p 0x430badb25a9254941c4a0c3cd24418820c2),(417,p 0x85b65754a52442102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step7923 : Forces 17 181 11 [1,3,0,0,0,6,8,0,0,9,0,0,0,0,5,2] [10] Required := by
+  refine priced 282 [(4,p 0x430c309ab51964b41c520c4cf34618830c2),(4,p 0x430c309ab5195cb41c520c44f34618830c2),(12,p 0x430c2e9ab5195ca41c4a0c44f34518828c2),(8,p 0x430b6c98b51754941c420c3cb24418820c2),(4,p 0x216d964b5a8aa2420e3491c318818c2),(2,p 0x216d92d6b2642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step7924 : Forces 17 181 11 [1,3,10,0,0,6,8,0,0,9,0,0,0,0,5,2] [] Required := by
+  refine collision 0 3 5 7 14 ?_
+  decide +kernel
+
+theorem step7925 : Forces 17 181 11 [1,3,0,10,0,6,8,0,0,9,0,0,0,0,5,2] [] Required := by
+  refine priced 73 [(2,p 0x218618505a8db25a0e2d062641483c718838c2),(1,p 0x2186174d5a8cae520e29062239483c618830c2),(3,p 0x2185d64c5a8baa4a0e21061e314824418820c2),(2,p 0x2185b64c5a8baa4a0e21061e294824418820c2)] ?_
+  decide +kernel
+
+theorem step7926 : Forces 17 181 11 [1,3,0,0,10,6,8,0,0,9,0,0,0,0,5,2] [] Required := by
+  refine priced 137 [(6,p 0x2186184e5a8dae5a0e2d061482913c718838c2),(2,p 0x2186174d5a8cae520e250610828f34518828c2),(4,p 0x8616d72d6a2e990838b1c318818c2),(4,p 0x85b6572d6a2689083891c318818c2),(1,p 0x85b64b5ac99084091c318818c2)] ?_
+  decide +kernel
+
+theorem step7927 : Forces 17 181 11 [1,3,0,0,0,6,8,10,0,9,0,0,0,0,5,2] [] Required := by
+  refine priced 9996 [(317,p 0x218618505a8d98940c49c5a4c4d144818840c2),(318,p 0x218616cc5a8b94940a49c4a4c44d24418820c2),(317,p 0x10c2db262d45ca4a04a4e3cb24418820c2),(159,p 0x85b64b5ac4a522c91c318818c2)] ?_
+  decide +kernel
+
+theorem step7928 : Forces 17 181 11 [1,3,0,0,0,6,8,0,10,9,0,0,0,0,5,2] [] Required := by
+  refine priced 10004 [(357,p 0x2186184f5a86ad264b41c5a0c4d13c718838c2),(97,p 0x2186174d5a862d25ca41c520c44f34618830c2),(32,p 0x218616cd5a862d25ca41c520c44f34518828c2),(195,p 0x218616cc5a85ad254a41c4a0c3cd24418820c2),(162,p 0x2185b64c5a85ad254941c420c3cb24418820c2),(340,p 0x85b64b5ac42102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step7929 : Forces 17 181 11 [1,3,0,0,0,6,8,0,0,9,10,0,0,0,5,2] [] Required := by
+  refine priced 9996 [(444,p 0x21861418b20c51b64b41c5a0c4d13c718838c2),(445,p 0x2185b318b18c51754941c420c3cb24418820c2),(222,p 0x85b318c2642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step18877 : Forces 17 181 12 [1,3,0,0,0,6,8,0,0,9,0,10,0,0,5,2] [11] Required := by
+  refine priced 282 [(4,p 0x218506b109ab51964b41c520c4cf34618830c2),(4,p 0x218506b109ab5195cb41c520c44f34618830c2),(12,p 0x218506b0e9ab5195ca41c4a0c44f34518828c2),(8,p 0x2184d6b0c98b51754941c420c3cb24418820c2),(4,p 0x426b5a64b5a8aa2420e3491c318818c2),(2,p 0x426b5a2d6b2642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step18878 : Forces 17 181 12 [1,3,11,0,0,6,8,0,0,9,0,10,0,0,5,2] [] Required := by
+  refine collision 1 3 5 7 14 ?_
+  decide +kernel
+
+theorem step18879 : Forces 17 181 12 [1,3,0,11,0,6,8,0,0,9,0,10,0,0,5,2] [] Required := by
+  refine priced 10003 [(288,p 0x10c283588505a8db25a0e2d062641483c718838c2),(124,p 0x10c283586cd5a8cae520e290622394834618830c2),(493,p 0x10c2735864c5a8baa4a0e21061e314824418820c2),(165,p 0x10c26b5864c5a8baa4a0e21061e294824418820c2),(41,p 0x216cd6b0c96b51544841c314a24418820c2)] ?_
+  decide +kernel
+
+theorem step18880 : Forces 17 181 12 [1,3,0,0,11,6,8,0,0,9,0,10,0,0,5,2] [] Required := by
+  refine priced 9994 [(361,p 0x10c283588505a8db25a0e2d061482913c718838c2),(241,p 0x10c283587cd5a8cae520e290612828f3c618830c2),(482,p 0x109ad68b5aca9084091c318818c2)] ?_
+  decide +kernel
+
+theorem step18881 : Forces 17 181 12 [1,3,0,0,0,6,8,11,0,9,0,10,0,0,5,2] [] Required := by
+  refine priced 10000 [(339,p 0x10c283588505a8d98940c49c5a4c5513c718838c2),(339,p 0x10c283586cc5a8b94940a49c4a4c44f2c418820c2),(339,p 0x42e9ad6192d6a2a4a5034924418820c2),(169,p 0x109ad68b5ac4a522c91c318818c2)] ?_
+  decide +kernel
+
+theorem step18882 : Forces 17 181 12 [1,3,0,0,0,6,8,0,11,9,0,10,0,0,5,2] [] Required := by
+  refine priced 10004 [(124,p 0x10c283588505a86ad264c41c5a0c5513c718838c2),(25,p 0x10c2835884f5a86ad264c41c5a0c5513c718838c2),(124,p 0x10c2835884f5a86ad264c41c5a0c4d13c718838c2),(223,p 0x10c2835874d5a862d25ca41c520c44f34618830c2),(297,p 0x10c283586cc5a862d254a41c4a0c3cd2c418820c2),(260,p 0x109ad68b5ac42102c91c318818c2),(124,p 0x426b5a2d6b1084091c318818c2)] ?_
+  decide +kernel
+
+theorem step18883 : Forces 17 181 12 [1,3,0,0,0,6,8,0,0,9,11,10,0,0,5,2] [] Required := by
+  refine priced 294 [(14,p 0x10c2835841ab20d51b64c41c5a0c4d13c718838c2),(2,p 0x10c2835841ab20d51b64b41c5a0c44f2c518828c2),(1,p 0x42d9ad6174c841c420c34924418820c2),(2,p 0x42d9ad6154c841c420c34924418820c2),(1,p 0x216cd6b0aa2420e34924418820c2),(14,p 0x2135ad2642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step18884 : Forces 17 181 12 [1,3,0,0,0,6,8,0,0,9,0,10,11,0,5,2] [] Required := by
+  refine priced 10001 [(189,p 0x10a0e6907310a0b51b6cc41c5a0c5513c718838c2),(377,p 0x10a0e690730e9ab5195ca41c520c44f34618830c2),(377,p 0x10a0e690730d98b51754941c420c3cb24418820c2)] ?_
+  decide +kernel
+
+theorem step18885 : Forces 17 181 12 [1,3,0,0,0,6,8,0,0,9,0,10,0,11,5,2] [] Required := by
+  refine priced 9996 [(333,p 0x8506b10a0b51b64b41c5a0c5513c718838c2),(667,p 0x84e6b0c98b51754941c420c3cd24418820c2),(333,p 0x6b5a2d6b2642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step7930 : Forces 17 181 11 [1,3,0,0,0,6,8,0,0,9,0,10,0,0,5,2] [] Required := by
+  refine splitGap ?_ step18877 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18878⟩, step18879⟩, step18880⟩, True.intro⟩, True.intro⟩, step18881⟩, step18882⟩, True.intro⟩, step18883⟩, True.intro⟩, step18884⟩, step18885⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7931 : Forces 17 181 11 [1,3,0,0,0,6,8,0,0,9,0,0,10,0,5,2] [] Required := by
+  refine priced 10001 [(293,p 0x2141cd430a0b51b64b41c5a0c5513c718838c2),(152,p 0x2141cd42e9ab51954a41c520c44f34618830c2),(94,p 0x2141cd42d98b51754a41c4a0c3cd24418820c2),(23,p 0x2141cd3ed98b51754941c4a0c3cd24418820c2),(223,p 0x2141cd3ad98b51754941c4a0c3cb24418820c2),(23,p 0x2141cd3ad98b51754941c420c3cb24418820c2),(222,p 0x2141cd36c96b5174c841c420c3cb24418820c2)] ?_
+  decide +kernel
+
+theorem step7932 : Forces 17 181 11 [1,3,0,0,0,6,8,0,0,9,0,0,0,10,5,2] [] Required := by
+  refine priced 9997 [(167,p 0x10c30a0b51b64c41c5a0c5513c718838c2),(166,p 0x10c30a0b51b64b41c520c5513c718838c2),(667,p 0x10bac98b51754941c420c3cd24418820c2),(333,p 0x6d92d6b2642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step3195 : Forces 17 181 10 [1,3,0,0,0,6,8,0,0,9,0,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step7923 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step7924⟩, step7925⟩, step7926⟩, True.intro⟩, True.intro⟩, step7927⟩, step7928⟩, True.intro⟩, step7929⟩, step7930⟩, step7931⟩, step7932⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step3196 : Forces 17 181 10 [1,3,0,0,0,6,8,0,0,0,9,0,0,0,5,2] [] Required := by
+  refine priced 1000002 [(27842,p 0x430c2831685b64b41c5a0c4d13c718838c2),(17015,p 0x430c2831675964b41c5a0c4d13c718838c2),(7734,p 0x430be6b1665754941c4a0c3cd24418820c2),(21655,p 0x430ba6b1665754941c4a0c3cb24418820c2),(7734,p 0x430b663165d74c941c420c3cb24418820c2),(1547,p 0x42eb663165d54c841c420c3c924418820c2),(31709,p 0x216cc630aa642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step7933 : Forces 17 181 11 [1,3,0,0,0,6,8,0,0,0,0,9,0,0,5,2] [10] Required := by
+  refine priced 282 [(4,p 0x430a0d6216d964b41c520c4cf34618830c2),(4,p 0x430a0d6216d95cb41c520c44f34618830c2),(12,p 0x430a0d61d6d95ca41c4a0c44f34518828c2),(8,p 0x4309ad61965754941c420c3cb24418820c2),(4,p 0x84d6b4caeaa2420e3491c318818c2),(2,p 0x2135ad2eaa642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step7934 : Forces 17 181 11 [1,3,10,0,0,6,8,0,0,0,0,9,0,0,5,2] [] Required := by
+  refine collision 0 3 5 7 14 ?_
+  decide +kernel
+
+theorem step7935 : Forces 17 181 11 [1,3,0,10,0,6,8,0,0,0,0,9,0,0,5,2] [] Required := by
+  refine priced 1000001 [(3322,p 0x218506b10c2db2620e2d062641483c718838c2),(28793,p 0x218506b10badb25a0e2d062641483c718838c2),(2215,p 0x218506b0fb6cae520e290622394834618830c2),(19934,p 0x218506b0db2caa4a0e25061e39482c418820c2),(6644,p 0x2184f6b0db2baa4a0e25061e314824418820c2),(32115,p 0x2184e6b0cb2baa4a0e21061e314824418820c2),(19934,p 0x2174d6b0cb2aa6420e21061a294824418820c2)] ?_
+  decide +kernel
+
+theorem step7936 : Forces 17 181 11 [1,3,0,0,10,6,8,0,0,0,0,9,0,0,5,2] [] Required := by
+  refine priced 25 [(1,p 0x218506b10b6cb25a0e290612828f34618830c2),(1,p 0x218506b0eb6cae520e250610828f34518828c2),(1,p 0x84d6b4baa99084091c318818c2)] ?_
+  decide +kernel
+
+theorem step7937 : Forces 17 181 11 [1,3,0,0,0,6,8,10,0,0,0,9,0,0,5,2] [] Required := by
+  refine priced 9999 [(294,p 0x218506b10c2d98940c49c624c55344818840c2),(196,p 0x218506b0db6b94940a49c4a4c44d24418820c2),(294,p 0x2184e6b0db2a94940949c4a4c3cd24418820c2),(98,p 0x10c26b586595494a04a4e3cb24418820c2),(98,p 0x216cd6b0caa4a522c91c318818c2),(98,p 0x84d6b4caa4a522c91c318818c2),(197,p 0x2135ad2ea9294891c318818c2)] ?_
+  decide +kernel
+
+theorem step7938 : Forces 17 181 11 [1,3,0,0,0,6,8,0,10,0,0,9,0,0,5,2] [] Required := by
+  refine priced 10003 [(417,p 0x218506b10ba6a9264b41c5a0c4d13c718838c2),(416,p 0x2184f6b0db25a9254941c4a0c3cd24418820c2),(417,p 0x109ad69754a52442102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step18886 : Forces 17 181 12 [1,3,0,0,0,6,8,0,0,10,0,9,0,0,5,2] [11] Required := by
+  refine priced 282 [(4,p 0x218506b109ab51964b41c520c4cf34618830c2),(4,p 0x218506b109ab5195cb41c520c44f34618830c2),(12,p 0x218506b0e9ab5195ca41c4a0c44f34518828c2),(8,p 0x2184d6b0c98b51754941c420c3cb24418820c2),(4,p 0x426b5a64b5a8aa2420e3491c318818c2),(2,p 0x426b5a2d6b2642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step18887 : Forces 17 181 12 [1,3,11,0,0,6,8,0,0,10,0,9,0,0,5,2] [] Required := by
+  refine collision 1 3 5 7 14 ?_
+  decide +kernel
+
+theorem step18888 : Forces 17 181 12 [1,3,0,11,0,6,8,0,0,10,0,9,0,0,5,2] [] Required := by
+  refine priced 10002 [(343,p 0x10c2835884f5a8db25a0e2d062641483c718838c2),(60,p 0x10c2835874d5a8cae520e290622394834618830c2),(81,p 0x10c283586cc5a8caa520e25061e39482c418820c2),(464,p 0x10c2735864c5a8baa4a0e21061e314824418820c2),(80,p 0x42e9ad6192d6a2a9908388418314a24418820c2),(101,p 0x426b5a2d6b2642101c318818c2)] ?_
+  decide +kernel
+
+theorem step18889 : Forces 17 181 12 [1,3,0,0,11,6,8,0,0,10,0,9,0,0,5,2] [] Required := by
+  refine priced 9994 [(361,p 0x10c283588505a8db25a0e2d061482913c718838c2),(241,p 0x10c283587cd5a8cae520e290612828f3c618830c2),(482,p 0x109ad68b5aca9084091c318818c2)] ?_
+  decide +kernel
+
+theorem step18890 : Forces 17 181 12 [1,3,0,0,0,6,8,11,0,10,0,9,0,0,5,2] [] Required := by
+  refine priced 10000 [(339,p 0x10c283588505a8d98940c49c5a4c5513c718838c2),(339,p 0x10c283586cc5a8b94940a49c4a4c44f2c418820c2),(339,p 0x42e9ad6192d6a2a4a5034924418820c2),(169,p 0x109ad68b5ac4a522c91c318818c2)] ?_
+  decide +kernel
+
+theorem step18891 : Forces 17 181 12 [1,3,0,0,0,6,8,0,11,10,0,9,0,0,5,2] [] Required := by
+  refine priced 10004 [(124,p 0x10c283588505a86ad264c41c5a0c5513c718838c2),(25,p 0x10c2835884f5a86ad264c41c5a0c5513c718838c2),(124,p 0x10c2835884f5a86ad264c41c5a0c4d13c718838c2),(223,p 0x10c2835874d5a862d25ca41c520c44f34618830c2),(297,p 0x10c283586cc5a862d254a41c4a0c3cd2c418820c2),(260,p 0x109ad68b5ac42102c91c318818c2),(124,p 0x426b5a2d6b1084091c318818c2)] ?_
+  decide +kernel
+
+theorem step18892 : Forces 17 181 12 [1,3,0,0,0,6,8,0,0,10,11,9,0,0,5,2] [] Required := by
+  refine priced 294 [(14,p 0x10c2835841ab20d51b64c41c5a0c4d13c718838c2),(2,p 0x10c2835841ab20d51b64b41c5a0c44f2c518828c2),(1,p 0x42d9ad6174c841c420c34924418820c2),(2,p 0x42d9ad6154c841c420c34924418820c2),(1,p 0x216cd6b0aa2420e34924418820c2),(14,p 0x2135ad2642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step18893 : Forces 17 181 12 [1,3,0,0,0,6,8,0,0,10,0,9,11,0,5,2] [] Required := by
+  refine priced 10001 [(189,p 0x10a0e6907310a0b51b6cc41c5a0c5513c718838c2),(377,p 0x10a0e690730e9ab5195ca41c520c44f34618830c2),(377,p 0x10a0e690730d98b51754941c420c3cb24418820c2)] ?_
+  decide +kernel
+
+theorem step37765 : Forces 17 181 13 [1,3,0,0,0,6,8,0,0,10,0,9,0,11,5,2] [12] Required := by
+  refine priced 282 [(4,p 0x8506b109ab51964b41c520c4cf34618830c2),(4,p 0x8506b109ab5195cb41c520c44f34618830c2),(12,p 0x8506b0e9ab5195ca41c4a0c44f34518828c2),(8,p 0x84d6b0c98b51754941c420c3cb24418820c2),(4,p 0x6b5a64b5a8aa2420e3491c318818c2),(2,p 0x6b5a2d6b2642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step37766 : Forces 17 181 13 [1,3,12,0,0,6,8,0,0,10,0,9,0,11,5,2] [] Required := by
+  refine collision 0 3 13 15 16 ?_
+  decide +kernel
+
+theorem step37767 : Forces 17 181 13 [1,3,0,12,0,6,8,0,0,10,0,9,0,11,5,2] [] Required := by
+  refine priced 10003 [(175,p 0x4283588505a8db2620e2d062641483c718838c2),(176,p 0x42835884e5a8db25a0e29062641483c718838c2),(702,p 0x42735864c5a8baa4a0e21061e314824418820c2),(175,p 0xd6b45ad64c8420294a1c318818c2)] ?_
+  decide +kernel
+
+theorem step37768 : Forces 17 181 13 [1,3,0,0,12,6,8,0,0,10,0,9,0,11,5,2] [] Required := by
+  refine collision 4 6 13 16 18 ?_
+  decide +kernel
+
+theorem step37769 : Forces 17 181 13 [1,3,0,0,0,6,8,12,0,10,0,9,0,11,5,2] [] Required := by
+  refine priced 10002 [(21,p 0x4283588505a8d98940c49c624c55344818840c2),(312,p 0x4283588505a8d98940c49c5a4c4d13c718838c2),(42,p 0x42835884e5a8c98940b49c5a4c4d13c718838c2),(104,p 0x4283586cc5a8b94940a49c4a4c44f24418820c2),(396,p 0x42735864c5a8a94940949c4a4c3cd24418820c2),(438,p 0x1ad68b5ac4a522c91c318818c2)] ?_
+  decide +kernel
+
+theorem step37770 : Forces 17 181 13 [1,3,0,0,0,6,8,0,12,10,0,9,0,11,5,2] [] Required := by
+  refine priced 9999 [(163,p 0x42835884f5a86ad264c41c5a0c5513c718838c2),(162,p 0x42835884e5a86ad264b41c5a0c4d13c718838c2),(488,p 0x4283586cc5a862d254a41c4a0c3cf2c418820c2),(569,p 0x1ad68b5ac42102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step37771 : Forces 17 181 13 [1,3,0,0,0,6,8,0,0,10,12,9,0,11,5,2] [] Required := by
+  refine priced 33 [(1,p 0x42835841ab20d51d64c41c620c4d13c718838c2),(1,p 0x42835841ab1ad5195cb41c520c44f34618830c2),(2,p 0x35ad2642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step37772 : Forces 17 181 13 [1,3,0,0,0,6,8,0,0,10,0,9,12,11,5,2] [] Required := by
+  refine priced 282 [(4,p 0x109ab51964b41c520c4cf34618830c2),(4,p 0x109ab5195cb41c520c44f34618830c2),(12,p 0xe9ab5195ca41c4a0c44f34518828c2),(8,p 0xc98b51754941c420c3cb24418820c2),(4,p 0x64b5a8aa2420e3491c318818c2),(2,p 0x2d6b2642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step18894 : Forces 17 181 12 [1,3,0,0,0,6,8,0,0,10,0,9,0,11,5,2] [] Required := by
+  refine splitGap ?_ step37765 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step37766⟩, step37767⟩, step37768⟩, True.intro⟩, True.intro⟩, step37769⟩, step37770⟩, True.intro⟩, step37771⟩, True.intro⟩, step37772⟩, True.intro⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7939 : Forces 17 181 11 [1,3,0,0,0,6,8,0,0,10,0,9,0,0,5,2] [] Required := by
+  refine splitGap ?_ step18886 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18887⟩, step18888⟩, step18889⟩, True.intro⟩, True.intro⟩, step18890⟩, step18891⟩, True.intro⟩, step18892⟩, True.intro⟩, step18893⟩, step18894⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step7940 : Forces 17 181 11 [1,3,0,0,0,6,8,0,0,0,10,9,0,0,5,2] [] Required := by
+  refine priced 10003 [(117,p 0x218506b0835685b64c41c620c4d13c718838c2),(234,p 0x218506b083566d964b41c520c4cf34618830c2),(351,p 0x218506b083566d95cb41c520c44f34618830c2),(58,p 0x84d6b4aa642102c91c318818c2),(351,p 0x2135ad2a99084091c318818c2)] ?_
+  decide +kernel
+
+theorem step7941 : Forces 17 181 11 [1,3,0,0,0,6,8,0,0,0,0,9,10,0,5,2] [] Required := by
+  refine priced 10003 [(117,p 0x2141cd20e6217db64c41c5a0c4d13c718838c2),(234,p 0x2141cd20e61f6db5ca41c520c44f34618830c2),(351,p 0x2141cd20e61d6d95ca41c4a0c44f34518828c2),(117,p 0x2141cd20e61b6d754a41c4a0c44b24418820c2),(117,p 0x2141cd20e61b65554941c4a0c3c924418820c2),(58,p 0x41ce2eaa642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step18895 : Forces 17 181 12 [1,3,0,0,0,6,8,0,0,0,0,9,0,10,5,2] [11] Required := by
+  refine priced 282 [(4,p 0x10a0d6216d964b41c520c4cf34618830c2),(4,p 0x10a0d6216d95cb41c520c44f34618830c2),(12,p 0x10a0d61d6d95ca41c4a0c44f34518828c2),(8,p 0x109ad61965754941c420c3cb24418820c2),(4,p 0xd6b4caeaa2420e3491c318818c2),(2,p 0x35ad2eaa642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step18896 : Forces 17 181 12 [1,3,11,0,0,6,8,0,0,0,0,9,0,10,5,2] [] Required := by
+  refine collision 0 3 13 15 15 ?_
+  decide +kernel
+
+theorem step18897 : Forces 17 181 12 [1,3,0,11,0,6,8,0,0,0,0,9,0,10,5,2] [] Required := by
+  refine priced 303 [(5,p 0x8506b10c2db2620e2d062641483c718838c2),(4,p 0x8506b10b6cb25a0e29062641483c718838c2),(4,p 0x8506b10b6cae520e290622394834618830c2),(4,p 0x8506b0db2caa4a0e25061e394824418820c2),(2,p 0x84e6b0cb2baa4a0e25061e314824418820c2),(11,p 0x84e6b0cb2baa4a0e21061e314824418820c2),(6,p 0x2eaa642101c318818c2)] ?_
+  decide +kernel
+
+theorem step18898 : Forces 17 181 12 [1,3,0,0,11,6,8,0,0,0,0,9,0,10,5,2] [] Required := by
+  refine collision 4 6 13 16 17 ?_
+  decide +kernel
+
+theorem step18899 : Forces 17 181 12 [1,3,0,0,0,6,8,11,0,0,0,9,0,10,5,2] [] Required := by
+  refine priced 10002 [(116,p 0x8506b10c2d98940c49c5a4c55344718838c2),(231,p 0x8506b10bac98940b49c5a4c4d13c718838c2),(462,p 0x8506b0db2b94940a49c4a4c44f24418820c2),(174,p 0xd6b4baa4a522c91c318818c2),(462,p 0x35ad2ea9294891c318818c2)] ?_
+  decide +kernel
+
+theorem step18900 : Forces 17 181 12 [1,3,0,0,0,6,8,0,11,0,0,9,0,10,5,2] [] Required := by
+  refine priced 9999 [(392,p 0x8506b10ba6a9264b41c5a0c4d13c718838c2),(392,p 0x8506b0db2629254a41c4a0c3cf24418820c2),(589,p 0x6b5a5ca52842102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step37773 : Forces 17 181 13 [1,3,0,0,0,6,8,0,0,11,0,9,0,10,5,2] [12] Required := by
+  refine priced 282 [(4,p 0x8506b109ab51964b41c520c4cf34618830c2),(4,p 0x8506b109ab5195cb41c520c44f34618830c2),(12,p 0x8506b0e9ab5195ca41c4a0c44f34518828c2),(8,p 0x84d6b0c98b51754941c420c3cb24418820c2),(4,p 0x6b5a64b5a8aa2420e3491c318818c2),(2,p 0x6b5a2d6b2642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step37774 : Forces 17 181 13 [1,3,12,0,0,6,8,0,0,11,0,9,0,10,5,2] [] Required := by
+  refine collision 1 3 13 15 15 ?_
+  decide +kernel
+
+theorem step37775 : Forces 17 181 13 [1,3,0,12,0,6,8,0,0,11,0,9,0,10,5,2] [] Required := by
+  refine priced 10003 [(175,p 0x4283588505a8db2620e2d062641483c718838c2),(176,p 0x42835884e5a8db25a0e29062641483c718838c2),(702,p 0x42735864c5a8baa4a0e21061e314824418820c2),(175,p 0xd6b45ad64c8420294a1c318818c2)] ?_
+  decide +kernel
+
+theorem step37776 : Forces 17 181 13 [1,3,0,0,12,6,8,0,0,11,0,9,0,10,5,2] [] Required := by
+  refine priced 9996 [(444,p 0x4283588505a8db25a0e29061482913c718838c2),(178,p 0x4283586cc5a8caa520e250610828f2c518828c2),(89,p 0xf9ad6192d6a2a990838b1c318818c2),(489,p 0x1ad68b5ac99084091c318818c2),(533,p 0x264210)] ?_
+  decide +kernel
+
+theorem step37777 : Forces 17 181 13 [1,3,0,0,0,6,8,12,0,11,0,9,0,10,5,2] [] Required := by
+  refine priced 10002 [(21,p 0x4283588505a8d98940c49c624c55344818840c2),(312,p 0x4283588505a8d98940c49c5a4c4d13c718838c2),(42,p 0x42835884e5a8c98940b49c5a4c4d13c718838c2),(104,p 0x4283586cc5a8b94940a49c4a4c44f24418820c2),(396,p 0x42735864c5a8a94940949c4a4c3cd24418820c2),(438,p 0x1ad68b5ac4a522c91c318818c2)] ?_
+  decide +kernel
+
+theorem step37778 : Forces 17 181 13 [1,3,0,0,0,6,8,0,12,11,0,9,0,10,5,2] [] Required := by
+  refine priced 10004 [(115,p 0x4283588505a86ad264c41c5a0c5533c718838c2),(230,p 0x42835884f5a86ad264b41c5a0c4d13c718838c2),(345,p 0x4283586cc5a862d254a41c4a0c3cf2c418820c2),(115,p 0x42735864c5a85ad254941c4a0c3cd24418820c2),(574,p 0x1ad68b5ac42102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step37779 : Forces 17 181 13 [1,3,0,0,0,6,8,0,0,11,12,9,0,10,5,2] [] Required := by
+  refine priced 33 [(1,p 0x42835841ab20d51d64c41c620c4d13c718838c2),(1,p 0x42835841ab1ad5195cb41c520c44f34618830c2),(2,p 0x35ad2642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step37780 : Forces 17 181 13 [1,3,0,0,0,6,8,0,0,11,0,9,12,10,5,2] [] Required := by
+  refine priced 282 [(4,p 0x109ab51964b41c520c4cf34618830c2),(4,p 0x109ab5195cb41c520c44f34618830c2),(12,p 0xe9ab5195ca41c4a0c44f34518828c2),(8,p 0xc98b51754941c420c3cb24418820c2),(4,p 0x64b5a8aa2420e3491c318818c2),(2,p 0x2d6b2642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step18901 : Forces 17 181 12 [1,3,0,0,0,6,8,0,0,11,0,9,0,10,5,2] [] Required := by
+  refine splitGap ?_ step37773 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step37774⟩, step37775⟩, step37776⟩, True.intro⟩, True.intro⟩, step37777⟩, step37778⟩, True.intro⟩, step37779⟩, True.intro⟩, step37780⟩, True.intro⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step18902 : Forces 17 181 12 [1,3,0,0,0,6,8,0,0,0,11,9,0,10,5,2] [] Required := by
+  refine priced 10004 [(267,p 0x8506b0835685b64c41c5a0c4d13c718838c2),(333,p 0x8506b083566d95cb41c520c44f34618830c2),(67,p 0x8506b06b5665754941c4a0c3cd24418820c2),(466,p 0x35ad2a9a2420e2c91c318818c2),(67,p 0xd6b4aa642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step18903 : Forces 17 181 12 [1,3,0,0,0,6,8,0,0,0,0,9,11,10,5,2] [] Required := by
+  refine priced 282 [(4,p 0x216d964b41c520c4cf34618830c2),(4,p 0x216d95cb41c520c44f34618830c2),(12,p 0x1d6d95ca41c4a0c44f34518828c2),(8,p 0x1965754941c420c3cb24418820c2),(4,p 0xcaeaa2420e3491c318818c2),(2,p 0x2eaa642102c91c318818c2)] ?_
+  decide +kernel
+
+theorem step7942 : Forces 17 181 11 [1,3,0,0,0,6,8,0,0,0,0,9,0,10,5,2] [] Required := by
+  refine splitGap ?_ step18895 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step18896⟩, step18897⟩, step18898⟩, True.intro⟩, True.intro⟩, step18899⟩, step18900⟩, step18901⟩, step18902⟩, True.intro⟩, step18903⟩, True.intro⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step3197 : Forces 17 181 10 [1,3,0,0,0,6,8,0,0,0,0,9,0,0,5,2] [] Required := by
+  refine splitGap ?_ step7933 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step7934⟩, step7935⟩, step7936⟩, True.intro⟩, True.intro⟩, step7937⟩, step7938⟩, step7939⟩, step7940⟩, True.intro⟩, step7941⟩, step7942⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step3198 : Forces 17 181 10 [1,3,0,0,0,6,8,0,0,0,0,0,9,0,5,2] [] Required := by
+  refine priced 10005 [(168,p 0x42839a86185b64b41c5a0c5513c718838c2),(10,p 0x42839a86175b5cb41c5a0c54f3c718838c2),(218,p 0x42839a86175b5cb41c520c4cf3c718838c2),(69,p 0x42839a85b65754a41c4a0c44d24418820c2),(39,p 0x42839a7db65754941c4a0c3cd24418820c2),(337,p 0x42839a75b65754941c4a0c3cd24418820c2),(39,p 0x42839a75b65754941c4a0c3cb24418820c2),(159,p 0x42839a6d95d54c841c420c3c924418820c2),(148,p 0xa52818c6)] ?_
+  decide +kernel
+
+theorem step3199 : Forces 17 181 10 [1,3,0,0,0,6,8,0,0,0,0,0,0,9,5,2] [] Required := by
+  refine collision 5 7 13 15 14 ?_
+  decide +kernel
+
+theorem step1994 : Forces 17 181 9 [1,3,0,0,0,6,8,0,0,0,0,0,0,0,5,2] [] Required := by
+  refine splitGap ?_ step3189 ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨True.intro, True.intro⟩, True.intro⟩, step3190⟩, step3191⟩, step3192⟩, True.intro⟩, True.intro⟩, step3193⟩, step3194⟩, step3195⟩, step3196⟩, step3197⟩, step3198⟩, step3199⟩, True.intro⟩, True.intro⟩
+  decide +kernel
+
+theorem step3200 : Forces 17 181 10 [1,3,0,0,0,6,0,8,0,0,0,0,0,0,5,2] [9] Required := by
+  refine priced 282 [(4,p 0x8618616d931282e51cc4cf34618830c2),(4,p 0x8618616d92d282e51cc44f34618830c2),(12,p 0x86185d6d92d282a49cc44f34518828c2),(8,p 0x8616d965729282641cc3cb24418820c2),(4,p 0x216d965729292239cc3491c318818c2),(2,p 0x85b6575494a439ce2c91c318818c2)] ?_
+  decide +kernel
+
+theorem step7943 : Forces 17 181 11 [1,3,9,0,0,6,0,8,0,0,0,0,0,0,5,2] [10] Required := by
+  refine priced 282 [(4,p 0x430c30b6c98941728e62678c41862083102),(4,p 0x430c30b6c96941728e62278c41862083102),(12,p 0x430c2eb6c96941524e62278c41852082902),(8,p 0x430b6cb2b94941320e61e58841842082102),(4,p 0x10b6cb2b9494911ce61a2108),(2,p 0x42db2baa4a521ce7162108)] ?_
+  decide +kernel
+
+theorem step7944 : Forces 17 181 11 [1,3,9,10,0,6,0,8,0,0,0,0,0,0,5,2] [] Required := by
+  refine priced 16 [(1,p 0x2186185b64b4a0b9473111ca40c51862883142),(1,p 0x42eb6caea94941120e61a2948)] ?_
+  decide +kernel
+
+theorem step7945 : Forces 17 181 11 [1,3,9,0,10,6,0,8,0,0,0,0,0,0,5,2] [] Required := by
+  refine priced 10003 [(741,p 0x218617db64b4a0a94730939478c41862083102),(370,p 0x10b6caea92948739c2108),(741,p 0x1d6d95ca52839ce)] ?_
+  decide +kernel
+
+theorem step7946 : Forces 17 181 11 [1,3,9,0,0,6,10,8,0,0,0,0,0,0,5,2] [] Required := by
+  refine priced 9999 [(203,p 0x218618616cd4a0624e2d262a89041882084102),(41,p 0x2186185d6cc4a05a4e2d262a89041882084102),(81,p 0x2186185d6cc4a05a4e2d262688e41872083902),(325,p 0x2185d6d954a4a04a4e25261e58841842082102),(82,p 0x10c2db2baa525025271e48841842082102),(813,p 0x1f6d95d525291a2108),(975,p 0x75b6575494a42108)] ?_
+  decide +kernel
+
+theorem step7947 : Forces 17 181 11 [1,3,9,0,0,6,0,8,10,0,0,0,0,0,5,2] [] Required := by
+  refine priced 10003 [(538,p 0x2186185b314918a41728e62678c41862083102),(90,p 0x2186175b314916a41528e62268c41862083102),(179,p 0x2185b6592d4914a41320e61e58841842082102),(180,p 0x2185b657294914a41320e61a58841842082102),(134,p 0x10b6cae52941ce7162108),(90,p 0x1d6cc6305294)] ?_
+  decide +kernel
+
+theorem step18904 : Forces 17 181 12 [1,3,9,0,0,6,0,8,0,10,0,0,0,0,5,2] [11] Required := by
+  refine priced 282 [(4,p 0x2186184d5a8c98941728e62678c41862083102),(4,p 0x2186184d5a8c96941728e62278c41862083102),(12,p 0x2186174d5a8c96941524e62278c41852082902),(8,p 0x2185b64c5a8b94941320e61e58841842082102),(4,p 0x85b6592d6a1494911ce61a2108),(2,p 0x85b64b5ac4a521ce7162108)] ?_
+  decide +kernel
+
+theorem step18905 : Forces 17 181 12 [1,3,9,11,0,6,0,8,0,10,0,0,0,0,5,2] [] Required := by
+  refine priced 16 [(1,p 0x10c30c26ad464b4a0b9473111ca40c51862883142),(1,p 0x2175b64b5a8a94941120e61a2948)] ?_
+  decide +kernel
+
+theorem step18906 : Forces 17 181 12 [1,3,9,0,11,6,0,8,0,10,0,0,0,0,5,2] [] Required := by
+  refine priced 10000 [(462,p 0x10c30c26ad464c4a0b94730939478c41862083102),(307,p 0x10c30b66ad45cb4a0a92730839478c41862083102),(769,p 0xfb6c96b5894a439ce),(154,p 0xe9ad68b5ac39ce)] ?_
+  decide +kernel
+
+theorem step18907 : Forces 17 181 12 [1,3,9,0,0,6,11,8,0,10,0,0,0,0,5,2] [] Required := by
+  refine priced 1 [(1,p 0x3adb25ad62529162108)] ?_
+  decide +kernel
+
+theorem step18908 : Forces 17 181 12 [1,3,9,0,0,6,0,8,11,10,0,0,0,0,5,2] [] Required := by
+  refine priced 10004 [(172,p 0x10c30c26ad4356918b41728e62668c41862083102),(518,p 0x10c30b66ad4316916b41528e62268c41862083102),(237,p 0x8616d9316a16b49320e61a48841842082102),(237,p 0x10badb25ad44473986922106),(280,p 0x42db2c96b5111ce61a2108),(22,p 0x42db25ad61ce71a2108),(215,p 0x6b5a)] ?_
+  decide +kernel
+
+end Pure17L181
