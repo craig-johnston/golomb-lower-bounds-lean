@@ -39,7 +39,9 @@ Lean 4.37.0-rc1 and Mathlib `903b0b6f8adcb9254cd914395f1e1c7902548c2b`.
     cd bounds/Pure20L259 && sha256sum -c SHA256SUMS && cd ../..
     node check/check.js <path to the Lake project> --bundle bounds/Pure20L259 --workers 6
 
-`check.js` compiles every module in dependency order, in parallel, into `bounds/Pure20L259/out/`, then compiles `FinalCheck.lean` and prints the type and axioms of the theorem; it ends with `BOUND CHECKED`. Memory is limited to 16 GB per Lean process (`--memory MB` changes that); a module needs up to about 2.4 GB. CPU time per bound, measured while several checks ran at once: from 1.4 hours (16 marks) to 11 hours (13 marks).
+`check.js` compiles every module in dependency order, in parallel, into `bounds/Pure20L259/out/`, then compiles `FinalCheck.lean` and prints the type and axioms of the theorem; it ends with `BOUND CHECKED`.
+
+To also run the checker of Leaps in Bounds itself (`scripts/check_lean.lean`, unchanged), add `--platform <path to a checkout of leaps-in-bounds>`; the Lake project must then be that checkout's `formal/`. It checks that the theorem's type is exactly `LeapsInBounds.Golomb.LowerBound n L`, replays every declaration through the kernel and allows only the three standard axioms. Two negative controls (the same theorem against `LowerBound n (L+1)` and `LowerBound (n+1) L`) must be rejected; the run ends with `PLATFORM CHECK PASSED`. Memory is limited to 16 GB per Lean process (`--memory MB` changes that); a module needs up to about 2.4 GB. CPU time per bound, measured while several checks ran at once: from 1.4 hours (16 marks) to 11 hours (13 marks).
 
 ## Where the modules come from
 
